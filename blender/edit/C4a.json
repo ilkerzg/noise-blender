@@ -1,0 +1,90 @@
+{
+ "shot": "C4a",
+ "frames": [
+  3648,
+  3791
+ ],
+ "set": "nature",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "BIRD": "the bird (from 3696)"
+ },
+ "notes": "The run: side-on (1 bar), then the bird alongside from behind-left (2 bars). Never straight-on.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.55,
+   "freq": 0.9,
+   "loc": 0.008
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C4a-01",
+   "setup": "THE RUN",
+   "size": "MCU (tracking)",
+   "angle": "side-on, his right, grass whipping through the foreground",
+   "lens": 85,
+   "screen": [
+    0.42,
+    0.4
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -90,
+    "el": 0,
+    "dist": 3.5,
+    "follow": "xy",
+    "smooth": 6,
+    "yaw": "object"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking at his pace; head to waist, the arms' swing cropped and soft",
+   "why": "he runs through the grass (slowed)",
+   "cue": "3648 the run: adventure",
+   "shows": "head, chest (profile)",
+   "frames": [
+    3648,
+    3695
+   ]
+  },
+  {
+   "id": "C4a-02",
+   "setup": "THE BIRD ALONGSIDE",
+   "size": "OTS two-shot (tracking)",
+   "angle": "close behind his left shoulder",
+   "lens": 50,
+   "screen": [
+    0.6,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 150,
+    "el": 4,
+    "dist": 2.2,
+    "follow": "xy",
+    "smooth": 6,
+    "yaw": "object"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking; his head and shoulder screen-right, the bird alongside off his left shoulder (screen-left)",
+   "why": "the bird returns and flies alongside; he lifts an arm out to it like a wing",
+   "cue": "3696 the flute; 3728 the arm",
+   "shows": "head, shoulder, arm, bird",
+   "frames": [
+    3696,
+    3791
+   ]
+  }
+ ]
+}

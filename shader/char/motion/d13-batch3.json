@@ -1,0 +1,50 @@
+[
+ {
+  "id": "d1-walk-c-s4",
+  "shot": "D1",
+  "seed": 4,
+  "duration": 10,
+  "prompt": "A young man walks at a steady, easy pace down a long sandy slope toward the sea, his bare feet sinking a little into the soft sand, weight slightly back, arms swinging loosely at his sides, looking at the ground a few steps ahead. Near the bottom he slows down over his last two steps, stops with his feet together, settles his weight and lifts his head to look far ahead, natural and free, with weight and breath in every movement.",
+  "notes": "D1 brisker walk"
+ },
+ {
+  "id": "d1-walk-c-s19",
+  "shot": "D1",
+  "seed": 19,
+  "duration": 10,
+  "prompt": "A young man walks at a steady, easy pace down a long sandy slope toward the sea, his bare feet sinking a little into the soft sand, weight slightly back, arms swinging loosely at his sides, looking at the ground a few steps ahead. Near the bottom he slows down over his last two steps, stops with his feet together, settles his weight and lifts his head to look far ahead, natural and free, with weight and breath in every movement.",
+  "notes": "D1 brisker walk"
+ },
+ {
+  "id": "d1-walk-c-s33",
+  "shot": "D1",
+  "seed": 33,
+  "duration": 10,
+  "prompt": "A young man walks at a steady, easy pace down a long sandy slope toward the sea, his bare feet sinking a little into the soft sand, weight slightly back, arms swinging loosely at his sides, looking at the ground a few steps ahead. Near the bottom he slows down over his last two steps, stops with his feet together, settles his weight and lifts his head to look far ahead, natural and free, with weight and breath in every movement.",
+  "notes": "D1 brisker walk"
+ },
+ {
+  "id": "d1-walk-d-s8",
+  "shot": "D1",
+  "seed": 8,
+  "duration": 10,
+  "prompt": "A man walks briskly and naturally in a straight line down a gentle hill, arms swinging relaxed, then slows down, stops and looks up into the distance.",
+  "notes": "D1 brisk walk, short wording"
+ },
+ {
+  "id": "d1-walk-d-s26",
+  "shot": "D1",
+  "seed": 26,
+  "duration": 10,
+  "prompt": "A man walks briskly and naturally in a straight line down a gentle hill, arms swinging relaxed, then slows down, stops and looks up into the distance.",
+  "notes": "D1 brisk walk, short wording"
+ },
+ {
+  "id": "d1-walk-d-s77",
+  "shot": "D1",
+  "seed": 77,
+  "duration": 10,
+  "prompt": "A man walks briskly and naturally in a straight line down a gentle hill, arms swinging relaxed, then slows down, stops and looks up into the distance.",
+  "notes": "D1 brisk walk, short wording"
+ }
+]

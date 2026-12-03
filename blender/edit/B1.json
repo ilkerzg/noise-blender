@@ -1,0 +1,105 @@
+{
+ "shot": "B1",
+ "frames": [
+  1920,
+  2063
+ ],
+ "set": "ruins",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "LENS": "the half-buried machine lens at his left, glass up"
+ },
+ "notes": "Into the ruins through the arch (1 bar); the broken lens racking to him (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.2,
+   "freq": 0.45,
+   "loc": 0.003
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "B1-01",
+   "setup": "THROUGH THE ARCH",
+   "size": "OTS (tracking)",
+   "angle": "close behind his right shoulder, the broken arch ahead",
+   "lens": 50,
+   "screen": [
+    0.3,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -165,
+    "el": 3,
+    "dist": 1.7,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0
+   },
+   "move": "following at his pace, riding his height; his head and shoulder screen-left, the arch soft ahead",
+   "why": "into the ruins: girders, sand drifts, the low sun",
+   "cue": "1920 ruins: mystery",
+   "shows": "head, shoulder, the arch",
+   "frames": [
+    1920,
+    1967
+   ]
+  },
+  {
+   "id": "B1-02",
+   "setup": "THE BROKEN LENS",
+   "size": "insert -> MCU",
+   "angle": "behind the lens, looking past it at him",
+   "lens": 85,
+   "screen": [
+    0.4,
+    0.28
+   ],
+   "rig": {
+    "pivot": "LENS",
+    "az": 0,
+    "el": 15,
+    "dist": 1.5,
+    "aim": "MAN:head@0.4",
+    "smooth": 12,
+    "yaw": "dir:MAN>LENS",
+    "ref": 2016,
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "LENS",
+    "fstop": 2.8,
+    "rack": [
+     {
+      "f": 1984,
+      "to": "MAN:head@0.4",
+      "dur": 24
+     }
+    ]
+   },
+   "move": "locked; the lens a big soft shape below, a slow rack to his head and shoulders as he passes, stops and looks up",
+   "why": "the mould's eye cracked in the sand; he walks past, looks left, right, stops and looks up (2040)",
+   "cue": "1968 discovery",
+   "shows": "the lens, his head (soft -> sharp)",
+   "handheld": {
+    "amp": 0.18,
+    "freq": 0.5,
+    "loc": 0.001
+   },
+   "frames": [
+    1968,
+    2063
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "file": "C1",
+ "actions": [
+  {
+   "name": "C1",
+   "frames": [
+    2976,
+    3167
+   ],
+   "q": 0.52,
+   "h": 0.23,
+   "segments": [
+    {
+     "loco": {
+      "frames": [
+       2976,
+       3078
+      ],
+      "strikes": [
+       [
+        2976,
+        "R"
+       ],
+       [
+        2992,
+        "L"
+       ],
+       [
+        3008,
+        "R"
+       ],
+       [
+        3024,
+        "L"
+       ],
+       [
+        3040,
+        "R"
+       ],
+       [
+        3056,
+        "L"
+       ],
+       [
+        3072,
+        "R"
+       ],
+       [
+        3084,
+        "L"
+       ]
+      ],
+      "start": false,
+      "stop": false,
+      "style": "slow",
+      "stride_weight": 25.0
+     }
+    },
+    {
+     "loco": {
+      "frames": [
+       3066,
+       3140
+      ],
+      "strikes": [
+       [
+        3072,
+        "R"
+       ],
+       [
+        3084,
+        "L"
+       ],
+       [
+        3096,
+        "R"
+       ],
+       [
+        3108,
+        "L"
+       ],
+       [
+        3122,
+        "R"
+       ]
+      ],
+      "start": false,
+      "stop": true,
+      "style": "walk"
+     },
+     "blend": [
+      3070,
+      3080
+     ]
+    },
+    {
+     "clip": "c1-sit-s29",
+     "keys": [
+      [
+       3120,
+       0.0
+      ],
+      [
+       3134,
+       0.3
+      ],
+      [
+       3150,
+       0.75
+      ],
+      [
+       3162,
+       1.4
+      ],
+      [
+       3167,
+       1.7
+      ]
+     ],
+     "blend": [
+      3122,
+      3136
+     ]
+    }
+   ],
+   "straighten": 48,
+   "meta": {
+    "beats": {
+     "walks, hand brushing the grass": "2976-3060",
+     "stops, looks up at the light": "3060-3120",
+     "hands back, sits": "3140-3162"
+    }
+   },
+   "staging": {
+    "file": "~/Movies/fal-studio/scene/noise/opening/blender/sets/nature/staging/C1.json",
+    "yaw": false
+   },
+   "twos": false
+  }
+ ]
+}

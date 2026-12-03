@@ -1,0 +1,78 @@
+[
+ {
+  "frame": 768,
+  "side": "L",
+  "kind": "planted",
+  "end": 774,
+  "note": "planted when the cut opens",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 768,
+  "side": "R",
+  "kind": "planted",
+  "end": 776,
+  "note": "planted when the cut opens",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 774,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "heap",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 776,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "heap",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 788,
+  "side": "R",
+  "kind": "strike",
+  "end": 792,
+  "note": "heap",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 792,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "heap",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 793,
+  "side": "L",
+  "kind": "strike",
+  "end": 797,
+  "note": "heap",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 797,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "heap",
+  "target": "heap (measured)"
+ },
+ {
+  "frame": 807,
+  "side": "R",
+  "kind": "strike",
+  "end": 866,
+  "note": "palm",
+  "target": "palm"
+ },
+ {
+  "frame": 812,
+  "side": "L",
+  "kind": "strike",
+  "end": 866,
+  "note": "palm",
+  "target": "palm"
+ }
+]

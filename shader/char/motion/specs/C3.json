@@ -1,0 +1,299 @@
+{
+ "file": "C3",
+ "actions": [
+  {
+   "name": "C3",
+   "frames": [
+    3408,
+    3647
+   ],
+   "q": 1.0,
+   "h": 0.85,
+   "twos": false,
+   "segments": [
+    {
+     "clip": "mocap:cmu/111_06",
+     "keys": [
+      [
+       3408,
+       7.05
+      ],
+      [
+       3426,
+       8.2
+      ]
+     ]
+    },
+    {
+     "clip": "mocap:cmu/23_03",
+     "keys": [
+      [
+       3417,
+       3.55
+      ],
+      [
+       3428,
+       4.02
+      ],
+      [
+       3444,
+       5.0
+      ],
+      [
+       3460,
+       5.35
+      ]
+     ],
+     "blend": [
+      3417,
+      3429
+     ]
+    },
+    {
+     "clip": "mocap:cmu/113_23",
+     "keys": [
+      [
+       3446,
+       0.1
+      ],
+      [
+       3457,
+       0.55
+      ],
+      [
+       3470,
+       1.6
+      ],
+      [
+       3480,
+       2.0
+      ],
+      [
+       3500,
+       3.3
+      ]
+     ],
+     "blend": [
+      3448,
+      3458
+     ]
+    },
+    {
+     "clip": "mocap:cmu/113_23",
+     "keys": [
+      [
+       3494,
+       4.25
+      ],
+      [
+       3520,
+       5.55
+      ],
+      [
+       3548,
+       5.95
+      ],
+      [
+       3566,
+       7.0
+      ]
+     ],
+     "blend": [
+      3494,
+      3504
+     ]
+    },
+    {
+     "loco": {
+      "frames": [
+       3556,
+       3647
+      ],
+      "strikes": [
+       [
+        3564,
+        "L"
+       ],
+       [
+        3573,
+        "R"
+       ],
+       [
+        3582,
+        "L"
+       ],
+       [
+        3591,
+        "R"
+       ],
+       [
+        3600,
+        "L"
+       ],
+       [
+        3609,
+        "R"
+       ],
+       [
+        3620,
+        "L"
+       ],
+       [
+        3631,
+        "R"
+       ],
+       [
+        3642,
+        "L"
+       ]
+      ],
+      "start": true,
+      "stop": false,
+      "style": "walk",
+      "clips": {
+       "cmu/69_15": 0.0,
+       "cmu/69_10": 0.0,
+       "cmu/69_12": 0.0,
+       "cmu/69_13": 0.0,
+       "cmu/69_14": 0.0,
+       "cmu/91_22": 0.1,
+       "cmu/104_22": 0.2
+      },
+      "h": 0.95,
+      "heading": [
+       [
+        3556,
+        0.0
+       ],
+       [
+        3560,
+        3.0
+       ],
+       [
+        3606,
+        357.0
+       ],
+       [
+        3612,
+        360.0
+       ],
+       [
+        3647,
+        360.0
+       ]
+      ]
+     },
+     "blend": [
+      3556,
+      3566
+     ]
+    }
+   ],
+   "layers": [
+    {
+     "clip": "mocap:cmu/111_06",
+     "keys": [
+      [
+       3417,
+       8.0
+      ],
+      [
+       3425,
+       8.2
+      ],
+      [
+       3435,
+       9.2
+      ],
+      [
+       3444,
+       9.95
+      ],
+      [
+       3454,
+       10.45
+      ]
+     ],
+     "weight": [
+      [
+       3417,
+       0
+      ],
+      [
+       3425,
+       1
+      ],
+      [
+       3444,
+       1
+      ],
+      [
+       3454,
+       0
+      ]
+     ],
+     "joints": [
+      "L_Collar",
+      "L_Shoulder",
+      "L_Elbow",
+      "L_Wrist",
+      "L_Index1",
+      "L_Middle1",
+      "L_Pinky1",
+      "R_Collar",
+      "R_Shoulder",
+      "R_Elbow",
+      "R_Wrist",
+      "R_Index1",
+      "R_Middle1",
+      "R_Pinky1"
+     ],
+     "replace": true
+    }
+   ],
+   "path_xy": [
+    [
+     3408,
+     0.0,
+     0.0
+    ],
+    [
+     3604,
+     0.0,
+     -0.05
+    ],
+    [
+     3612,
+     0.0,
+     -0.25
+    ],
+    [
+     3647,
+     0.0,
+     -1.45
+    ]
+   ],
+   "ground": 0,
+   "pin": true,
+   "meta": {
+    "beats": {
+     "kneeling, palms pressed into the soil": "3408-3426",
+     "presses again": 3422,
+     "hands off the soil, onto the right knee": "3424-3430",
+     "he rises": "3430-3444",
+     "a foot plants": 3446,
+     "standing": 3450,
+     "the flare: the arms rise": "3457-3472",
+     "the tree": "3472-3500",
+     "out like wings": "3504-3520",
+     "the wings held": "3520-3548",
+     "the arms fall": "3548-3566",
+     "one turn to his left": "3558-3608",
+     "a few steps forward": "3609-3647"
+    },
+    "sources": "CMU 111_06, 23_03, 113_23, 69_10/12/13/14/15, 91_22",
+    "staging": "rig-local: feet centre at the origin at 3408, facing -Y; in place until the turn, then ~1.4 m along his 3408 front (-Y); flat turf"
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "file": "LOOPS_hall.blend",
+ "actions": {
+  "loop_step": {
+   "beats": {
+    "beat (lift)": 0,
+    "right foot down": 5,
+    "left joins, settled": 9,
+    "anticipation dip": "9-11"
+   },
+   "use": "NLA strip per figure, repeat; travel per cycle in loop_travel_m",
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "mocap:100style/TogetherStep_FW"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": 1,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loop_travel_m": [
+    0.0,
+    -0.836
+   ],
+   "frames": [
+    0,
+    11
+   ]
+  },
+  "loop_step_inplace": {
+   "beats": {
+    "beat (lift)": 0,
+    "right foot down": 5,
+    "left joins, settled": 9,
+    "anticipation dip": "9-11"
+   },
+   "use": "NLA strip per figure, repeat; travel per cycle in loop_travel_m",
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "mocap:100style/TogetherStep_FW"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": 4,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loop_travel_m": [
+    -0.19455329349785555,
+    -0.2263654926078217
+   ],
+   "frames": [
+    0,
+    11
+   ]
+  },
+  "look_up": {
+   "beats": {
+    "head lifts to the lens": "0-6",
+    "holds": "6-23"
+   },
+   "use": "on the lens beats (108, 156), then back to loop_step",
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-idle-s6"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    0,
+    23
+   ]
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "file": "C5d",
+ "actions": [
+  {
+   "name": "C5d",
+   "frames": [
+    4464,
+    4607
+   ],
+   "q": 0.97,
+   "h": 0.94,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "c5-hand-s29",
+     "keys": [
+      [
+       4464,
+       6.0
+      ],
+      [
+       4607,
+       6.0
+      ]
+     ]
+    }
+   ],
+   "tweaks": [
+    {
+     "joints": {
+      "Neck": 0.4,
+      "Head": 0.6
+     },
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "deg": [
+      [
+       4464,
+       -10
+      ],
+      [
+       4486,
+       -10
+      ],
+      [
+       4540,
+       -14
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "Neck": 0.5,
+      "Head": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       4464,
+       4
+      ],
+      [
+       4540,
+       5
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "lying, continues C5e (head to the first light)": "4464-4607",
+     "slow small smile": "4470-4500",
+     "head settles towards the light": "4486-4540"
+    },
+    "staging": "at C5e's spot: same CHAR_ROOT as C5e (lying, rig-local feet at the origin)"
+   }
+  }
+ ]
+}

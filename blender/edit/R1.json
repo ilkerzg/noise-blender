@@ -1,0 +1,62 @@
+{
+ "shot": "R1",
+ "frames": [
+  192,
+  239
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "The ritual as one held side view across R1 and R2 (identical cameras: no cut at 240): the machine is the metronome (belt, lens, reshape, stamp on the beats), the camera holds.",
+ "defaults": {
+  "focus": {
+   "fstop": 8.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "R1-01",
+   "setup": "THE STATION",
+   "size": "WS",
+   "angle": "side view from the walkway, chest height",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": {
+     "ref": "STATION",
+     "off": [
+      0,
+      0,
+      1.25
+     ]
+    },
+    "az": 90,
+    "el": 3,
+    "dist": 5.5,
+    "yaw": 0,
+    "ref": 202
+   },
+   "focus": {
+    "distance": 5.5,
+    "fstop": 8.0
+   },
+   "move": "locked; continues through R2",
+   "why": "one ritual cycle a bar: the belt ticks, the lens shows the tree, the figure becomes it, the stamp (228)",
+   "cue": "192 the mould's beat hits; 228 the first stamp",
+   "shows": "full",
+   "frames": [
+    192,
+    239
+   ]
+  }
+ ]
+}

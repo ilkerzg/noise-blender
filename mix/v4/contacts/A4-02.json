@@ -1,0 +1,80 @@
+[
+ {
+  "frame": 1681,
+  "side": "L",
+  "kind": "strike",
+  "end": 1698,
+  "note": "mud"
+ },
+ {
+  "frame": 1687,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1697,
+  "side": "R",
+  "kind": "strike",
+  "end": 1715,
+  "note": "mud"
+ },
+ {
+  "frame": 1698,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1713,
+  "side": "L",
+  "kind": "strike",
+  "end": 1730,
+  "note": "mud"
+ },
+ {
+  "frame": 1715,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1730,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1730,
+  "side": "R",
+  "kind": "strike",
+  "end": 1746,
+  "note": "mud"
+ },
+ {
+  "frame": 1746,
+  "side": "L",
+  "kind": "strike",
+  "end": 1761,
+  "note": "mud"
+ },
+ {
+  "frame": 1746,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1761,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1763,
+  "side": "R",
+  "kind": "strike",
+  "end": 1777,
+  "note": "mud"
+ }
+]

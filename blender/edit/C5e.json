@@ -1,0 +1,79 @@
+{
+ "shot": "C5e",
+ "frames": [
+  4416,
+  4463
+ ],
+ "set": "night",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "The end of the night is one slow shot across C5e and C5d (identical rigs, the same keys: no cut at 4464): close on his face as the first light comes, then a slow crane up and back until he lies small in the grass on the ridge under the paling sky, the sea far off. He does not get up. Fade out over the last bar (4560-4607).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C5e-01",
+   "setup": "DAWN ON HIS FACE",
+   "size": "CU -> EWS",
+   "angle": "above-side, lying; craning up and back",
+   "lens": 35,
+   "screen": [
+    0.55,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 150,
+    "el": 40,
+    "dist": 1.0,
+    "yaw": -90,
+    "ref": 4416,
+    "keys": [
+     {
+      "f": 4416,
+      "az": 150,
+      "el": 40,
+      "dist": 1.0,
+      "sy": 0.45
+     },
+     {
+      "f": 4600,
+      "az": 0,
+      "el": 12,
+      "dist": 18.0,
+      "sy": 0.78,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0,
+    "fstop_keys": [
+     {
+      "f": 4416,
+      "fstop": 2.0
+     },
+     {
+      "f": 4560,
+      "fstop": 8.0
+     }
+    ]
+   },
+   "move": "locked on his face, then the crane begins (eased, quint): continues through C5d",
+   "why": "the arm comes to rest; he blinks (4426); his eyes open to the first light (4436-4452), a slow small smile",
+   "cue": "4430 the high strings swell",
+   "shows": "face",
+   "frames": [
+    4416,
+    4463
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "shot": "A4",
+ "frames": [
+  1632,
+  1919
+ ],
+ "set": "plain",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (action 'A', fitted)",
+  "SUN": "empty on the sun / the line's hot point (keyed)",
+  "LINE": "empty on the amber line straight ahead (2 km, horizon height)",
+  "CRACK": "empty on the lit crack at the fingertip (-.41, 12.77, 0)",
+  "RUINS": "B1's arch in the basin"
+ },
+ "notes": "Up to the reveal: the crack fades as he rises (1 bar), the walk up into the low sun (2 bars), the crane reveal (1.5 bars), the over-the-shoulder into the ruins on the crest (1.5 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": {
+   "amp": 0.12,
+   "freq": 0.35,
+   "loc": 0.002
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "A4-01",
+   "setup": "THE CRACK FADES",
+   "size": "low insert",
+   "angle": "ground level, from the line's side",
+   "lens": 50,
+   "screen": [
+    0.5,
+    0.7
+   ],
+   "rig": {
+    "pivot": "CRACK",
+    "az": 0,
+    "el": 6,
+    "dist": 1.5,
+    "yaw": "object",
+    "ref": 1632
+   },
+   "focus": {
+    "target": "CRACK",
+    "fstop": 2.0
+   },
+   "move": "locked",
+   "why": "he rises out of the top of frame, soft; the crack's light settles in the hush",
+   "cue": "1632",
+   "shows": "the crack, knees (soft)",
+   "handheld": {
+    "amp": 0.18,
+    "freq": 0.5,
+    "loc": 0.001
+   },
+   "frames": [
+    1632,
+    1679
+   ]
+  },
+  {
+   "id": "A4-02",
+   "setup": "INTO THE SUN",
+   "size": "OTS (tracking)",
+   "angle": "close behind his right shoulder, the low sun ahead",
+   "lens": 50,
+   "screen": [
+    0.55,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -170,
+    "el": 3,
+    "dist": 1.6,
+    "aim": "LINE",
+    "follow": "xyz",
+    "smooth": 8,
+    "yaw": "object",
+    "smooth_z": 2
+   },
+   "focus": {
+    "target": "LINE",
+    "fstop": 4.0
+   },
+   "move": "following at his pace; his head and shoulder a dark edge screen-left, the line resolving into the low sun (1739) sharp ahead",
+   "why": "he walks up the rise into the sun",
+   "cue": "1680 the cello's entry",
+   "shows": "head edge, the sun",
+   "frames": [
+    1680,
+    1775
+   ]
+  },
+  {
+   "id": "A4-03",
+   "setup": "THE CRANE",
+   "size": "landscape: low -> HWS",
+   "angle": "on the crest just ahead of where he stops, looking away from him into the basin",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 0,
+    "el": -40,
+    "dist": 2.0,
+    "aim": "RUINS",
+    "yaw": "object",
+    "ref": 1847,
+    "keys": [
+     {
+      "f": 1840,
+      "el": 35,
+      "dist": 4.0,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "RUINS",
+    "fstop": 5.6
+   },
+   "move": "crane up from ground level over the crest edge: the basin and the arches rise into view; he is behind the camera (not in frame) and arrives at the crest for the next cut",
+   "why": "the crane clears the crest (1790): the basin, the arches",
+   "cue": "1790 the reveal; 1836 the crest",
+   "shows": "the ruins",
+   "frames": [
+    1776,
+    1847
+   ]
+  },
+  {
+   "id": "A4-04",
+   "setup": "THE RUINS",
+   "size": "OTS",
+   "angle": "behind his right shoulder, above",
+   "lens": 50,
+   "screen": [
+    0.62,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -165,
+    "el": 8,
+    "dist": 2.0,
+    "aim": "RUINS",
+    "yaw": "object",
+    "ref": 1848
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0,
+    "rack": [
+     {
+      "f": 1872,
+      "to": "RUINS",
+      "dur": 20
+     }
+    ]
+   },
+   "move": "locked; a slow rack from him to the arches",
+   "why": "the breath on the crest, then what he walks to next: the ruins in the low sun",
+   "cue": "1848 awe: the theme on the cello",
+   "shows": "shoulder, the ruins",
+   "frames": [
+    1848,
+    1919
+   ]
+  }
+ ]
+}

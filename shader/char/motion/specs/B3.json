@@ -1,0 +1,198 @@
+{
+ "file": "B3",
+ "actions": [
+  {
+   "name": "B3",
+   "frames": [
+    2256,
+    2447
+   ],
+   "q": 0.36,
+   "h": 0.085,
+   "twos": false,
+   "segments": [
+    {
+     "loco": {
+      "frames": [
+       2256,
+       2344
+      ],
+      "strikes": [
+       [
+        2256,
+        "R"
+       ],
+       [
+        2268,
+        "L"
+       ],
+       [
+        2280,
+        "R"
+       ],
+       [
+        2292,
+        "L"
+       ],
+       [
+        2304,
+        "R"
+       ],
+       [
+        2316,
+        "L"
+       ],
+       [
+        2328,
+        "R"
+       ]
+      ],
+      "start": false,
+      "stop": true,
+      "style": "walk",
+      "h": 0.7
+     }
+    },
+    {
+     "clip": "b3-bark-s29",
+     "keys": [
+      [
+       2336,
+       2.2
+      ],
+      [
+       2350,
+       2.4
+      ],
+      [
+       2364,
+       2.9
+      ],
+      [
+       2418,
+       3.6
+      ],
+      [
+       2442,
+       4.3
+      ],
+      [
+       2447,
+       4.5
+      ]
+     ],
+     "blend": [
+      2334,
+      2348
+     ]
+    }
+   ],
+   "staging": {
+    "file": "~/Movies/fal-studio/scene/noise/opening/blender/sets/ruins/staging.json",
+    "shot": "B3",
+    "yaw": false
+   },
+   "yaw_add": [
+    [
+     2334,
+     0
+    ],
+    [
+     2368,
+     11
+    ]
+   ],
+   "tweaks": [
+    {
+     "joints": {
+      "L_Shoulder": 1.0
+     },
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "deg": [
+      [
+       2256,
+       14
+      ],
+      [
+       2336,
+       14
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "R_Shoulder": 1.0
+     },
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "deg": [
+      [
+       2256,
+       -14
+      ],
+      [
+       2336,
+       -14
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "Neck": 0.5,
+      "Head": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       2392,
+       0
+      ],
+      [
+       2396,
+       -32
+      ],
+      [
+       2404,
+       -36
+      ],
+      [
+       2420,
+       -5
+      ],
+      [
+       2436,
+       18
+      ],
+      [
+       2447,
+       14
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "steps": "R 2256 + 12 f, last R 2328, stands",
+     "turns to the tree": "2334-2368",
+     "palm on the bark": "2364-2418",
+     "slides off": "2418-2442",
+     "head snaps up to the leaf": "2394-2404",
+     "follows it down": "2404-2436"
+    },
+    "reference": "B3-01",
+    "contacts": "palm on the bark: staging contacts_measured.palm_on_bark_world (IK the hand to it)"
+   }
+  }
+ ]
+}

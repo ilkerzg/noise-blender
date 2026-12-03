@@ -1,0 +1,54 @@
+{
+ "shot": "M4",
+ "frames": [
+  468,
+  479
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "M2's freeze camera continues.",
+ "defaults": {
+  "focus": {
+   "fstop": 8.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "M4-01",
+   "setup": "HANDS (cont.)",
+   "size": "EWS",
+   "angle": "high, the stations in depth",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "STATION",
+    "az": 120,
+    "el": 15,
+    "dist": 14.0,
+    "yaw": 0
+   },
+   "focus": {
+    "distance": 14.0,
+    "fstop": 8.0
+   },
+   "move": "locked (M2's camera)",
+   "why": "in the dark station, it looks at its hands",
+   "cue": "468 the dread rises",
+   "shows": "crowd, full",
+   "frames": [
+    468,
+    479
+   ]
+  }
+ ]
+}

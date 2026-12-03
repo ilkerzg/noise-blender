@@ -1,0 +1,106 @@
+{
+ "file": "ST_queue_idle",
+ "actions": [
+  {
+   "name": "ST_queue_idle",
+   "frames": [
+    0,
+    47
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "o-idle-s6",
+     "keys": [
+      [
+       0,
+       0.3
+      ],
+      [
+       47,
+       2.3
+      ]
+     ]
+    }
+   ],
+   "loop": 8,
+   "inplace": true,
+   "meta": {
+    "use": "48 f loop, offset per figure"
+   }
+  },
+  {
+   "name": "ST_queue_lurch",
+   "frames": [
+    0,
+    23
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "o-idle-s6",
+     "keys": [
+      [
+       0,
+       2.3
+      ],
+      [
+       23,
+       3.3
+      ]
+     ]
+    }
+   ],
+   "inplace": true,
+   "tweaks": [
+    {
+     "joints": {
+      "Spine1": 0.35,
+      "Spine2": 0.35,
+      "Spine3": 0.3
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       7,
+       0
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       15,
+       1.2
+      ],
+      [
+       19,
+       -0.4
+      ],
+      [
+       23,
+       0
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "belt lurch": 8,
+     "sways back": "8-11",
+     "settles": "11-23"
+    }
+   }
+  }
+ ]
+}

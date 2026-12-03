@@ -1,0 +1,66 @@
+[
+ {
+  "id": "d1-walk-a-s3",
+  "shot": "D1",
+  "seed": 3,
+  "duration": 10,
+  "prompt": "A young man walks barefoot down a sandy hill toward the sea, leaning back a little as if walking downhill, knees soft, arms hanging loose and swinging gently, looking down at the sand in front of his feet. Then he slows down over his last two steps and stops, brings his left foot beside his right, settles his weight, and lifts his head to look far ahead, taking a slow breath, natural and free, with weight and breath in every movement.",
+  "notes": "D1 whole shot: walk down the dune, stop, settle, head up"
+ },
+ {
+  "id": "d1-walk-a-s14",
+  "shot": "D1",
+  "seed": 14,
+  "duration": 10,
+  "prompt": "A young man walks barefoot down a sandy hill toward the sea, leaning back a little as if walking downhill, knees soft, arms hanging loose and swinging gently, looking down at the sand in front of his feet. Then he slows down over his last two steps and stops, brings his left foot beside his right, settles his weight, and lifts his head to look far ahead, taking a slow breath, natural and free, with weight and breath in every movement.",
+  "notes": "D1 whole shot: walk down the dune, stop, settle, head up"
+ },
+ {
+  "id": "d1-walk-a-s27",
+  "shot": "D1",
+  "seed": 27,
+  "duration": 10,
+  "prompt": "A young man walks barefoot down a sandy hill toward the sea, leaning back a little as if walking downhill, knees soft, arms hanging loose and swinging gently, looking down at the sand in front of his feet. Then he slows down over his last two steps and stops, brings his left foot beside his right, settles his weight, and lifts his head to look far ahead, taking a slow breath, natural and free, with weight and breath in every movement.",
+  "notes": "D1 whole shot: walk down the dune, stop, settle, head up"
+ },
+ {
+  "id": "d1-walk-a-s52",
+  "shot": "D1",
+  "seed": 52,
+  "duration": 10,
+  "prompt": "A young man walks barefoot down a sandy hill toward the sea, leaning back a little as if walking downhill, knees soft, arms hanging loose and swinging gently, looking down at the sand in front of his feet. Then he slows down over his last two steps and stops, brings his left foot beside his right, settles his weight, and lifts his head to look far ahead, taking a slow breath, natural and free, with weight and breath in every movement.",
+  "notes": "D1 whole shot: walk down the dune, stop, settle, head up"
+ },
+ {
+  "id": "d1-walk-b-s9",
+  "shot": "D1",
+  "seed": 9,
+  "duration": 10,
+  "prompt": "A man walks slowly and steadily downhill on soft sand with relaxed loose arms, his weight back on his heels, then slows, stops with his feet together and raises his head to look into the distance, breathing in calmly.",
+  "notes": "D1 whole shot, shorter wording"
+ },
+ {
+  "id": "d1-walk-b-s41",
+  "shot": "D1",
+  "seed": 41,
+  "duration": 10,
+  "prompt": "A man walks slowly and steadily downhill on soft sand with relaxed loose arms, his weight back on his heels, then slows, stops with his feet together and raises his head to look into the distance, breathing in calmly.",
+  "notes": "D1 whole shot, shorter wording"
+ },
+ {
+  "id": "d3-sit-s5",
+  "shot": "D3",
+  "seed": 5,
+  "duration": 6,
+  "prompt": "A man standing with his arms slightly open looks down at the sand behind him, then bends his knees and lowers himself to sit on the ground, putting both hands back on the ground behind him to support himself, lands softly, settles, and then wraps his arms loosely around his knees, natural and calm.",
+  "notes": "D3 5136-5240: look down, sit (hands back), hug the knees"
+ },
+ {
+  "id": "d3-sit-s18",
+  "shot": "D3",
+  "seed": 18,
+  "duration": 6,
+  "prompt": "A man standing with his arms slightly open looks down at the sand behind him, then bends his knees and lowers himself to sit on the ground, putting both hands back on the ground behind him to support himself, lands softly, settles, and then wraps his arms loosely around his knees, natural and calm.",
+  "notes": "D3 5136-5240: look down, sit (hands back), hug the knees"
+ }
+]

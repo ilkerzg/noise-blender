@@ -1,0 +1,84 @@
+{
+  "about": "NOISE v4: the man's stage h (0 porcelain .. 1 the man) by film frame, the one source for every set and the finish. Between keys h follows keyCurve (smoothstep, as arc.js); two keys on adjacent frames are a step at a cut. h reaches 1 at the sunrise (4932). Replaces arc.js HUMAN_KEYS for v4 (arc.js stays as the v2 record).",
+  "keys": [
+    [
+      1152,
+      0
+    ],
+    [
+      1920,
+      0
+    ],
+    [
+      2256,
+      0.07
+    ],
+    [
+      2976,
+      0.22
+    ],
+    [
+      3167,
+      0.26
+    ],
+    [
+      3168,
+      0.26
+    ],
+    [
+      3263,
+      0.28
+    ],
+    [
+      3311,
+      0.32
+    ],
+    [
+      3312,
+      0.45
+    ],
+    [
+      3407,
+      0.62
+    ],
+    [
+      3408,
+      0.75
+    ],
+    [
+      3455,
+      0.82
+    ],
+    [
+      3456,
+      0.88
+    ],
+    [
+      3551,
+      0.95
+    ],
+    [
+      3647,
+      0.96
+    ],
+    [
+      4608,
+      0.96
+    ],
+    [
+      4932,
+      1.0
+    ]
+  ],
+  "shots": {
+    "C1": "2976-3167 .22 -> .26",
+    "C2-01": "3168-3263 .26 -> .28 (porcelain, the speck, the first gold seam, the hand comes to the heart)",
+    "C2-02": ".28 -> .32 (plus the groom's local skin spreading from under the palm, if the rig allows)",
+    "C2-03": "step to .45 at the cut, -> .62 (the face forms, the eyes open ~3360)",
+    "C3-01": "step to .75, -> .82",
+    "C3-02": "step to .88 at the flare (3456), -> .95",
+    "C3-03": ".95 -> .96",
+    "C4, C5, night, D1": "hold .96 (the gold has faded by .92)",
+    "D2 sunrise": ".96 -> 1 at 4932"
+  }
+}

@@ -1,0 +1,180 @@
+{
+ "shot": "D3",
+ "frames": [
+  5136,
+  5471
+ ],
+ "set": "sea",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "SUN": "an empty on the sun's disc (him + sun direction x 2 km; keyed if the sun moves)",
+  "HORIZON": "an empty on the horizon straight out to sea from him (~1.5 km)",
+  "BIRD": "the bird (na.add_bird rig or its parent empty)"
+ },
+ "notes": "Three held shots: he sits (wide side, 2 bars), the two-shot as the bird glides in and lands beside him (2 bars), the long pull-back to the end (3 bars, no fade).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.28,
+   "freq": 0.4,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "D3-01",
+   "setup": "HE SITS",
+   "size": "MS",
+   "angle": "his left side, eye level, booming down with him",
+   "lens": 50,
+   "screen": [
+    0.5,
+    0.28
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 100,
+    "el": 2,
+    "dist": 4.0,
+    "aim": "MAN:head@0.4",
+    "smooth": 8,
+    "ref": 5136,
+    "keys": [
+     {
+      "f": 5156,
+      "el": 2,
+      "sy": 0.28
+     },
+     {
+      "f": 5196,
+      "el": -4,
+      "sy": 0.45,
+      "ease": "sine"
+     },
+     {
+      "f": 5231,
+      "dist": 3.6,
+      "ease": "sine"
+     }
+    ],
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "the tilt follows his head; the camera booms down with him as he sits (5156-5196), a slow push as he settles: head and body through the descent, the seated figure at the end, knees up, his head on the sea line",
+   "why": "he looks down, gathers, sits (hips down ~5176), arms round his knees",
+   "cue": "5136 D3: E; 5184 B/D#",
+   "shows": "upper body -> seated (side)",
+   "frames": [
+    5136,
+    5231
+   ]
+  },
+  {
+   "id": "D3-02",
+   "setup": "TWO-SHOT",
+   "size": "MS two-shot",
+   "angle": "front three-quarter from the sea side, low: him seated, the dunes behind, the swash into the foreground, the bird landing screen right",
+   "lens": 35,
+   "screen": [
+    0.45,
+    0.3
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -20,
+    "el": -2,
+    "dist": 3.8,
+    "ref": 5300
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8,
+    "rack": [
+     {
+      "f": 5288,
+      "to": "BIRD",
+      "dur": 10
+     },
+     {
+      "f": 5316,
+      "to": "MAN:head@0.4",
+      "dur": 10
+     }
+    ]
+   },
+   "move": "locked, floating; rack to the bird as it lands, back to his face as he turns to it",
+   "why": "the bird flies in from his front-left over the water and lands on the wet sand (5300), folds (5300-5314); he turns his head to it",
+   "cue": "5280 the last statement (inside the shot)",
+   "shows": "face, bird",
+   "frames": [
+    5232,
+    5327
+   ]
+  },
+  {
+   "id": "D3-03",
+   "setup": "THE PULL-BACK",
+   "size": "MS -> EWS",
+   "angle": "behind them, crane back and up to very wide",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 165,
+    "el": 10,
+    "dist": 3.2,
+    "aim": "MAN:spine03",
+    "ref": 5340,
+    "keys": [
+     {
+      "f": 5440,
+      "el": 34,
+      "dist": 30.0,
+      "ease": "quint"
+     },
+     {
+      "f": 5471,
+      "dist": 32.0,
+      "el": 35
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 4.0,
+    "fstop_keys": [
+     {
+      "f": 5340,
+      "fstop": 4.0
+     },
+     {
+      "f": 5440,
+      "fstop": 8.0
+     }
+    ]
+   },
+   "move": "crane back and up 3 -> 30 m, eased, then a slow drift to the last frame",
+   "why": "both turn back to the sun, the bird hops round; they become small on the vast bright shore",
+   "cue": "5424 the resolve onto C sharp major (inside the crane's end); hold to 5471, no fade",
+   "shows": "full",
+   "handheld": {
+    "amp": 0.08,
+    "freq": 0.25,
+    "loc": 0
+   },
+   "frames": [
+    5328,
+    5471
+   ]
+  }
+ ]
+}

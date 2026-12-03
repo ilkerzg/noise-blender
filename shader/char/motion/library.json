@@ -1,0 +1,228 @@
+{
+ "endpoint": "fal-ai/hunyuan-motion",
+ "fps": 30,
+ "clips": [
+  {
+   "id": "d1-walk-d-s8",
+   "shot": "D1",
+   "prompt": "A man walks briskly and naturally in a straight line down a gentle hill, arms swinging relaxed, then slows down, stops and looks up into the distance.",
+   "seed": 8,
+   "duration": 10,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "D1 brisk walk, short wording",
+   "status": "spare"
+  },
+  {
+   "id": "c1-sit-s29",
+   "shot": "C1",
+   "prompt": "A man standing in a meadow reaches back with both hands and sits down in the grass softly, knees up, careful but growing in ease: smoother, a gentle sway, the arms beginning to swing.",
+   "seed": 29,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4 act C"
+  },
+  {
+   "id": "o-idle-s6",
+   "shot": "R",
+   "prompt": "A figure stands still in a line with its arms at its sides, with tiny shifts of weight, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 6,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-idle-s29",
+   "shot": "R",
+   "prompt": "A figure stands still in a line with its arms at its sides, with tiny shifts of weight, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 29,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-tree-s6",
+   "shot": "R",
+   "prompt": "A figure glances up, crouches slightly with its arms hugged in, then snaps both arms straight up overhead together like a tree, holds, and returns to standing, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 6,
+   "duration": 3,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-house-s29",
+   "shot": "R",
+   "prompt": "A figure glances up, crouches slightly with its arms hugged in, then raises both arms so its hands meet above its head like the roof of a house, holds, and returns to standing, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 29,
+   "duration": 3,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-bird-s29",
+   "shot": "R",
+   "prompt": "A figure glances up, crouches slightly with its arms hugged in, then spreads both arms out wide to the sides like wings, holds, and returns to standing, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 29,
+   "duration": 3,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "c5-lie-s6",
+   "shot": "C5",
+   "prompt": "A man standing on grass sits down, leans back onto his elbows, then lies down on his back, natural and free, light on his feet, with weight and breath in every movement.",
+   "seed": 6,
+   "duration": 6,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4 act C"
+  },
+  {
+   "id": "o-m2-s29",
+   "shot": "M2",
+   "prompt": "A figure looks up, then strains and spreads its arms out wide like a bird's wings, chest pushed up and head stretched forward like a bird's neck, trembling with effort, and holds the pose, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 29,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-m3-s6",
+   "shot": "M3",
+   "prompt": "A figure with its arms spread wide slowly lowers them, bends its elbows at its sides with the forearms forward and palms up, and looks down at its hands, holding still, moving like a stiff porcelain mannequin: rigid and mechanical, careful, a pause after every movement, no sway.",
+   "seed": 6,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-t1-s29",
+   "shot": "T1",
+   "prompt": "A figure standing still suddenly drops as the floor gives way beneath it, its arms flinging up in surprise.",
+   "seed": 29,
+   "duration": 2,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "c5-hand-s29",
+   "shot": "C5",
+   "prompt": "A man lying on his back on the ground slowly lifts one hand up toward the sky, holds it, and lowers it again, calm and natural.",
+   "seed": 29,
+   "duration": 6,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4 act C"
+  },
+  {
+   "id": "o-land-s6",
+   "shot": "P1",
+   "prompt": "A person falls backward onto the ground, lands on their back, the limbs dropping and settling, and lies still.",
+   "seed": 6,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-land-s29",
+   "shot": "P1",
+   "prompt": "A person falls backward onto the ground, lands on their back, the limbs dropping and settling, and lies still.",
+   "seed": 29,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-situp-s29",
+   "shot": "P1",
+   "prompt": "A figure lying on its back lifts its head first, then raises its torso pushing on the ground with its left arm, draws its knees up and sits, then bows its head to its chest and brings its right hand up to its chest, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+   "seed": 29,
+   "duration": 8,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "o-o1-s6",
+   "shot": "O1",
+   "prompt": "A figure stands still in the wind on an open plain, breathing slowly, then turns its head to the left and lifts it slightly, and holds, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+   "seed": 6,
+   "duration": 6,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "b3-bark-s6",
+   "shot": "B3",
+   "prompt": "A figure walks slowly to a tree, stops, and lays its right palm flat on the trunk, then watches something fall slowly past its face to the ground, following it with its head, careful but growing in ease: smoother, a gentle sway.",
+   "seed": 6,
+   "duration": 8,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "b3-bark-s29",
+   "shot": "B3",
+   "prompt": "A figure walks slowly to a tree, stops, and lays its right palm flat on the trunk, then watches something fall slowly past its face to the ground, following it with its head, careful but growing in ease: smoother, a gentle sway.",
+   "seed": 29,
+   "duration": 8,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "b4-wings-s29",
+   "shot": "B4",
+   "prompt": "A figure standing still turns its head to look at a bird nearby, tilts its head, then slowly opens both arms out to the sides like wings, careful but growing in ease: smoother, a gentle sway.",
+   "seed": 29,
+   "duration": 5,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "b4-beat-s29",
+   "shot": "B4",
+   "prompt": "A figure with its arms open to the sides slowly beats them down and up once like wings, then watches something fly up and away, following it with its head and lowering its arms, careful but growing in ease: smoother, a gentle sway.",
+   "seed": 29,
+   "duration": 5,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "b5-top-s29",
+   "shot": "B5",
+   "prompt": "At the top of a slope a figure stands up straight, looks out far ahead and breathes out deeply, its shoulders dropping, careful but growing in ease: smoother, a gentle sway.",
+   "seed": 29,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  },
+  {
+   "id": "a4-breath-s29",
+   "shot": "A4",
+   "prompt": "A figure standing still takes a deep breath, its chest rising, and opens its arms a little at its sides with the palms forward, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+   "seed": 29,
+   "duration": 4,
+   "guidance_scale": 5,
+   "request_id": null,
+   "notes": "v4"
+  }
+ ],
+ "about": "hunyuan-motion clips (SMPL-H FBX, 30 fps) in raw/<id>.fbx; status: used (where) / spare / rejected / test; review: what the retarget preview showed (motion_review.py)"
+}

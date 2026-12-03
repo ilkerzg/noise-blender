@@ -1,0 +1,57 @@
+{
+ "file": "C5c.blend",
+ "actions": {
+  "C5c": {
+   "beats": {
+    "lying, night passes": "4320-4362",
+    "lifts a hand to the stars": "4380"
+   },
+   "q": 0.93,
+   "h": 0.86,
+   "sources": [
+    "c5-hand-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    4320,
+    4415
+   ],
+   "polish": {
+    "blinks": [
+     4372,
+     4407
+    ],
+    "saccades": [
+     [
+      4348,
+      8.2
+     ],
+     [
+      4362,
+      12.6
+     ],
+     [
+      4376,
+      59.5
+     ],
+     [
+      4398,
+      16.9
+     ],
+     [
+      4408,
+      46.6
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "smile"
+    ]
+   }
+  }
+ }
+}

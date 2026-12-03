@@ -1,0 +1,130 @@
+[
+ {
+  "id": "b1-walk-s6",
+  "shot": "B1",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A figure walks slowly forward through a narrow gap, looking around at things on the ground and above, turning its head left and right, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "b1-walk-s29",
+  "shot": "B1",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A figure walks slowly forward through a narrow gap, looking around at things on the ground and above, turning its head left and right, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "b2-kneel-s6",
+  "shot": "B2",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A figure walks up to the edge of a low basin and kneels down on one knee, resting a hand on the edge, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "b2-kneel-s29",
+  "shot": "B2",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A figure walks up to the edge of a low basin and kneels down on one knee, resting a hand on the edge, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "b2-touch-s6",
+  "shot": "B2",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "Kneeling, a figure leans forward and looks down into water, holds still, then slowly reaches out with one hand and touches the surface with one fingertip, then lifts the finger and looks at it, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "b2-touch-s29",
+  "shot": "B2",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "Kneeling, a figure leans forward and looks down into water, holds still, then slowly reaches out with one hand and touches the surface with one fingertip, then lifts the finger and looks at it, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "b3-bark-s6",
+  "shot": "B3",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A figure walks slowly to a tree, stops, and lays its right palm flat on the trunk, then watches something fall slowly past its face to the ground, following it with its head, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b3-bark-s29",
+  "shot": "B3",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A figure walks slowly to a tree, stops, and lays its right palm flat on the trunk, then watches something fall slowly past its face to the ground, following it with its head, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b4-wings-s6",
+  "shot": "B4",
+  "seed": 6,
+  "duration": 5,
+  "prompt": "A figure standing still turns its head to look at a bird nearby, tilts its head, then slowly opens both arms out to the sides like wings, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b4-wings-s29",
+  "shot": "B4",
+  "seed": 29,
+  "duration": 5,
+  "prompt": "A figure standing still turns its head to look at a bird nearby, tilts its head, then slowly opens both arms out to the sides like wings, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b4-beat-s6",
+  "shot": "B4",
+  "seed": 6,
+  "duration": 5,
+  "prompt": "A figure with its arms open to the sides slowly beats them down and up once like wings, then watches something fly up and away, following it with its head and lowering its arms, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b4-beat-s29",
+  "shot": "B4",
+  "seed": 29,
+  "duration": 5,
+  "prompt": "A figure with its arms open to the sides slowly beats them down and up once like wings, then watches something fly up and away, following it with its head and lowering its arms, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b5-climb-s6",
+  "shot": "B5",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A figure climbs up a steep slope of loose rubble, using its hands on the ground now and then, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b5-climb-s29",
+  "shot": "B5",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A figure climbs up a steep slope of loose rubble, using its hands on the ground now and then, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b5-top-s6",
+  "shot": "B5",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "At the top of a slope a figure stands up straight, looks out far ahead and breathes out deeply, its shoulders dropping, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "b5-top-s29",
+  "shot": "B5",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "At the top of a slope a figure stands up straight, looks out far ahead and breathes out deeply, its shoulders dropping, careful but growing in ease: smoother, a gentle sway.",
+  "notes": "v4"
+ }
+]

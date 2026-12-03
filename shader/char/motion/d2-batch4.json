@@ -1,0 +1,18 @@
+[
+ {
+  "id": "d2-c-s33",
+  "shot": "D2",
+  "seed": 33,
+  "duration": 6,
+  "notes": "segment C",
+  "prompt": "A man stands still facing forward, chin slightly raised. He slowly turns his palms forward and lets his arms open a little away from his sides, his chest rises with a deep breath, then he stays still, breathing calmly."
+ },
+ {
+  "id": "d2-c-s61",
+  "shot": "D2",
+  "seed": 61,
+  "duration": 6,
+  "notes": "segment C, simpler wording",
+  "prompt": "A man standing calmly opens his arms slightly to the sides with his palms facing forward and takes a slow deep breath, then holds still."
+ }
+]

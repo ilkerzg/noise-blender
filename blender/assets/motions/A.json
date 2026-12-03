@@ -1,0 +1,176 @@
+{
+ "file": "A.blend",
+ "actions": {
+  "A": {
+   "beats": {
+    "A1 turns from facing (-.96,.27) to square +Y": "1158-1256 (head leads 10 deg)",
+    "head lifts to the line": "1172-1186",
+    "right arm reaches to the light, open palm": "rises 1206-1232, holds to 1250, lowers to 1268",
+    "walk 1": "from rig (0, -2.4): L 1272 + 18 f ... L 1524, R 1542 closes at the crack (12.3 m)",
+    "kneels (left knee)": "1550-1586, knee down ~1586",
+    "left hand reaches to the crack": "1580-1594",
+    "fingertip on the crack": 1596,
+    "head tilt": "1600-1626",
+    "withdraw": "1626-1640",
+    "rises": "1636-1656",
+    "walk 2": "L 1680 + 16 f ... R 1824, L closes on the crest 1836 (19.8 m)",
+    "breath": "1846-1884",
+    "arms open a little": "1852-1878"
+   },
+   "contacts": "ankles/knee/fingertip targets from STAGING_A.md; IK the knee (-.085,12.44) and fingertip (-.12,12.81) in your shot if they must hit exactly",
+   "q": 0.1,
+   "h": 0.0,
+   "sources": [
+    "a4-breath-s29",
+    "cmu/104_35",
+    "cmu/104_36",
+    "cmu/91_10",
+    "cmu/91_57",
+    "mocap:cmu/15_07",
+    "mocap:cmu/23_03:m",
+    "mocap:cmu/69_16:m",
+    "mocap:cmu/77_08"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "free": [
+    [
+     1640,
+     1660,
+     "L"
+    ]
+   ],
+   "loco": [
+    {
+     "frames": [
+      1246,
+      1550
+     ],
+     "h": 1.0,
+     "runs": [
+      [
+       1272,
+       1308,
+       "cmu/104_36"
+      ],
+      [
+       1308,
+       1398,
+       "cmu/104_35"
+      ],
+      [
+       1398,
+       1506,
+       "cmu/104_36:m"
+      ],
+      [
+       1506,
+       1542,
+       "cmu/104_35"
+      ]
+     ],
+     "sources": [
+      "cmu/104_35",
+      "cmu/104_36"
+     ]
+    },
+    {
+     "frames": [
+      1654,
+      1850
+     ],
+     "h": 1.0,
+     "runs": [
+      [
+       1680,
+       1760,
+       "cmu/104_35"
+      ],
+      [
+       1760,
+       1824,
+       "cmu/91_57"
+      ],
+      [
+       1824,
+       1836,
+       "cmu/91_10"
+      ]
+     ],
+     "sources": [
+      "cmu/104_35",
+      "cmu/91_10",
+      "cmu/91_57"
+     ]
+    }
+   ],
+   "frames": [
+    1152,
+    1919
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       1212,
+       1228,
+       1250,
+       1262
+      ],
+      "target": [
+       -0.48,
+       -2.8,
+       1.67
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": -35.8
+     },
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       1580,
+       1590,
+       1628,
+       1638
+      ],
+      "target": [
+       -0.3049,
+       -12.8011,
+       0.556
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     },
+     {
+      "side": "L",
+      "point": "tips",
+      "frames": [
+       1576,
+       1590,
+       1626,
+       1640
+      ],
+      "target": [
+       0.1167,
+       -12.865,
+       0.0367
+      ],
+      "err_hold_mm_max": 6.6,
+      "err_hold_mm_mean": 4.0,
+      "tips_mm_min": 3.9
+     }
+    ],
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

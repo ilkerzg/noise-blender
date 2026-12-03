@@ -1,0 +1,129 @@
+{
+ "shot": "B5",
+ "frames": [
+  2688,
+  2975
+ ],
+ "set": "ruins",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "VALLEY": "a point in the green valley beyond the crest"
+ },
+ "notes": "The climb out: close over his shoulder up the slope (2 bars), his profile rising to the crest (2 bars), the valley over his shoulder (2 bars), all close and upper-body.",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": {
+   "amp": 0.2,
+   "freq": 0.45,
+   "loc": 0.003
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "B5-01",
+   "setup": "THE SLOPE",
+   "size": "OTS (tracking)",
+   "angle": "close behind his right shoulder, a little below, up the slope",
+   "lens": 50,
+   "screen": [
+    0.35,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -165,
+    "el": -6,
+    "dist": 1.6,
+    "follow": "xyz",
+    "smooth": 12,
+    "yaw": "object"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0
+   },
+   "move": "following him up from just below; his head and shoulders low screen-left, the slope and the sky above it ahead",
+   "why": "the rubble slope against the sky: the way out",
+   "cue": "2688 the climb",
+   "shows": "head, shoulder, the slope",
+   "frames": [
+    2688,
+    2783
+   ]
+  },
+  {
+   "id": "B5-02",
+   "setup": "RISING TO THE CREST",
+   "size": "MCU (tracking)",
+   "angle": "his left, profile, low against the sky",
+   "lens": 85,
+   "screen": [
+    0.6,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 90,
+    "el": -5,
+    "dist": 3.4,
+    "follow": "xyz",
+    "smooth": 12,
+    "yaw": "object"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking up with him: head and shoulders against the opening sky",
+   "why": "the last stretch to the crest; the sky opens",
+   "cue": "2784 strings growing",
+   "shows": "head, shoulders (profile)",
+   "frames": [
+    2784,
+    2879
+   ]
+  },
+  {
+   "id": "B5-03",
+   "setup": "THE VALLEY",
+   "size": "OTS",
+   "angle": "high behind his right shoulder",
+   "lens": 24,
+   "screen": [
+    0.58,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -160,
+    "el": 10,
+    "dist": 1.6,
+    "aim": "VALLEY",
+    "yaw": "subject",
+    "ref": 2880
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0,
+    "rack": [
+     {
+      "f": 2892,
+      "to": "VALLEY",
+      "dur": 24
+     }
+    ]
+   },
+   "move": "locked; a slow rack to the valley",
+   "why": "the whole valley beyond, green under moving clouds; he breathes",
+   "cue": "2880 the majestic valley: choir, horn",
+   "shows": "shoulder, the valley",
+   "frames": [
+    2880,
+    2975
+   ]
+  }
+ ]
+}

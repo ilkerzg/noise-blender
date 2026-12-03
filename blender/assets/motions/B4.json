@@ -1,0 +1,38 @@
+{
+ "file": "B4.blend",
+ "actions": {
+  "B4": {
+   "beats": {
+    "bird lands, head turns to it (his right)": "2484-2494",
+    "stepping turn": "R 2496-2506, L 2506-2516",
+    "arms open: dip": "2566-2580",
+    "rise (elbows lead)": "2576-2600",
+    "one slow beat": "2608-2632",
+    "take-off: startled, arms lift": "2640-2648",
+    "arms lower slowly": "2652-2687",
+    "head follows the bird": "2640-2687"
+   },
+   "q": 0.42,
+   "h": 0.13,
+   "sources": [
+    "b3-bark-s29",
+    "b3-bark-s6",
+    "b4-beat-s29",
+    "b4-wings-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    2448,
+    2687
+   ],
+   "polish": {
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

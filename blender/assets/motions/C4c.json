@@ -1,0 +1,76 @@
+{
+ "file": "C4c.blend",
+ "actions": {
+  "C4c": {
+   "beats": {
+    "walks on, breathing": "3936-4007"
+   },
+   "q": 0.84,
+   "h": 0.7,
+   "sources": [
+    "cmu/91_22",
+    "cmu/91_57"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      3936,
+      4007
+     ],
+     "h": 0.7,
+     "runs": [
+      [
+       3912,
+       3973,
+       "cmu/91_22"
+      ],
+      [
+       3973,
+       4041,
+       "cmu/91_57:m"
+      ]
+     ],
+     "sources": [
+      "cmu/91_22",
+      "cmu/91_57"
+     ]
+    }
+   ],
+   "frames": [
+    3936,
+    4007
+   ],
+   "polish": {
+    "blinks": [
+     3946,
+     3966,
+     3989
+    ],
+    "saccades": [
+     [
+      3950,
+      14.1
+     ],
+     [
+      3962,
+      11.2
+     ],
+     [
+      3980,
+      5.2
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "jaw",
+     "smile"
+    ]
+   }
+  }
+ }
+}

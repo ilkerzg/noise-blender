@@ -1,0 +1,96 @@
+{
+ "shot": "A2",
+ "frames": [
+  1296,
+  1487
+ ],
+ "set": "plain",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (action 'A', fitted)",
+  "SUN": "empty on the sun / the line's hot point (keyed)",
+  "LINE": "empty on the amber line straight ahead (2 km, horizon height)",
+  "CRACK": "empty on the lit crack at the fingertip (-.41, 12.77, 0)",
+  "RUINS": "B1's arch in the basin"
+ },
+ "notes": "The walk in two 2-bar close shots: his profile tracking across the plain, then the tele close-up with the machine he leaves behind his head.",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": {
+   "amp": 0.12,
+   "freq": 0.35,
+   "loc": 0.002
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "A2-01",
+   "setup": "WALKING PROFILE",
+   "size": "MCU (tracking)",
+   "angle": "his left, profile, eye level",
+   "lens": 85,
+   "screen": [
+    0.62,
+    0.37
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 90,
+    "el": 0,
+    "dist": 3.2,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0
+   },
+   "move": "tracking alongside at his pace, riding his height so his head stays steady; head and upper shoulders only, f/2 on his eyes, the posts and the wire soft behind, a soft post or scrub crossing the low foreground",
+   "why": "him crossing the plain, dust streaming past",
+   "cue": "1296 the piano dyads",
+   "shows": "head, shoulders (profile)",
+   "frames": [
+    1296,
+    1391
+   ]
+  },
+  {
+   "id": "A2-02",
+   "setup": "AGAINST THE MACHINE",
+   "size": "CU (tele)",
+   "angle": "ahead of him and to his left, on the machine-to-head line, low",
+   "lens": 135,
+   "screen": [
+    0.5,
+    0.62
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 0,
+    "el": -4,
+    "dist": 6.0,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": -128,
+    "ref": 1392,
+    "smooth_z": 2
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking backwards with him on the machine's bearing (world yaw -128: the camera ~(-4.7, +3.7) m from him); the tele stacks the machine's crown and smoke right behind his head",
+   "why": "he walks out of the machine's shadow, it towers behind him",
+   "cue": "1392, 1440 dyads",
+   "shows": "head, chest, the machine",
+   "frames": [
+    1392,
+    1487
+   ]
+  }
+ ]
+}

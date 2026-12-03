@@ -1,0 +1,80 @@
+{
+ "shot": "C5d",
+ "frames": [
+  4464,
+  4607
+ ],
+ "set": "night",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "C5e's crane continues (no cut).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C5d-01",
+   "setup": "THE RIDGE AT DAWN (cont.)",
+   "size": "CU -> EWS",
+   "angle": "craning up and back from his face",
+   "lens": 35,
+   "screen": [
+    0.55,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 150,
+    "el": 40,
+    "dist": 1.0,
+    "yaw": -90,
+    "ref": 4416,
+    "keys": [
+     {
+      "f": 4416,
+      "az": 150,
+      "el": 40,
+      "dist": 1.0,
+      "sy": 0.45
+     },
+     {
+      "f": 4600,
+      "az": 0,
+      "el": 12,
+      "dist": 18.0,
+      "sy": 0.78,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0,
+    "fstop_keys": [
+     {
+      "f": 4416,
+      "fstop": 2.0
+     },
+     {
+      "f": 4560,
+      "fstop": 8.0
+     }
+    ]
+   },
+   "move": "C5e's crane continues up and back to 18 m, then holds; the finish fades it out over 4560-4607",
+   "why": "he lies breathing in the grass on the ridge, small, the sky paling, the sea far off; he stays",
+   "cue": "4608 the sea cue begins on black (the 192 s join)",
+   "shows": "full (small)",
+   "preview": 4590,
+   "frames": [
+    4464,
+    4607
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "file": "B5.blend",
+ "actions": {
+  "B5": {
+   "reference": "B5-01, B5-02",
+   "beats": {
+    "climbs (17 steps on the beat)": "R 2688 + 12 f .. L 2868, crest R 2880, world Y 3.0 -> 8.0",
+    "crest": 2880,
+    "right foot closes": 2900,
+    "head lifts to the valley, chest follows": "2884-2930",
+    "breathes": "2900-2960"
+   },
+   "ground": "z = 2.8 * smoothstep(-.5, 8, world_y), CHAR_ROOT (0, -1.29) rot pi",
+   "q": 0.48,
+   "h": 0.19,
+   "sources": [
+    "b5-top-s29",
+    "cmu/36_05",
+    "cmu/36_10"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      2688,
+      2896
+     ],
+     "h": 0.7,
+     "runs": [
+      [
+       2664,
+       2676,
+       "cmu/36_05"
+      ],
+      [
+       2676,
+       2688,
+       "cmu/36_10"
+      ],
+      [
+       2688,
+       2700,
+       "cmu/36_10"
+      ],
+      [
+       2700,
+       2712,
+       "cmu/36_05"
+      ],
+      [
+       2712,
+       2724,
+       "cmu/36_10:m"
+      ],
+      [
+       2724,
+       2736,
+       "cmu/36_10"
+      ],
+      [
+       2736,
+       2748,
+       "cmu/36_10:m"
+      ],
+      [
+       2748,
+       2760,
+       "cmu/36_10"
+      ],
+      [
+       2760,
+       2772,
+       "cmu/36_05"
+      ],
+      [
+       2772,
+       2784,
+       "cmu/36_10"
+      ],
+      [
+       2784,
+       2796,
+       "cmu/36_10:m"
+      ],
+      [
+       2796,
+       2808,
+       "cmu/36_05"
+      ],
+      [
+       2808,
+       2832,
+       "cmu/36_10:m"
+      ],
+      [
+       2832,
+       2844,
+       "cmu/36_05"
+      ],
+      [
+       2844,
+       2856,
+       "cmu/36_10"
+      ],
+      [
+       2856,
+       2868,
+       "cmu/36_10:m"
+      ],
+      [
+       2868,
+       2880,
+       "cmu/36_05"
+      ]
+     ],
+     "sources": [
+      "cmu/36_05",
+      "cmu/36_10"
+     ]
+    }
+   ],
+   "frames": [
+    2688,
+    2975
+   ],
+   "polish": {
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

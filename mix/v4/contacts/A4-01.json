@@ -1,0 +1,34 @@
+[
+ {
+  "frame": 1638,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1664,
+  "side": "L",
+  "kind": "strike",
+  "end": 1672,
+  "note": "mud"
+ },
+ {
+  "frame": 1667,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1671,
+  "side": "R",
+  "kind": "strike",
+  "end": 1687,
+  "note": "mud"
+ },
+ {
+  "frame": 1672,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ }
+]

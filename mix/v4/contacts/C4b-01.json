@@ -1,0 +1,101 @@
+[
+ {
+  "frame": 3792,
+  "side": "L",
+  "kind": "strike",
+  "end": 3798,
+  "note": "planted when the cut opens; L down 3786-3798, min -21 mm",
+  "target": "water"
+ },
+ {
+  "frame": 3799,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3804,
+  "side": "R",
+  "kind": "strike",
+  "end": 3813,
+  "note": "R down 3804-3813, min -17 mm",
+  "target": "stone"
+ },
+ {
+  "frame": 3814,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3816,
+  "side": "L",
+  "kind": "strike",
+  "end": 3824,
+  "note": "L down 3816-3824, min -22 mm",
+  "target": "stone"
+ },
+ {
+  "frame": 3825,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3828,
+  "side": "R",
+  "kind": "strike",
+  "end": 3837,
+  "note": "R down 3828-3837, min -15 mm",
+  "target": "stone"
+ },
+ {
+  "frame": 3838,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3839,
+  "side": "L",
+  "kind": "strike",
+  "end": 3845,
+  "note": "L down 3839-3845, min -26 mm",
+  "target": "stone"
+ },
+ {
+  "frame": 3846,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3852,
+  "side": "R",
+  "kind": "strike",
+  "end": 3856,
+  "note": "R down 3852-3856, min -25 mm",
+  "target": "stone"
+ },
+ {
+  "frame": 3857,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3866,
+  "side": "L",
+  "kind": "strike",
+  "end": 3871,
+  "note": "L down 3866-3871, min -15 mm",
+  "target": "water"
+ },
+ {
+  "frame": 3872,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3876,
+  "side": "R",
+  "kind": "strike",
+  "end": 3892,
+  "note": "R down 3876-3892, min -4 mm",
+  "target": "grass"
+ }
+]

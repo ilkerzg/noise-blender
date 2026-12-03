@@ -1,0 +1,123 @@
+{
+ "shot": "A3",
+ "frames": [
+  1488,
+  1631
+ ],
+ "set": "plain",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (action 'A', fitted)",
+  "SUN": "empty on the sun / the line's hot point (keyed)",
+  "LINE": "empty on the amber line straight ahead (2 km, horizon height)",
+  "CRACK": "empty on the lit crack at the fingertip (-.41, 12.77, 0)",
+  "RUINS": "B1's arch in the basin"
+ },
+ "notes": "The crack: the feet on cracked earth (1 bar), then one held low shot across the lit crack (2 bars): he kneels into the frame (1586), the fingertip touches (1596), he tilts his head at the light.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.0
+  },
+  "handheld": {
+   "amp": 0.12,
+   "freq": 0.35,
+   "loc": 0.002
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "A3-01",
+   "setup": "FEET ON CRACKED EARTH",
+   "size": "insert",
+   "angle": "ground level, his right side",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.62
+   ],
+   "rig": {
+    "pivot": "MAN:foot.R",
+    "az": -80,
+    "el": 4,
+    "dist": 1.8,
+    "follow": "xy",
+    "smooth": 12,
+    "yaw": "object"
+   },
+   "focus": {
+    "target": "MAN:foot.R",
+    "fstop": 2.0
+   },
+   "move": "tracking with the feet, settling as he stops (1524)",
+   "why": "cracked mud; the crack's light pulses on each beat",
+   "cue": "1488 celesta every beat",
+   "shows": "feet",
+   "handheld": {
+    "amp": 0.18,
+    "freq": 0.5,
+    "loc": 0.001
+   },
+   "frames": [
+    1488,
+    1535
+   ]
+  },
+  {
+   "id": "A3-02",
+   "setup": "THE TOUCH",
+   "size": "MS",
+   "angle": "above the crack, his front-right: the crack low, his bowed head above",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "CRACK",
+    "az": -45,
+    "el": 25,
+    "dist": 1.2,
+    "aim": {
+     "ref": "CRACK",
+     "off": [
+      0,
+      0,
+      0.3
+     ]
+    },
+    "yaw": "subject",
+    "ref": 1596,
+    "keys": [
+     {
+      "f": 1556,
+      "dist": 1.2
+     },
+     {
+      "f": 1586,
+      "dist": 2.2,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "CRACK",
+    "fstop": 2.8,
+    "rack": [
+     {
+      "f": 1606,
+      "to": "MAN:head@0.4",
+      "dur": 12
+     }
+    ]
+   },
+   "move": "close on the lit crack while his feet come in (a close insert), easing back to 2.2 m as he kneels (1556-1586); rack to the crack for the touch, back to his head",
+   "why": "he kneels into the frame (1586), the fingertip touches the crack (1596): flare; the head tilts at the light",
+   "cue": "1596 tenderness: glass bowl + celesta",
+   "shows": "face (egg), hand",
+   "frames": [
+    1536,
+    1631
+   ]
+  }
+ ]
+}

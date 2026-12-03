@@ -1,0 +1,139 @@
+{
+ "shot": "C3",
+ "frames": [
+  3408,
+  3647
+ ],
+ "set": "nature",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "He chooses his own shape: he rises (1 bar), the flare on the tutti and his tries at the tree and the wings, one low frontal orbiting shot (2 bars: the theme's notes ride in the action), then his own shape: the arms fall, one turn, a few relaxed steps towards us (2 bars, low frontal, a slow push).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.3,
+   "freq": 0.55,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C3-01",
+   "setup": "HE RISES",
+   "size": "MCU",
+   "angle": "frontal, above",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.4
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 60,
+    "el": 12,
+    "dist": 3.2,
+    "smooth": 6,
+    "yaw": "subject",
+    "ref": 3408,
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "held, the tilt follows him up",
+   "why": "hands to the ground, he pushes up (3420), stands (3450)",
+   "cue": "3408",
+   "shows": "full",
+   "frames": [
+    3408,
+    3455
+   ]
+  },
+  {
+   "id": "C3-02",
+   "setup": "THE FLARE, THE TREE, THE WINGS",
+   "size": "WS",
+   "angle": "low frontal, a slow orbit",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.38
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 0,
+    "el": -6,
+    "dist": 4.5,
+    "smooth": 6,
+    "yaw": "subject",
+    "ref": 3456,
+    "keys": [
+     {
+      "f": 3551,
+      "az": 60,
+      "ease": "sine"
+     }
+    ],
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0
+   },
+   "move": "a slow orbit 0 -> 60 deg, low against the sky",
+   "why": "the speck flares on the tutti (3456); arms up like a tree (3466), out like wings (3494): he tries the shapes and lets them go",
+   "cue": "3456 the theme's full statement (the cut lands on it); 3480, 3492, 3504 notes",
+   "shows": "full (silhouette)",
+   "frames": [
+    3456,
+    3551
+   ]
+  },
+  {
+   "id": "C3-03",
+   "setup": "HIS OWN SHAPE",
+   "size": "MS -> MCU",
+   "angle": "low frontal on his walk line (his heading after the turn)",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.3
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 0,
+    "el": -4,
+    "dist": 5.8,
+    "aim": "MAN:head@0.4",
+    "smooth": 8,
+    "yaw": "subject",
+    "ref": 3606,
+    "keys": [
+     {
+      "f": 3647,
+      "dist": 4.4,
+      "ease": "sine"
+     }
+    ],
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "low, a slow push in (5.8 -> 4.4 m) while he walks into it (him ~3.1 m away at the end)",
+   "why": "the arms fall (3546-3564), one full turn to his left (3558-3606), then four relaxed steps towards the lens (3609-3647): waist-up -> chest-up",
+   "cue": "3552 the answer phrase",
+   "shows": "waist -> chest",
+   "frames": [
+    3552,
+    3647
+   ]
+  }
+ ]
+}

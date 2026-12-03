@@ -1,0 +1,101 @@
+[
+ {
+  "frame": 2688,
+  "side": "R",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2697,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 2692,
+  "side": "L",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2703
+ },
+ {
+  "frame": 2697,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2703,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2711,
+  "side": "L",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2718
+ },
+ {
+  "frame": 2718,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2724,
+  "side": "R",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2726
+ },
+ {
+  "frame": 2726,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2736,
+  "side": "R",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2750
+ },
+ {
+  "frame": 2750,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2759,
+  "side": "L",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2760
+ },
+ {
+  "frame": 2760,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2761,
+  "side": "R",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2771
+ },
+ {
+  "frame": 2771,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "stone"
+ },
+ {
+  "frame": 2780,
+  "side": "L",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2783
+ }
+]

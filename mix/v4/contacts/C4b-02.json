@@ -1,0 +1,70 @@
+[
+ {
+  "frame": 3888,
+  "side": "L",
+  "kind": "strike",
+  "end": 3900,
+  "note": "L down 3888-3900, min -6 mm",
+  "target": "grass"
+ },
+ {
+  "frame": 3888,
+  "side": "R",
+  "kind": "strike",
+  "end": 3892,
+  "note": "planted when the cut opens; R down 3876-3892, min -4 mm",
+  "target": "grass"
+ },
+ {
+  "frame": 3893,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3900,
+  "side": "R",
+  "kind": "strike",
+  "end": 3911,
+  "note": "R down 3900-3911, min -8 mm",
+  "target": "grass"
+ },
+ {
+  "frame": 3901,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3911,
+  "side": "L",
+  "kind": "strike",
+  "end": 3924,
+  "note": "L down 3911-3924, min -7 mm",
+  "target": "grass"
+ },
+ {
+  "frame": 3912,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3923,
+  "side": "R",
+  "kind": "strike",
+  "end": 3941,
+  "note": "R down 3923-3941, min -5 mm",
+  "target": "grass"
+ },
+ {
+  "frame": 3925,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3934,
+  "side": "L",
+  "kind": "strike",
+  "end": 3941,
+  "note": "L down 3934-3941, min 5 mm",
+  "target": "grass"
+ }
+]

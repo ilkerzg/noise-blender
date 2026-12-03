@@ -1,0 +1,48 @@
+[
+ {
+  "frame": 1777,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1780,
+  "side": "L",
+  "kind": "strike",
+  "end": 1792,
+  "note": "mud"
+ },
+ {
+  "frame": 1792,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1794,
+  "side": "R",
+  "kind": "strike",
+  "end": 1812,
+  "note": "mud"
+ },
+ {
+  "frame": 1809,
+  "side": "L",
+  "kind": "strike",
+  "end": 1943,
+  "note": "mud"
+ },
+ {
+  "frame": 1812,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1825,
+  "side": "R",
+  "kind": "strike",
+  "end": 1943,
+  "note": "mud"
+ }
+]

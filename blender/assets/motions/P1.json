@@ -1,0 +1,34 @@
+{
+ "file": "P1.blend",
+ "actions": {
+  "P1": {
+   "beats": {
+    "falling back first": "576-599",
+    "lands on its back (soft), limbs settle": "600-623",
+    "lies": "600-631",
+    "sit-up: head first 632-642, torso 640-676 (left arm pushes), knees up, settle": "632-684",
+    "head bows to the chest": "699-724",
+    "seated, breathing": "724-767"
+   },
+   "q": 0.05,
+   "h": 0.0,
+   "sources": [
+    "o-land-s29",
+    "o-situp-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    576,
+    767
+   ],
+   "polish": {
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

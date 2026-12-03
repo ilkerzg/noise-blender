@@ -1,0 +1,45 @@
+{
+ "file": "ST_queue_idle.blend",
+ "actions": {
+  "ST_queue_idle": {
+   "use": "48 f loop, offset per figure",
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-idle-s6"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": 8,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loop_travel_m": [
+    -0.00013060788797531614,
+    0.0021639275368334487
+   ],
+   "frames": [
+    0,
+    47
+   ]
+  },
+  "ST_queue_lurch": {
+   "beats": {
+    "belt lurch": 8,
+    "sways back": "8-11",
+    "settles": "11-23"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-idle-s6"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    0,
+    23
+   ]
+  }
+ }
+}

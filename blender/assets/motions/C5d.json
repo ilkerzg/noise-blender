@@ -1,0 +1,55 @@
+{
+ "file": "C5d.blend",
+ "actions": {
+  "C5d": {
+   "beats": {
+    "lying, continues C5e (head to the first light)": "4464-4607",
+    "slow small smile": "4470-4500",
+    "head settles towards the light": "4486-4540"
+   },
+   "staging": "at C5e's spot: same CHAR_ROOT as C5e (lying, rig-local feet at the origin)",
+   "q": 0.97,
+   "h": 0.94,
+   "sources": [
+    "c5-hand-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    4464,
+    4607
+   ],
+   "polish": {
+    "blinks": [
+     4486,
+     [
+      "half",
+      4530
+     ]
+    ],
+    "saccades": [
+     [
+      4500,
+      2.2
+     ],
+     [
+      4512,
+      2.2
+     ],
+     [
+      4560,
+      2.2
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "smile",
+     "squint"
+    ]
+   }
+  }
+ }
+}

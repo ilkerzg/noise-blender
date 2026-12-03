@@ -1,0 +1,83 @@
+{
+ "shot": "O1",
+ "frames": [
+  1008,
+  1151
+ ],
+ "set": "pit",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "LAND": "where he lands in the heap (600)",
+  "PALM": "the six-fingered hand's palm (C1o)",
+  "GRATE": "the grate's centre, -Y facing outside",
+  "LINE": "the amber line on the horizon (O1)",
+  "CAM_V2": "your v2-port camera (O1's first cut)"
+ },
+ "notes": "Outside: the widest shot (v2, 2 bars, the line appears inside it), then him from behind turning to it.",
+ "defaults": {
+  "focus": {
+   "fstop": 5.6
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "O1-01",
+   "setup": "THE PLAIN",
+   "size": "EWS",
+   "angle": "0.5 FH high, horizon at 70 % (v2)",
+   "lens": 40,
+   "screen": [
+    0.5,
+    0.7
+   ],
+   "rig": {
+    "use": "CAM_V2"
+   },
+   "focus": {
+    "distance": 60.0,
+    "fstop": 8.0
+   },
+   "move": "the v2 drift",
+   "why": "the empty plain, the clouds, the machine's black mass; him tiny; the amber line (1056)",
+   "cue": "1008 release; 1056 the line",
+   "shows": "full (tiny)",
+   "frames": [
+    1008,
+    1103
+   ]
+  },
+  {
+   "id": "O1-02",
+   "setup": "HE TURNS TO IT",
+   "size": "MS (low)",
+   "angle": "behind him, the line beyond",
+   "lens": 50,
+   "screen": [
+    0.55,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 150,
+    "el": -5,
+    "dist": 2.4,
+    "yaw": "subject",
+    "ref": 1104
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0
+   },
+   "move": "locked",
+   "why": "the head turns to the line and lifts (1104-1126); hold to the last frame",
+   "cue": "1104 creak",
+   "shows": "head, the line",
+   "frames": [
+    1104,
+    1151
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+import fcntl
+import os
+import subprocess
+import sys
+import time
+
+BL = os.environ.get("BLRUN_BLENDER", "/Applications/Blender.app/Contents/MacOS/Blender")
+SLOTS = ["/tmp/noise-blender-1.lock"]
+
+
+def take_slot():
+    while True:
+        for path in SLOTS:
+            f = open(path, "a")
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                return f
+            except BlockingIOError:
+                f.close()
+        time.sleep(3)
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit('usage: blender/lib/blrun <script.py> [-- script args ...]\n  BLRUN_GPU=1            also hold the GPU lock\n  BLRUN_BLENDER=<path>   the Blender binary')
+    script, rest = sys.argv[1], sys.argv[2:]
+    gpu = None
+    if os.environ.get("BLRUN_GPU") == "1":
+        gpu = open("/tmp/noise-gpu.lock", "a")
+        fcntl.flock(gpu, fcntl.LOCK_EX)
+    slot = take_slot()
+    rc = subprocess.call([BL, "-b", "--factory-startup", "--python-exit-code", "1", "-P", script] + rest)
+    slot.close()
+    if gpu:
+        gpu.close()
+    sys.exit(rc)
+
+
+if __name__ == "__main__":
+    main()

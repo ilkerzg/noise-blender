@@ -1,0 +1,139 @@
+{
+ "shot": "C2",
+ "frames": [
+  3168,
+  3407
+ ],
+ "set": "nature",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "The kintsugi in three: seated in the grass with a slow push to the chest as the first seams fill and the hand comes to the chest (2 bars), the seams ECU (1 bar), his face as he heals and breathes out (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.0
+  },
+  "handheld": {
+   "amp": 0.3,
+   "freq": 0.55,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C2-01",
+   "setup": "SEATED IN THE GRASS",
+   "size": "MS -> CU",
+   "angle": "front 3/4, grass soft in the foreground",
+   "lens": 50,
+   "screen": [
+    0.42,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 30,
+    "el": -4,
+    "dist": 2.2,
+    "yaw": "subject",
+    "ref": 3168,
+    "keys": [
+     {
+      "f": 3263,
+      "dist": 1.5,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8,
+    "rack": [
+     {
+      "f": 3236,
+      "to": "MAN:bead",
+      "dur": 16
+     }
+    ]
+   },
+   "move": "a slow push in; rack from his face to the speck",
+   "why": "seated, looking at his chest; the first seam (3204); his hand comes to the chest (3240-3256)",
+   "cue": "3168 the kintsugi: deep drama",
+   "shows": "face, chest, hand",
+   "frames": [
+    3168,
+    3263
+   ]
+  },
+  {
+   "id": "C2-02",
+   "setup": "THE SEAMS",
+   "size": "ECU",
+   "angle": "chest, frontal",
+   "lens": 100,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:bead",
+    "az": 5,
+    "el": 0,
+    "dist": 0.8,
+    "yaw": "subject",
+    "ref": 3264,
+    "keys": [
+     {
+      "f": 3311,
+      "dist": 0.7,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:bead",
+    "fstop": 2.0
+   },
+   "move": "a slow push",
+   "why": "the cracks fill with gold from the speck outward",
+   "cue": "3264-3300 seams",
+   "shows": "chest",
+   "frames": [
+    3264,
+    3311
+   ]
+  },
+  {
+   "id": "C2-03",
+   "setup": "HEALED",
+   "size": "CU",
+   "angle": "low frontal 3/4",
+   "lens": 85,
+   "screen": [
+    0.55,
+    0.42
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 20,
+    "el": -8,
+    "dist": 1.5,
+    "yaw": "subject",
+    "ref": 3312
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 1.8
+   },
+   "move": "locked, floating",
+   "why": "his face as the seams spread; the long breath out, the head lifts (3372-3400)",
+   "cue": "3372 breath; 3384 the last seam",
+   "shows": "face",
+   "frames": [
+    3312,
+    3407
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "a1-reach-s6",
+  "shot": "A1",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A figure stands still, slowly turns its body a little toward something far ahead, lifts its head to look at it, slowly raises its left hand toward it, lowers the hand, shifts its weight back and takes one cautious step forward, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a1-reach-s29",
+  "shot": "A1",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A figure stands still, slowly turns its body a little toward something far ahead, lifts its head to look at it, slowly raises its left hand toward it, lowers the hand, shifts its weight back and takes one cautious step forward, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a2-walk-s6",
+  "shot": "A2",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A figure walks slowly forward across flat ground in a straight line, the weight shifting from hip to hip, the head fixed on something far ahead, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a2-walk-s29",
+  "shot": "A2",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A figure walks slowly forward across flat ground in a straight line, the weight shifting from hip to hip, the head fixed on something far ahead, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a3-kneel-s6",
+  "shot": "A3",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A figure walking slowly stops, looks down at the ground, steps forward with its right foot and kneels down on its left knee, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a3-kneel-s29",
+  "shot": "A3",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A figure walking slowly stops, looks down at the ground, steps forward with its right foot and kneels down on its left knee, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a3-touch-s6",
+  "shot": "A3",
+  "seed": 6,
+  "duration": 5,
+  "prompt": "Kneeling on one knee, a figure slowly reaches down with its left hand and touches the ground with its fingertips, flinches the hand back, then touches again gently, tilts its head, and withdraws the hand, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a3-touch-s29",
+  "shot": "A3",
+  "seed": 29,
+  "duration": 5,
+  "prompt": "Kneeling on one knee, a figure slowly reaches down with its left hand and touches the ground with its fingertips, flinches the hand back, then touches again gently, tilts its head, and withdraws the hand, moving like a stiff wooden mannequin learning to move: slow, careful and deliberate, rigid arms and legs, a pause after every movement, no sway.",
+  "notes": "v4"
+ },
+ {
+  "id": "a4-rise-s6",
+  "shot": "A4",
+  "seed": 6,
+  "duration": 3,
+  "prompt": "A figure kneeling on one knee slowly stands up, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "a4-rise-s29",
+  "shot": "A4",
+  "seed": 29,
+  "duration": 3,
+  "prompt": "A figure kneeling on one knee slowly stands up, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "a4-walk-s6",
+  "shot": "A4",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A figure walks slowly up a gentle slope and stops at the top, looking far ahead, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "a4-walk-s29",
+  "shot": "A4",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A figure walks slowly up a gentle slope and stops at the top, looking far ahead, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "a4-breath-s6",
+  "shot": "A4",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A figure standing still takes a deep breath, its chest rising, and opens its arms a little at its sides with the palms forward, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ },
+ {
+  "id": "a4-breath-s29",
+  "shot": "A4",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A figure standing still takes a deep breath, its chest rising, and opens its arms a little at its sides with the palms forward, careful and a little stiff, like someone moving for the first time: small hesitations, cautious weight shifts, the arms held close.",
+  "notes": "v4"
+ }
+]

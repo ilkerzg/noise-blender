@@ -1,0 +1,66 @@
+[
+ {
+  "id": "c1-walk2-s6",
+  "shot": "C1",
+  "seed": 6,
+  "duration": 9,
+  "prompt": "A man walks at a steady, easy pace down a gentle grassy slope, his right hand brushing over the tops of the tall grass beside him, lifting his face up to the sky as he walks, then stops with his feet together, natural, relaxed and fluid.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c1-walk2-s29",
+  "shot": "C1",
+  "seed": 29,
+  "duration": 9,
+  "prompt": "A man walks at a steady, easy pace down a gentle grassy slope, his right hand brushing over the tops of the tall grass beside him, lifting his face up to the sky as he walks, then stops with his feet together, natural, relaxed and fluid.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c4-leap-s6",
+  "shot": "C4",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A man runs and leaps from stone to stone across a stream, then lands with one foot in the water, stumbles forward with his arms flying up, jumps up onto the bank and runs on, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c4-leap-s29",
+  "shot": "C4",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A man runs and leaps from stone to stone across a stream, then lands with one foot in the water, stumbles forward with his arms flying up, jumps up onto the bank and runs on, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c4-run2-s6",
+  "shot": "C4",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A man runs fast in a straight line across a meadow, turning his head to his right to look at a bird flying beside him and lifting his left arm out to the side like a wing, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c4-run2-s29",
+  "shot": "C4",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A man runs fast in a straight line across a meadow, turning his head to his right to look at a bird flying beside him and lifting his left arm out to the side like a wing, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c4-uphill-s6",
+  "shot": "C4",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A man runs up a hill, then slows down to a walk and walks on, breathing, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ },
+ {
+  "id": "c4-uphill-s29",
+  "shot": "C4",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A man runs up a hill, then slows down to a walk and walks on, breathing, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C, retime to v2 footfalls"
+ }
+]

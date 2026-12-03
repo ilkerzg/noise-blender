@@ -1,0 +1,82 @@
+{
+ "file": "B3.blend",
+ "actions": {
+  "B3": {
+   "beats": {
+    "steps": "R 2256 + 12 f, last R 2328, stands",
+    "turns to the tree": "2334-2368",
+    "palm on the bark": "2364-2418",
+    "slides off": "2418-2442",
+    "head snaps up to the leaf": "2394-2404",
+    "follows it down": "2404-2436"
+   },
+   "reference": "B3-01",
+   "contacts": "palm on the bark: staging contacts_measured.palm_on_bark_world (IK the hand to it)",
+   "q": 0.36,
+   "h": 0.085,
+   "sources": [
+    "b3-bark-s29",
+    "cmu/16_34",
+    "cmu/91_22"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      2256,
+      2344
+     ],
+     "h": 0.7,
+     "runs": [
+      [
+       2232,
+       2316,
+       "cmu/91_22"
+      ],
+      [
+       2316,
+       2328,
+       "cmu/16_34"
+      ]
+     ],
+     "sources": [
+      "cmu/16_34",
+      "cmu/91_22"
+     ]
+    }
+   ],
+   "frames": [
+    2256,
+    2447
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       2352,
+       2364,
+       2430,
+       2446
+      ],
+      "target": [
+       -0.071,
+       -3.0367,
+       1.32
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     }
+    ],
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "shot": "C1",
+ "frames": [
+  2976,
+  3167
+ ],
+ "set": "nature",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "Into the meadow (2 bars, a close front 3/4 tracking shot over the seed heads), then his face up into the light shafts, sinking out of frame as he sits down into the grass (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.3,
+   "freq": 0.55,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C1-01",
+   "setup": "INTO THE MEADOW",
+   "size": "MCU (tracking)",
+   "angle": "front-left 3/4, low in the grass, seed heads in the foreground",
+   "lens": 85,
+   "screen": [
+    0.6,
+    0.35
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 60,
+    "el": -2,
+    "dist": 3.4,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2,
+    "follow_z": 0.5
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0
+   },
+   "move": "tracking with him, riding his height; head and shoulders over the seed heads at f/2, the grass sliding soft through the lower frame",
+   "why": "down into the meadow, the light on his face",
+   "cue": "2976 warm joy: piano triplets",
+   "shows": "head, shoulders, grass",
+   "frames": [
+    2976,
+    3071
+   ]
+  },
+  {
+   "id": "C1-02",
+   "setup": "SHAFTS ON THE MEADOW",
+   "size": "CU",
+   "angle": "front, a little left, low: his face up into the light shafts",
+   "lens": 85,
+   "screen": [
+    0.45,
+    0.4
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 20,
+    "el": -4,
+    "dist": 2.6,
+    "yaw": "subject",
+    "ref": 3108
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "locked on his head's place at 3108: he looks up into the shafts, then sinks out of the bottom of frame as he sits (3160), leaving the light over the meadow",
+   "why": "the shafts move over the grass; he looks up, sits down (3160)",
+   "cue": "3072",
+   "shows": "face, the light",
+   "frames": [
+    3072,
+    3167
+   ]
+  }
+ ]
+}

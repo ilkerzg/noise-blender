@@ -1,0 +1,173 @@
+{
+ "file": "C1o.blend",
+ "actions": {
+  "C1o": {
+   "beats": {
+    "crouched": 768,
+    "head turns to the hand": "772-782",
+    "stands, turning to it": "778-800",
+    "right foot onto the palm": 806,
+    "left foot": 812,
+    "crouched, a hand on the fingers": "812-832",
+    "lift": 816,
+    "stands up on the rising palm": "832-848",
+    "turns to the wall, reaches up": "852-864",
+    "grip": 872,
+    "pulls (a foot up two rungs, the opposite hand up)": "876, 888, 900, 912, 924, 936",
+    "grips the grate bar": 948,
+    "hold": "948-959"
+   },
+   "contacts": [
+    {
+     "limb": "R_foot",
+     "f0": 806,
+     "f1": 870,
+     "target": "palm"
+    },
+    {
+     "limb": "L_foot",
+     "f0": 812,
+     "f1": 882,
+     "target": "palm"
+    },
+    {
+     "limb": "R_foot",
+     "f0": 876,
+     "f1": 892,
+     "target": "rung 1 grip_right"
+    },
+    {
+     "limb": "L_foot",
+     "f0": 888,
+     "f1": 904,
+     "target": "rung 2 grip_left"
+    },
+    {
+     "limb": "R_foot",
+     "f0": 900,
+     "f1": 916,
+     "target": "rung 3 grip_right"
+    },
+    {
+     "limb": "L_foot",
+     "f0": 912,
+     "f1": 928,
+     "target": "rung 4 grip_left"
+    },
+    {
+     "limb": "R_foot",
+     "f0": 924,
+     "f1": 959,
+     "target": "rung 5 grip_right"
+    },
+    {
+     "limb": "L_foot",
+     "f0": 936,
+     "f1": 959,
+     "target": "rung 6 grip_left"
+    },
+    {
+     "limb": "L_hand",
+     "f0": 868,
+     "f1": 878,
+     "target": "rung 4 grip_left"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 868,
+     "f1": 886,
+     "target": "rung 5 grip_right"
+    },
+    {
+     "limb": "L_hand",
+     "f0": 886,
+     "f1": 908,
+     "target": "rung 6 grip_left"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 894,
+     "f1": 918,
+     "target": "rung 7 grip_right"
+    },
+    {
+     "limb": "L_hand",
+     "f0": 916,
+     "f1": 959,
+     "target": "rung 8 grip_left"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 926,
+     "f1": 938,
+     "target": "rung 8 grip_right"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 948,
+     "f1": 959,
+     "target": "grate bar k -1, near its centre (he leans into the flue 936-948)"
+    }
+   ],
+   "reference": "C1o-01, C1o-02, C1o-03",
+   "q": 0.1,
+   "h": 0.0,
+   "sources": [
+    "mocap:cmu/14_33",
+    "mocap:cmu/69_70",
+    "mocap:cmu/69_75:m"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    768,
+    959
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "L",
+      "point": "palm",
+      "frames": [
+       858,
+       868,
+       959,
+       960
+      ],
+      "target": [
+       -1.8075,
+       0.842,
+       1.7415
+      ],
+      "err_hold_mm_max": 57.0,
+      "err_hold_mm_mean": 5.7,
+      "tips_mm_min": -40.8
+     },
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       858,
+       868,
+       959,
+       960
+      ],
+      "target": [
+       -1.2535,
+       1.2759,
+       2.0983
+      ],
+      "err_hold_mm_max": 67.6,
+      "err_hold_mm_mean": 3.4,
+      "tips_mm_min": -103.3
+     }
+    ],
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

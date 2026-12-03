@@ -1,0 +1,305 @@
+{
+  "about": "NOISE v4 beat accents, applied by shader/assemble.py (--beats / --no-beats; see the comment above BEATS there). frame: the hit (film frame, 120 BPM, 12 frames a beat); strength: in the kind's unit (pulse: peak exposure lift, shake: peak px at 1080, bloom: peak glow mix, push: peak scale - 1); decay: frames the accent lasts from the hit (push: frames it builds before the hit, released by the cut); key (bloom): luma = every highlight, warm = the saturated warm lights only. No accent runs across a cut. Left out on review: the click and whir at 396 (the lens is dark there: a pulse sits under the grain, a glow lights the whole white hall), the speck at 1152 (pale on white skin, the warm glow has nothing to catch); the heap's theme notes 720-744, the theme notes 4956/4968 and the horns' answer at 4992 (no on-screen event).",
+  "accents": [
+    {
+      "frame": 132,
+      "kind": "shake",
+      "strength": 2.5,
+      "decay": 5,
+      "note": "H1-01 the stamps (beat 4)"
+    },
+    {
+      "frame": 132,
+      "kind": "pulse",
+      "strength": 0.025,
+      "decay": 8,
+      "note": "H1-01 the stamps: the hall's light jumps"
+    },
+    {
+      "frame": 180,
+      "kind": "shake",
+      "strength": 2.5,
+      "decay": 5,
+      "note": "H1-02 the stamps (beat 4)"
+    },
+    {
+      "frame": 180,
+      "kind": "pulse",
+      "strength": 0.025,
+      "decay": 8,
+      "note": "H1-02 the stamps"
+    },
+    {
+      "frame": 228,
+      "kind": "shake",
+      "strength": 4.0,
+      "decay": 6,
+      "note": "R1-01 the first stamp seen close"
+    },
+    {
+      "frame": 228,
+      "kind": "pulse",
+      "strength": 0.03,
+      "decay": 8,
+      "note": "R1-01 the stamp's flash"
+    },
+    {
+      "frame": 276,
+      "kind": "shake",
+      "strength": 4.0,
+      "decay": 6,
+      "note": "R2-01 the stamp: a pass"
+    },
+    {
+      "frame": 276,
+      "kind": "pulse",
+      "strength": 0.03,
+      "decay": 8,
+      "note": "R2-01 the stamp's flash"
+    },
+    {
+      "frame": 372,
+      "kind": "shake",
+      "strength": 3.5,
+      "decay": 6,
+      "note": "R4-01 the stamp on the figure ahead"
+    },
+    {
+      "frame": 372,
+      "kind": "pulse",
+      "strength": 0.03,
+      "decay": 8,
+      "note": "R4-01 the stamp's flash"
+    },
+    {
+      "frame": 480,
+      "kind": "push",
+      "strength": 0.012,
+      "decay": 12,
+      "note": "M4-01 the dread rises: a creep in over the beat into the crush"
+    },
+    {
+      "frame": 480,
+      "kind": "shake",
+      "strength": 6.0,
+      "decay": 6,
+      "note": "T1-01 the floor opens with a jolt: the crush, the film's hardest cut"
+    },
+    {
+      "frame": 480,
+      "kind": "pulse",
+      "strength": 0.04,
+      "decay": 8,
+      "note": "T1-01 the crush"
+    },
+    {
+      "frame": 504,
+      "kind": "shake",
+      "strength": 4.5,
+      "decay": 5,
+      "note": "T1-01 the leaves slam shut"
+    },
+    {
+      "frame": 504,
+      "kind": "pulse",
+      "strength": 0.02,
+      "decay": 6,
+      "note": "T1-01 the slam"
+    },
+    {
+      "frame": 600,
+      "kind": "shake",
+      "strength": 3.5,
+      "decay": 5,
+      "note": "P1-01 the landing"
+    },
+    {
+      "frame": 600,
+      "kind": "pulse",
+      "strength": 0.02,
+      "decay": 6,
+      "note": "P1-01 the landing"
+    },
+    {
+      "frame": 696,
+      "kind": "bloom",
+      "key": "warm",
+      "strength": 0.5,
+      "decay": 20,
+      "note": "P1-03 the first colour: the speck lights amber (the theme's first statement)"
+    },
+    {
+      "frame": 972,
+      "kind": "shake",
+      "strength": 2.5,
+      "decay": 4,
+      "note": "G1-01 push on the grate"
+    },
+    {
+      "frame": 984,
+      "kind": "shake",
+      "strength": 3.0,
+      "decay": 4,
+      "note": "G1-01 push on the grate"
+    },
+    {
+      "frame": 1004,
+      "kind": "shake",
+      "strength": 4.5,
+      "decay": 4,
+      "note": "G1-01 the give (the cut to the plain on 1008)"
+    },
+    {
+      "frame": 1004,
+      "kind": "pulse",
+      "strength": 0.025,
+      "decay": 4,
+      "note": "G1-01 the give: daylight"
+    },
+    {
+      "frame": 1152,
+      "kind": "push",
+      "strength": 0.012,
+      "decay": 24,
+      "note": "O1-02 into Act A on 1152: he lifts his head to the line"
+    },
+    {
+      "frame": 1176,
+      "kind": "bloom",
+      "key": "warm",
+      "strength": 0.5,
+      "decay": 12,
+      "note": "A1-01 the speck flares: theme note"
+    },
+    {
+      "frame": 1188,
+      "kind": "bloom",
+      "key": "warm",
+      "strength": 0.5,
+      "decay": 12,
+      "note": "A1-01 the speck flares: theme note (to the cut on 1200)"
+    },
+    {
+      "frame": 1596,
+      "kind": "bloom",
+      "key": "warm",
+      "strength": 0.5,
+      "decay": 18,
+      "note": "A3-02 the fingertip touches the crack: its flare (the touch lands at 1596, measured on its warm light)"
+    },
+    {
+      "frame": 1920,
+      "kind": "push",
+      "strength": 0.012,
+      "decay": 24,
+      "note": "A4-04 the theme on the cello, into the ruins (Act B) on 1920"
+    },
+    {
+      "frame": 2220,
+      "kind": "bloom",
+      "key": "luma",
+      "at": [
+        860,
+        340,
+        220
+      ],
+      "strength": 0.4,
+      "decay": 14,
+      "note": "B2-02 the fingertip on the water: the harp's glint, kept to the hand and the first rings (unkeyed, it lit the whole stone rim)"
+    },
+    {
+      "frame": 2640,
+      "kind": "bloom",
+      "key": "luma",
+      "strength": 0.25,
+      "decay": 16,
+      "note": "B4-03 the take-off: uplift, the theme on the flute"
+    },
+    {
+      "frame": 2640,
+      "kind": "pulse",
+      "strength": 0.025,
+      "decay": 12,
+      "note": "B4-03 the take-off"
+    },
+    {
+      "frame": 2976,
+      "kind": "push",
+      "strength": 0.012,
+      "decay": 24,
+      "note": "B5-03 the majestic valley, into the meadow (Act C) on 2976"
+    },
+    {
+      "frame": 3456,
+      "kind": "bloom",
+      "key": "warm",
+      "at": [
+        970,
+        514,
+        180
+      ],
+      "strength": 0.4,
+      "decay": 20,
+      "note": "C3-02 the tutti flare: the speck flares through his linen on the cut (nature's warm bead flare, keyed 9 at 3456); the glow kept to the speck, the warm sky shares its colour"
+    },
+    {
+      "frame": 3456,
+      "kind": "pulse",
+      "strength": 0.015,
+      "decay": 12,
+      "note": "C3-02 the tutti"
+    },
+    {
+      "frame": 3863,
+      "kind": "shake",
+      "strength": 3.0,
+      "decay": 5,
+      "note": "C4b-01 the splash: the foot enters the water (M1 Blender motion)"
+    },
+    {
+      "frame": 3863,
+      "kind": "pulse",
+      "strength": 0.02,
+      "decay": 6,
+      "note": "C4b-01 the splash"
+    },
+    {
+      "frame": 4932,
+      "kind": "bloom",
+      "key": "luma",
+      "strength": 0.45,
+      "decay": 12,
+      "note": "D2-01 the sunrise climax: the sun breaks the horizon (to the cut on 4944)"
+    },
+    {
+      "frame": 4932,
+      "kind": "pulse",
+      "strength": 0.03,
+      "decay": 12,
+      "note": "D2-01 the sunrise climax"
+    },
+    {
+      "frame": 5052,
+      "kind": "bloom",
+      "key": "luma",
+      "strength": 0.35,
+      "decay": 24,
+      "note": "D2-03 the disc clears the sea"
+    },
+    {
+      "frame": 5424,
+      "kind": "bloom",
+      "key": "luma",
+      "strength": 0.3,
+      "decay": 36,
+      "note": "D3-03 the resolve onto C sharp major"
+    },
+    {
+      "frame": 5424,
+      "kind": "pulse",
+      "strength": 0.02,
+      "decay": 24,
+      "note": "D3-03 the resolve"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "frame": 5167,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 5173,
+  "side": "hand",
+  "kind": "touch",
+  "note": "L",
+  "gap_mm": -4.1,
+  "end": 5210
+ },
+ {
+  "frame": 5175,
+  "side": "hips",
+  "kind": "touch",
+  "gap_mm": 16.7
+ },
+ {
+  "frame": 5181,
+  "side": "L",
+  "kind": "strike",
+  "gap_mm": -20.3,
+  "end": 5212
+ },
+ {
+  "frame": 5208,
+  "side": "hand",
+  "kind": "touch",
+  "note": "R",
+  "gap_mm": -0.0
+ },
+ {
+  "frame": 5212,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 5215,
+  "side": "L",
+  "kind": "strike",
+  "gap_mm": 3.3
+ }
+]

@@ -1,0 +1,414 @@
+{
+ "instrumental": [
+  {
+   "cue": "mould",
+   "frames": [
+    0,
+    432
+   ],
+   "seconds": [
+    0.0,
+    18.0
+   ],
+   "take": "mould-0abb3da8-dab9-4aac-902d-2f15aee4e77c",
+   "take_time_s": 0.017,
+   "on_frame": 0,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -14.0,
+   "feel": "0-4 s mystery, a lone clock; 4-18 s the mould: monumental, oppressive, mechanical; the music box that doesn't fit"
+  },
+  {
+   "cue": "swell into the stop",
+   "frames": [
+    384,
+    432
+   ],
+   "seconds": [
+    16.0,
+    18.0
+   ],
+   "feel": "the music swells (its own sound reversed through a hall) and stops dead on the cut"
+  },
+  {
+   "cue": "fall",
+   "frames": [
+    432,
+    600
+   ],
+   "seconds": [
+    18.0,
+    25.0
+   ],
+   "take": "fall-76758102-534c-489b-afe3-6f224be28740",
+   "take_time_s": 4.152,
+   "on_frame": 480,
+   "semitones": 1,
+   "stretched_from_bpm": 120.0,
+   "lufs": -15.0,
+   "feel": "18-20 s dread creeps up under the freeze; 20 s the crushing impact (its onset on 480); 22-26 s the fall, vertigo"
+  },
+  {
+   "cue": "mock-up orch",
+   "frames": [
+    432,
+    480
+   ],
+   "seconds": [
+    18.0,
+    20.0
+   ],
+   "feel": "the freeze: everything stops but the drone, pulled down"
+  },
+  {
+   "cue": "mock-up perc",
+   "frames": [
+    478,
+    560
+   ],
+   "seconds": [
+    19.917,
+    23.333
+   ],
+   "feel": "the trapdoor: the crush, sample-exact on 480"
+  },
+  {
+   "cue": "mock-up misfit",
+   "frames": [
+    526,
+    601
+   ],
+   "seconds": [
+    21.917,
+    25.042
+   ],
+   "feel": "the fall: the thin tone enters as he falls, the misfit's motif three against four (528, 544, 560), its G#5 (576) sustained into the drop and cut off by the landing on 600"
+  },
+  {
+   "cue": "bridge J624 fall -> pit (the rise enters on its wonder, 29 s)",
+   "frames": [
+    576,
+    792
+   ],
+   "seconds": [
+    24.0,
+    33.0
+   ],
+   "take": "bridge_J624-2a105690-3d65-4c5b-8375-9528b8b14db6",
+   "cont_s": 24.0,
+   "feel": "the fall lands (25 s) and the bridge carries the pit's stillness and grief from 26 s; the pit cue enters on its wonder at 29 s, crossing over two bars"
+  },
+  {
+   "cue": "rise",
+   "frames": [
+    600,
+    1080
+   ],
+   "seconds": [
+    25.0,
+    45.0
+   ],
+   "take": "rise-1170fad8-c2ff-4df3-bc94-00ac99fea65a",
+   "take_time_s": 0.002,
+   "on_frame": 624,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -15.0,
+   "feel": "26 s grief in the dark; 29 s wonder, the misfit's melody with the speck; 32-40 s the climb, determination; 40-42 s the struggle; 42-48 s release, open air"
+  },
+  {
+   "cue": "bridge J1152 escape -> plain",
+   "frames": [
+    1056,
+    1344
+   ],
+   "seconds": [
+    44.0,
+    56.0
+   ],
+   "take": "bridge_J1152-27bc92a9-b254-4a3b-9aa0-03e78ad19e2b",
+   "cont_s": 44.0,
+   "feel": "the open-air release settles and thins into the vast, lonely plain"
+  },
+  {
+   "cue": "plain",
+   "frames": [
+    1152,
+    1848
+   ],
+   "seconds": [
+    48.0,
+    77.0
+   ],
+   "take": "plain-61fb8cb5-519c-4472-9d95-1bac1cbb78ae",
+   "take_time_s": 0.017,
+   "on_frame": 1152,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -17.0,
+   "feel": "48-66 s vast loneliness, curiosity; 66 s tenderness at the crack; 72-80 s the climb and awe at the crest (77 s), the theme on the cello"
+  },
+  {
+   "cue": "bridge J1920 plain -> ruins",
+   "frames": [
+    1824,
+    2016
+   ],
+   "seconds": [
+    76.0,
+    84.0
+   ],
+   "take": "bridge_J1920-1e557844-169f-44b9-83a1-11c2f6aaf21a",
+   "cont_s": 76.0,
+   "feel": "the cello's theme at the crest leads on into the curious ruins"
+  },
+  {
+   "cue": "ruins_a",
+   "frames": [
+    1920,
+    2376
+   ],
+   "seconds": [
+    80.0,
+    99.0
+   ],
+   "take": "ruins_a-b48d2217-4ac6-444e-908f-2372772ec075",
+   "take_time_s": 0.0,
+   "on_frame": 1920,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -16.5,
+   "feel": "80-86 s mystery and discovery; 86-94 s introspection at the water; 94-102 s wonder at the living tree"
+  },
+  {
+   "cue": "bridge J2448 tree -> bird",
+   "frames": [
+    2352,
+    2640
+   ],
+   "seconds": [
+    98.0,
+    110.0
+   ],
+   "take": "bridge_J2448-2773b8e9-a9d9-41f1-adc9-5809c3654c35",
+   "cont_s": 98.0,
+   "feel": "the warm strings of the living tree soften into the light, playful moment with the bird"
+  },
+  {
+   "cue": "ruins_b",
+   "frames": [
+    2448,
+    2952
+   ],
+   "seconds": [
+    102.0,
+    123.0
+   ],
+   "take": "ruins_b-e0f6ee48-0683-43bf-8b43-8aab71613dfa",
+   "take_time_s": 0.139,
+   "on_frame": 2448,
+   "semitones": 0,
+   "stretched_from_bpm": 120.5,
+   "lufs": -15.0,
+   "feel": "102-110 s playful tenderness with the bird; 110 s uplift at its take-off; 112-120 s the climb; 120 s the majestic valley"
+  },
+  {
+   "cue": "bridge J2976 valley -> meadow",
+   "frames": [
+    2928,
+    3168
+   ],
+   "seconds": [
+    122.0,
+    132.0
+   ],
+   "take": "bridge_J2976-ccf49da6-3793-4037-9a75-ed4ff176267c",
+   "cont_s": 122.0,
+   "feel": "the majestic valley chord settles into warm pastoral joy in the meadow"
+  },
+  {
+   "cue": "nature_a",
+   "frames": [
+    2976,
+    3384
+   ],
+   "seconds": [
+    124.0,
+    141.0
+   ],
+   "take": "nature_a-7c26a828-8608-4cfc-935e-1e3244365f05",
+   "take_time_s": 0.017,
+   "on_frame": 2976,
+   "semitones": 0,
+   "stretched_from_bpm": 119.5,
+   "lufs": -15.0,
+   "feel": "124-132 s warm joy in the meadow; 132-142 s the kintsugi healing, deep drama"
+  },
+  {
+   "cue": "lullaby motif (healing)",
+   "frames": [
+    3168,
+    3360
+   ],
+   "seconds": [
+    132.0,
+    140.0
+   ],
+   "take": "lullaby_inst-5df56319-7c13-4248-a101-9848602e8734-ney",
+   "take_time_s": 0.0,
+   "on_frame": 3168,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -24.0,
+   "feel": "132 s the cracks fill with gold: the lullaby's second motif phrase on the ney"
+  },
+  {
+   "cue": "bridge J3408 healing -> the theme",
+   "frames": [
+    3360,
+    3504
+   ],
+   "seconds": [
+    140.0,
+    146.0
+   ],
+   "take": "bridge_J3408-cf315b9b-0401-4bdf-a89f-a60b69b57213",
+   "cont_s": 140.0,
+   "feel": "the held dominant of the healing swells and resolves into the full statement of the theme"
+  },
+  {
+   "cue": "nature_b",
+   "frames": [
+    3408,
+    3912
+   ],
+   "seconds": [
+    142.0,
+    163.0
+   ],
+   "take": "nature_b-01d32cf4-cf8f-48da-9ca0-5d184fb730b2",
+   "take_time_s": 0.017,
+   "on_frame": 3408,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -13.0,
+   "feel": "142-152 s exuberant liberation, the theme's full statement (144 s); 152-167 s adventure: the run, the river, the bird alongside"
+  },
+  {
+   "cue": "bridge J4008 run -> dusk",
+   "frames": [
+    3888,
+    4104
+   ],
+   "seconds": [
+    162.0,
+    171.0
+   ],
+   "take": "bridge_J4008-29b716b4-4767-4319-bf8a-2cb5bf34d9f2",
+   "cont_s": 162.0,
+   "feel": "the run winds down over two bars and the orchestra breathes out into the dusk"
+  },
+  {
+   "cue": "nature_c",
+   "frames": [
+    4008,
+    4536
+   ],
+   "seconds": [
+    167.0,
+    189.0
+   ],
+   "take": "nature_c-53e10bca-60f8-4b0d-bd88-3e9d648556c7",
+   "take_time_s": 0.017,
+   "on_frame": 4008,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -18.0,
+   "feel": "167-180 s dusk, calm introspection; 180-188 s cosmic wonder, the star time-lapse; the sky pales"
+  },
+  {
+   "cue": "bridge J4608 stars -> dawn",
+   "frames": [
+    4512,
+    4800
+   ],
+   "seconds": [
+    188.0,
+    200.0
+   ],
+   "take": "bridge_J4608-74ce7b04-739e-4718-96e9-d1d30d7f08ed",
+   "cont_s": 188.0,
+   "feel": "the star-field strings and choir hush into the still pre-dawn by the sea; the dawn cue crosses in over four bars"
+  },
+  {
+   "cue": "sea",
+   "frames": [
+    4608,
+    5472
+   ],
+   "seconds": [
+    192.0,
+    228.0
+   ],
+   "take": "sea-2cc2862d-8a9d-4e60-86df-8ef9915f210c",
+   "take_time_s": 0.018,
+   "on_frame": 4608,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -14.0,
+   "feel": "192-205 s hushed anticipation before dawn; 205.5 s the sunrise, epic catharsis; 214-226 s peace with the bird; 226 s the theme resolves onto C sharp major, held to the end"
+  }
+ ],
+ "lullaby": [
+  {
+   "cue": "nature_c",
+   "frames": [
+    4008,
+    4152
+   ],
+   "seconds": [
+    167.0,
+    173.0
+   ],
+   "take": "nature_c-53e10bca-60f8-4b0d-bd88-3e9d648556c7",
+   "take_time_s": 0.017,
+   "on_frame": 4008,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -18.0,
+   "feel": "167-180 s dusk, calm introspection; 180-188 s cosmic wonder, the star time-lapse; the sky pales"
+  },
+  {
+   "cue": "bridge J4224 night -> lullaby (the take enters at 180 s)",
+   "frames": [
+    4128,
+    4512
+   ],
+   "seconds": [
+    172.0,
+    188.0
+   ],
+   "take": "bridge_J4224-57372ae0-c3eb-4df3-9e91-64e7682f2d2d",
+   "cont_s": 172.0,
+   "feel": "the night music softens into the lullaby's colour (nylon guitar, drone) from 172 s and carries the night's slow end; the voiceless lullaby take crosses in over 180-188 s"
+  },
+  {
+   "cue": "lullaby",
+   "frames": [
+    4320,
+    5472
+   ],
+   "seconds": [
+    180.0,
+    228.0
+   ],
+   "take": "lullaby_inst-5df56319-7c13-4248-a101-9848602e8734-ney",
+   "take_time_s": 18.0,
+   "on_frame": 4560,
+   "semitones": 0,
+   "stretched_from_bpm": 120.0,
+   "lufs": -15.0,
+   "feel": "the lullaby finale, no voice: the night ends slowly (180-190 s, a drone, slow picking, the ney's motif far away); 190 s the saz plays the motif; 194 s the ney plays the verse, hushed; the rising line into the sunrise (205.5 s); 206 s the chorus, open, frame drum and harp; 216 s the saz answers; 222 s the ney's last line, resolving on C sharp major (226 s)"
+  }
+ ]
+}

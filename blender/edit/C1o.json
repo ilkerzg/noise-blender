@@ -1,0 +1,145 @@
+{
+ "shot": "C1o",
+ "frames": [
+  768,
+  959
+ ],
+ "set": "pit",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "LAND": "where he lands in the heap (600)",
+  "PALM": "the six-fingered hand's palm (C1o)",
+  "GRATE": "the grate's centre, -Y facing outside",
+  "LINE": "the amber line on the horizon (O1)",
+  "CAM_V2": "your v2-port camera (O1's first cut)"
+ },
+ "notes": "The climb in three: the hand rises (1 bar), the lift (1 bar), the climb up the bird-rungs to the grate (2 bars, from below, off the flue's axis: the hand contacts read as shape).",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C1o-01",
+   "setup": "THE HAND RISES",
+   "size": "MS",
+   "angle": "frontal, above",
+   "lens": 65,
+   "screen": [
+    0.6,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 0,
+    "el": 20,
+    "dist": 3.2,
+    "aim": "MAN:head@0.4",
+    "smooth": 6,
+    "yaw": "subject",
+    "ref": 768,
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0,
+    "rack": [
+     {
+      "f": 776,
+      "to": "PALM",
+      "dur": 10
+     }
+    ]
+   },
+   "move": "locked; rack to the hand as his head turns to it",
+   "why": "a big six-fingered hand surfaces and opens; he stands and steps onto it",
+   "cue": "768 the theme again",
+   "shows": "full, the hand",
+   "preview": 812,
+   "frames": [
+    768,
+    815
+   ]
+  },
+  {
+   "id": "C1o-02",
+   "setup": "THE LIFT",
+   "size": "WS (low)",
+   "angle": "front-left of him on the pit side, slightly below, rising with him",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 0,
+    "el": 10,
+    "dist": 4.5,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": -36,
+    "ref": 816,
+    "keys": [
+     {
+      "f": 826,
+      "el": 10
+     },
+     {
+      "f": 846,
+      "el": -8,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 5.6
+   },
+   "move": "rises with him (v2), eased",
+   "why": "the hand lifts him up the wall; the speck draws its trail",
+   "cue": "816",
+   "shows": "full (silhouette)",
+   "frames": [
+    816,
+    863
+   ]
+  },
+  {
+   "id": "C1o-03",
+   "setup": "THE CLIMB",
+   "size": "MCU (tracking)",
+   "angle": "behind him on the pit side, a little below his head: his back, head and hands on the rungs above",
+   "lens": 35,
+   "screen": [
+    0.6,
+    0.58
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 165,
+    "el": -15,
+    "dist": 2.2,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "subject",
+    "ref": 876
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0
+   },
+   "move": "rises with him",
+   "why": "the three-winged birds brace as rungs (864), six reaches on the beat, the grip on the grate's bar (948), the head lifts to the grey light",
+   "cue": "864 the theme; the taps",
+   "shows": "full (silhouette)",
+   "frames": [
+    864,
+    959
+   ]
+  }
+ ]
+}

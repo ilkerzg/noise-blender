@@ -1,0 +1,27 @@
+{
+ "file": "M2.blend",
+ "actions": {
+  "M2": {
+   "beats": {
+    "glance up": "396-408",
+    "strains into the bird": "408-420",
+    "trembles": "420-455",
+    "frozen dead": "432-455 (tremble only)"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-idle-s6",
+    "o-m2-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    396,
+    455
+   ]
+  }
+ }
+}

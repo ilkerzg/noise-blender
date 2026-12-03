@@ -1,0 +1,117 @@
+{
+ "shot": "A1",
+ "frames": [
+  1152,
+  1295
+ ],
+ "set": "plain",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (action 'A', fitted)",
+  "SUN": "empty on the sun / the line's hot point (keyed)",
+  "LINE": "empty on the amber line straight ahead (2 km, horizon height)",
+  "CRACK": "empty on the lit crack at the fingertip (-.41, 12.77, 0)",
+  "RUINS": "B1's arch in the basin"
+ },
+ "notes": "Seen close for the first time outside: the speck flaring on the theme (1 bar), then one over-the-shoulder held through the turn, the raised hand and the first steps towards the line (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.12,
+   "freq": 0.35,
+   "loc": 0.002
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "A1-01",
+   "setup": "THE SPECK",
+   "size": "ECU insert",
+   "angle": "his front, chest height",
+   "lens": 100,
+   "screen": [
+    0.45,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:bead",
+    "az": 74,
+    "el": -4,
+    "dist": 0.7,
+    "follow": "xyz",
+    "smooth": 4,
+    "yaw": "object",
+    "ref": 1152,
+    "keys": [
+     {
+      "f": 1158,
+      "az": 74
+     },
+     {
+      "f": 1196,
+      "az": 4,
+      "ease": "sine"
+     },
+     {
+      "f": 1199,
+      "dist": 0.9,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:bead",
+    "fstop": 2.0
+   },
+   "move": "orbits with him as he turns to the line (1158-1196), staying in front of the speck; a slow pull back",
+   "why": "the speck flares on the theme's notes (1152-1200)",
+   "cue": "1152 the theme on the music box",
+   "shows": "chest, speck",
+   "frames": [
+    1152,
+    1199
+   ]
+  },
+  {
+   "id": "A1-02",
+   "setup": "THE HAND TO THE LINE",
+   "size": "OTS",
+   "angle": "low behind his right shoulder (v2's)",
+   "lens": 50,
+   "screen": [
+    0.62,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -165,
+    "el": 4,
+    "dist": 1.8,
+    "aim": "LINE",
+    "yaw": "object",
+    "ref": 1212,
+    "keys": [
+     {
+      "f": 1295,
+      "dist": 1.4,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "LINE",
+    "fstop": 2.8
+   },
+   "move": "slow push (v2); focus on the line: the raised hand a soft moving silhouette in the foreground",
+   "why": "he turns to the line, lifts his right hand up and forward to it, at head height right of his head (1206-1268), lowers it, takes the first step (1272)",
+   "cue": "1200 the drone",
+   "shows": "hand, the line, his shoulder",
+   "frames": [
+    1200,
+    1295
+   ]
+  }
+ ]
+}

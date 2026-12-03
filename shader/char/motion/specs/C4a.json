@@ -1,0 +1,165 @@
+{
+ "file": "C4a",
+ "actions": [
+  {
+   "name": "C4a",
+   "frames": [
+    3648,
+    3791
+   ],
+   "q": 0.8,
+   "h": 0.56,
+   "segments": [
+    {
+     "loco": {
+      "frames": [
+       3648,
+       3791
+      ],
+      "strikes": [
+       [
+        3648,
+        "R"
+       ],
+       [
+        3656,
+        "L"
+       ],
+       [
+        3664,
+        "R"
+       ],
+       [
+        3672,
+        "L"
+       ],
+       [
+        3680,
+        "R"
+       ],
+       [
+        3688,
+        "L"
+       ],
+       [
+        3696,
+        "R"
+       ],
+       [
+        3704,
+        "L"
+       ],
+       [
+        3712,
+        "R"
+       ],
+       [
+        3720,
+        "L"
+       ],
+       [
+        3728,
+        "R"
+       ],
+       [
+        3736,
+        "L"
+       ],
+       [
+        3744,
+        "R"
+       ],
+       [
+        3752,
+        "L"
+       ],
+       [
+        3760,
+        "R"
+       ],
+       [
+        3768,
+        "L"
+       ],
+       [
+        3776,
+        "R"
+       ],
+       [
+        3784,
+        "L"
+       ],
+       [
+        3792,
+        "R"
+       ]
+      ],
+      "start": false,
+      "stop": false,
+      "style": "run",
+      "warp": [
+       0.87,
+       1.25
+      ]
+     }
+    }
+   ],
+   "straighten": 48,
+   "floor": "global",
+   "meta": {
+    "beats": {
+     "runs through the grass": "3648-3791",
+     "arm out like a wing to the bird": "3728"
+    }
+   },
+   "staging": {
+    "file": "~/Movies/fal-studio/scene/noise/opening/blender/sets/nature/staging/C4a.json",
+    "yaw": false
+   },
+   "v_off": 0.35,
+   "z_in": 0.03,
+   "z_off": 0.05,
+   "twos": false,
+   "layers": [
+    {
+     "clip": "mocap:cmu/54_04",
+     "keys": [
+      [
+       3736,
+       2.0
+      ],
+      [
+       3772,
+       4.2
+      ]
+     ],
+     "replace": true,
+     "joints": [
+      "L_Collar",
+      "L_Shoulder",
+      "L_Elbow",
+      "L_Wrist"
+     ],
+     "weight": [
+      [
+       3738,
+       0
+      ],
+      [
+       3747,
+       1
+      ],
+      [
+       3762,
+       1
+      ],
+      [
+       3771,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

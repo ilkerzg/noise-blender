@@ -1,0 +1,70 @@
+{
+ "file": "R4",
+ "actions": [
+  {
+   "name": "R4",
+   "frames": [
+    336,
+    383
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "o-idle-s29",
+     "keys": [
+      [
+       336,
+       0.0
+      ],
+      [
+       383,
+       1.95
+      ]
+     ]
+    }
+   ],
+   "inplace": true,
+   "tweaks": [
+    {
+     "joints": {
+      "Neck": 0.5,
+      "Head": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       346,
+       0
+      ],
+      [
+       352,
+       -9
+      ],
+      [
+       372,
+       -9
+      ],
+      [
+       380,
+       0
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "head tilts up to the lens": "346-352",
+     "back": "372-380",
+     "the figure ahead passes": 372
+    }
+   }
+  }
+ ]
+}

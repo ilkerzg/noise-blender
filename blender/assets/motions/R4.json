@@ -1,0 +1,30 @@
+{
+ "file": "R4.blend",
+ "actions": {
+  "R4": {
+   "beats": {
+    "head tilts up to the lens": "346-352",
+    "back": "372-380",
+    "the figure ahead passes": 372
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-idle-s29"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    336,
+    383
+   ],
+   "polish": {
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

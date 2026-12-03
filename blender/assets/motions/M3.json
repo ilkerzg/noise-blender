@@ -1,0 +1,67 @@
+{
+ "file": "M3.blend",
+ "actions": {
+  "M3": {
+   "beats": {
+    "folds back to human": "456-466",
+    "looks at its hands, palms up": "466-479"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-m3-s6"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    456,
+    479
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "L",
+      "point": "palm",
+      "frames": [
+       462,
+       471,
+       479,
+       480
+      ],
+      "target": [
+       0.13,
+       -0.3,
+       1.02
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": -35.8
+     },
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       462,
+       471,
+       479,
+       480
+      ],
+      "target": [
+       -0.13,
+       -0.3,
+       1.02
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": -35.8
+     }
+    ],
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

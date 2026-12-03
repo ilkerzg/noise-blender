@@ -1,0 +1,93 @@
+{
+ "shot": "M2",
+ "frames": [
+  396,
+  455
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "The mistake held wide enough for the three wings to read; on 432 the cut to the frozen hall, held through M3 (the light goes out) and M4 (it looks at its hands): identical cameras, no cuts at 456/468.",
+ "defaults": {
+  "focus": {
+   "fstop": 5.6
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "M2-01",
+   "setup": "THREE WINGS",
+   "size": "WS (low)",
+   "angle": "low front-left, looking up: the shape under the lit lens",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 30,
+    "el": -10,
+    "dist": 5.5,
+    "aim": {
+     "ref": "MAN:head@0.4",
+     "off": [
+      0,
+      0,
+      1.0
+     ]
+    },
+    "yaw": 0,
+    "ref": 408
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 2.8
+   },
+   "move": "locked, low; the machinery soft behind",
+   "why": "the lens shows a bird; he strains and becomes a bird with three wings (408-420); the third trembles",
+   "cue": "396 click and whir; 408-432 the strain",
+   "shows": "full (the bird)",
+   "frames": [
+    396,
+    431
+   ]
+  },
+  {
+   "id": "M2-02",
+   "setup": "THE FREEZE",
+   "size": "EWS",
+   "angle": "high, the stations in depth",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "STATION",
+    "az": 120,
+    "el": 15,
+    "dist": 14.0,
+    "yaw": 0
+   },
+   "focus": {
+    "distance": 14.0,
+    "fstop": 8.0
+   },
+   "move": "locked; continues through M3 and M4",
+   "why": "the stamp stops short; everything stops dead; only the third wing trembles",
+   "cue": "432 the freeze",
+   "shows": "crowd, full",
+   "frames": [
+    432,
+    455
+   ]
+  }
+ ]
+}

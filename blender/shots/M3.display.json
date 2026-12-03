@@ -1,0 +1,12 @@
+{
+ "ink_unit_m": 1.607142857142857,
+ "expo": 1.9,
+ "fig_gain": 1.1494252873563218,
+ "fig_expo": 0.215,
+ "expo_frames": {},
+ "fig_expo_frames": {},
+ "local_contrast": [
+  2.5,
+  30
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "file": "ST_ritual.blend",
+ "actions": {
+  "ST_ritual_tree": {
+   "beats": {
+    "glance up": "12-18",
+    "crouch": "20-23",
+    "reach into the shape": "24-33 (snap 33)",
+    "hold": "33-38",
+    "return": "38-45"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-tree-s6"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    0,
+    47
+   ]
+  },
+  "ST_ritual_house": {
+   "beats": {
+    "glance up": "12-18",
+    "crouch": "20-23",
+    "reach into the shape": "24-33 (snap 33)",
+    "hold": "33-38",
+    "return": "38-45"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-house-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    0,
+    47
+   ]
+  },
+  "ST_ritual_bird_pass": {
+   "beats": {
+    "glance up": "12-18",
+    "crouch": "20-23",
+    "reach into the shape": "24-33 (snap 33)",
+    "hold": "33-38",
+    "return": "38-45"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-bird-s29"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    0,
+    47
+   ]
+  }
+ }
+}

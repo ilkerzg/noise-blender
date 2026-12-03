@@ -1,0 +1,185 @@
+{
+ "file": "D1",
+ "actions": [
+  {
+   "name": "D1",
+   "frames": [
+    4608,
+    4847
+   ],
+   "q": 0.98,
+   "h": 0.96,
+   "turn": 0,
+   "twos": false,
+   "segments": [
+    {
+     "clip": "mocap:cmu/77_02",
+     "keys": [
+      [
+       4608,
+       0.0
+      ],
+      [
+       4704,
+       3.093
+      ],
+      [
+       4724,
+       3.45
+      ],
+      [
+       4847,
+       3.52
+      ]
+     ]
+    }
+   ],
+   "hips_offset": [
+    [
+     4718,
+     0,
+     0,
+     0
+    ],
+    [
+     4752,
+     0.025,
+     0.005,
+     0
+    ],
+    [
+     4847,
+     0.025,
+     0.005,
+     0
+    ]
+   ],
+   "tweaks": [
+    {
+     "joints": {
+      "Spine1": 0.4,
+      "Spine2": 0.35,
+      "Spine3": 0.25
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       4704,
+       0
+      ],
+      [
+       4722,
+       -11
+      ],
+      [
+       4847,
+       -11
+      ]
+     ]
+    }
+   ],
+   "head_look": {
+    "keys": [
+     [
+      4608,
+      -1.0,
+      -3.4,
+      0.0
+     ],
+     [
+      4652,
+      -1.4,
+      -3.3,
+      0.0
+     ],
+     [
+      4700,
+      -0.6,
+      -3.8,
+      0.0
+     ],
+     [
+      4716,
+      -0.3,
+      -1.8,
+      0.0
+     ],
+     [
+      4730,
+      -0.25,
+      -1.6,
+      0.0
+     ],
+     [
+      4748,
+      -0.35,
+      -1.7,
+      0.0
+     ],
+     [
+      4760,
+      -0.4,
+      -3.5,
+      0.3
+     ],
+     [
+      4778,
+      -0.6,
+      -8.0,
+      0.95
+     ],
+     [
+      4800,
+      -0.9,
+      -8.2,
+      1.0
+     ],
+     [
+      4818,
+      -1.2,
+      -8.0,
+      1.05
+     ],
+     [
+      4834,
+      -5.8,
+      -10.0,
+      1.62
+     ],
+     [
+      4847,
+      -5.8,
+      -10.0,
+      1.62
+     ]
+    ],
+    "w": [
+     [
+      4608,
+      0.95
+     ],
+     [
+      4847,
+      0.95
+     ]
+    ],
+    "spine": 0.12
+   },
+   "pin": true,
+   "meta": {
+    "beats": {
+     "standing at the waterline, eyes on the swash": "4608-4686",
+     "upright and still, head bowed, eyes at the water by his feet": "4700-4750",
+     "a slight weight shift onto his left leg": "4716-4750",
+     "head comes up, eyes along the shore": "4752-4778",
+     "head lifts to the horizon, turning to the sea (his right)": "4818-4834"
+    },
+    "staging": "standing in place facing -Y (rig-local feet at the origin); at the waterline like D2's start (along the shore, the sea on his right)"
+   }
+  }
+ ]
+}

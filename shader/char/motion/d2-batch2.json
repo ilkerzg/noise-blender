@@ -1,0 +1,42 @@
+[
+ {
+  "id": "d2-s3-s8",
+  "shot": "D2",
+  "seed": 8,
+  "duration": 5,
+  "notes": "segment 3: 5030-5135 open arms, palms forward, breath",
+  "prompt": "A man stands still and slowly opens his arms a little away from his body with palms turned forward, lifts his chest and face upward, takes a deep breath, and holds the pose calmly."
+ },
+ {
+  "id": "d2-s3-s31",
+  "shot": "D2",
+  "seed": 31,
+  "duration": 5,
+  "notes": "segment 3",
+  "prompt": "A man stands still and slowly opens his arms a little away from his body with palms turned forward, lifts his chest and face upward, takes a deep breath, and holds the pose calmly."
+ },
+ {
+  "id": "d2-s3-s77",
+  "shot": "D2",
+  "seed": 77,
+  "duration": 5,
+  "notes": "segment 3",
+  "prompt": "A man stands still and slowly opens his arms a little away from his body with palms turned forward, lifts his chest and face upward, takes a deep breath, and holds the pose calmly."
+ },
+ {
+  "id": "d2-s23-s12",
+  "shot": "D2",
+  "seed": 12,
+  "duration": 8,
+  "notes": "segments 2+3: 4932-5135",
+  "prompt": "A man standing with his head lowered slowly raises his head and looks to his right, turns his body to the right with a small step to face that way, then gently opens his arms a little away from his sides with palms forward, takes a deep breath and stays still."
+ },
+ {
+  "id": "d2-s23-s40",
+  "shot": "D2",
+  "seed": 40,
+  "duration": 8,
+  "notes": "segments 2+3",
+  "prompt": "A man standing with his head lowered slowly raises his head and looks to his right, turns his body to the right with a small step to face that way, then gently opens his arms a little away from his sides with palms forward, takes a deep breath and stays still."
+ }
+]

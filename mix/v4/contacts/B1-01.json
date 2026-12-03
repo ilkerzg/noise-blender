@@ -1,0 +1,70 @@
+[
+ {
+  "frame": 1920,
+  "side": "L",
+  "kind": "strike",
+  "target": "sand",
+  "end": 1924,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 1920,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 1936,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 1924,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 1931,
+  "side": "L",
+  "kind": "strike",
+  "target": "sand",
+  "end": 1948
+ },
+ {
+  "frame": 1936,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 1943,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 1960
+ },
+ {
+  "frame": 1948,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 1955,
+  "side": "L",
+  "kind": "strike",
+  "target": "sand",
+  "end": 1967
+ },
+ {
+  "frame": 1960,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 1965,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 1967
+ }
+]

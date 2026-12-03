@@ -1,0 +1,81 @@
+{
+ "shot": "R4",
+ "frames": [
+  336,
+  383
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "Our figure next in line, held through M1 (identical camera: no cut at 384): he moves up, tilts his head to the lens, the figure ahead passes, he steps under the lens.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "R4-01",
+   "setup": "NEXT IN LINE",
+   "size": "WS (shallow)",
+   "angle": "downstream, from the walkway side: the lit frosted panel behind him",
+   "lens": 35,
+   "screen": [
+    0.45,
+    0.4
+   ],
+   "rig": {
+    "pivot": {
+     "ref": "STATION",
+     "off": [
+      0,
+      0,
+      1.25
+     ]
+    },
+    "az": 30,
+    "el": 5,
+    "dist": 6.0,
+    "aim": {
+     "ref": "STATION",
+     "off": [
+      0,
+      0,
+      1.65
+     ]
+    },
+    "yaw": 0,
+    "ref": 346,
+    "keys": [
+     {
+      "f": 336,
+      "dist": 6.0
+     },
+     {
+      "f": 395,
+      "dist": 3.6,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "a slow push-in 6 -> 3.6 m through the head tilt, continuing through M1; focus follows his head",
+   "why": "he tilts his head up to the lens (346-352); the figure ahead passes (372)",
+   "cue": "336; 372 the stamp",
+   "shows": "full, face (egg)",
+   "frames": [
+    336,
+    383
+   ]
+  }
+ ]
+}

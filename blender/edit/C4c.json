@@ -1,0 +1,59 @@
+{
+ "shot": "C4c",
+ "frames": [
+  3936,
+  4007
+ ],
+ "set": "nature",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "One shot from behind into the gold.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.3,
+   "freq": 0.55,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C4c-01",
+   "setup": "INTO THE GOLD",
+   "size": "OTS (tracking)",
+   "angle": "close behind his right shoulder, the gold ahead",
+   "lens": 50,
+   "screen": [
+    0.3,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -170,
+    "el": 4,
+    "dist": 1.7,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2,
+    "follow_z": 0.5
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "following, his head a dark edge screen-left against the low gold light",
+   "why": "he slows to a walk into the late gold light",
+   "cue": "3936",
+   "shows": "head, shoulder, the gold",
+   "frames": [
+    3936,
+    4007
+   ]
+  }
+ ]
+}

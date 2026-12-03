@@ -1,0 +1,49 @@
+{
+ "shot": "L1",
+ "frames": [
+  0,
+  95
+ ],
+ "set": "hall",
+ "anchors": {
+  "VP": "an empty at the hall's white-hot vanishing point on the centre axis, at camera height, -Y facing back up the hall",
+  "ROW": "the first figure of a belt queue near the camera, -Y = the way the queue faces",
+  "CAM_V2": "your v2-port camera (L1 and H1's first cut keep its composition)"
+ },
+ "notes": "Black; the hall's lines draw themselves to the vanishing point. One locked frame: H1's opening camera.",
+ "defaults": {
+  "focus": {
+   "fstop": 8.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "L1-01",
+   "setup": "THE LINES",
+   "size": "EWS",
+   "angle": "centre axis, symmetrical",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.48
+   ],
+   "rig": {
+    "use": "CAM_V2"
+   },
+   "focus": {
+    "distance": 20.0,
+    "fstop": 8.0
+   },
+   "move": "locked (H1's opening camera)",
+   "why": "the drawing of the hall on the beat flicks",
+   "cue": "0, 12 flicks; 24-91 the lines",
+   "shows": "the hall (lines)",
+   "frames": [
+    0,
+    95
+   ]
+  }
+ ]
+}

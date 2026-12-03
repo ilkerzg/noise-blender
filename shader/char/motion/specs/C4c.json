@@ -1,0 +1,75 @@
+{
+ "file": "C4c",
+ "actions": [
+  {
+   "name": "C4c",
+   "frames": [
+    3936,
+    4007
+   ],
+   "q": 0.84,
+   "h": 0.7,
+   "segments": [
+    {
+     "loco": {
+      "frames": [
+       3936,
+       4007
+      ],
+      "strikes": [
+       [
+        3936,
+        "L"
+       ],
+       [
+        3948,
+        "R"
+       ],
+       [
+        3960,
+        "L"
+       ],
+       [
+        3973,
+        "R"
+       ],
+       [
+        3986,
+        "L"
+       ],
+       [
+        3999,
+        "R"
+       ],
+       [
+        4013,
+        "L"
+       ]
+      ],
+      "start": false,
+      "stop": false,
+      "style": "walk",
+      "warp": [
+       0.85,
+       1.35
+      ]
+     }
+    }
+   ],
+   "straighten": 48,
+   "meta": {
+    "beats": {
+     "walks on, breathing": "3936-4007"
+    }
+   },
+   "staging": {
+    "file": "~/Movies/fal-studio/scene/noise/opening/blender/sets/nature/staging/C4c.json",
+    "yaw": false
+   },
+   "v_off": 0.35,
+   "z_in": 0.03,
+   "z_off": 0.05,
+   "twos": false
+  }
+ ]
+}

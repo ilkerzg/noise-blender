@@ -1,0 +1,26 @@
+[
+ {
+  "frame": 2352,
+  "side": "L",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2447,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 2352,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2447,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 2359,
+  "side": "hand",
+  "kind": "touch",
+  "target": "bark",
+  "end": 2430,
+  "note": "R palm"
+ }
+]

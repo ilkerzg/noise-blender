@@ -1,0 +1,81 @@
+[
+ {
+  "frame": 4008,
+  "side": "L",
+  "kind": "strike",
+  "end": 4012,
+  "note": "planted when the cut opens; L down 4002-4012, min -20 mm"
+ },
+ {
+  "frame": 4008,
+  "side": "R",
+  "kind": "strike",
+  "end": 4024,
+  "note": "planted when the cut opens; R down 4002-4024, min -26 mm"
+ },
+ {
+  "frame": 4013,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 4021,
+  "side": "L",
+  "kind": "strike",
+  "end": 4035,
+  "note": "L down 4021-4035, min -35 mm"
+ },
+ {
+  "frame": 4025,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 4031,
+  "side": "R",
+  "kind": "strike",
+  "end": 4048,
+  "note": "R down 4031-4048, min -21 mm"
+ },
+ {
+  "frame": 4036,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 4044,
+  "side": "L",
+  "kind": "strike",
+  "end": 4060,
+  "note": "L down 4044-4060, min -31 mm"
+ },
+ {
+  "frame": 4049,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 4054,
+  "side": "R",
+  "kind": "strike",
+  "end": 4071,
+  "note": "R down 4054-4071, min -21 mm"
+ },
+ {
+  "frame": 4061,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 4068,
+  "side": "L",
+  "kind": "strike",
+  "end": 4084,
+  "note": "L down 4068-4084, min -24 mm"
+ },
+ {
+  "frame": 4072,
+  "side": "R",
+  "kind": "toe-off"
+ }
+]

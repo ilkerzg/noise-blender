@@ -1,0 +1,104 @@
+{
+ "shot": "B3",
+ "frames": [
+  2256,
+  2447
+ ],
+ "set": "ruins",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "TREE": "the bark where his palm lands (2364)",
+  "LEAF": "the falling leaf (2388-2436)"
+ },
+ "notes": "The living tree: close over his shoulder as he walks to it (2 bars); one held MCU beside the trunk (2 bars): the palm lands on the bark, the leaf falls past his face, he follows it down.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.2,
+   "freq": 0.45,
+   "loc": 0.003
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "B3-01",
+   "setup": "THE TREE",
+   "size": "OTS (tracking)",
+   "angle": "close behind his right shoulder, the tree ahead",
+   "lens": 50,
+   "screen": [
+    0.35,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -165,
+    "el": 4,
+    "dist": 1.4,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2,
+    "follow_z": 0.65
+   },
+   "focus": {
+    "target": "TREE",
+    "fstop": 4.0
+   },
+   "move": "following; his head and shoulders soft screen-left (chest-up to the end), the tree sharp ahead",
+   "why": "a real tree grown through the rubble; he goes to it and turns to it",
+   "cue": "2256 wonder at the tree",
+   "shows": "head, shoulder, the tree",
+   "frames": [
+    2256,
+    2351
+   ]
+  },
+  {
+   "id": "B3-02",
+   "setup": "THE PALM AND THE LEAF",
+   "size": "MS",
+   "angle": "from the open south-east: palm, bark and his face in profile",
+   "lens": 50,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "TREE",
+    "az": 29,
+    "el": 2,
+    "dist": 2.3,
+    "yaw": 0,
+    "ref": 2380
+   },
+   "focus": {
+    "target": "TREE",
+    "fstop": 2.8,
+    "rack": [
+     {
+      "f": 2372,
+      "to": "MAN:head@0.4",
+      "dur": 12
+     },
+     {
+      "f": 2412,
+      "to": "LEAF",
+      "dur": 12
+     }
+    ]
+   },
+   "move": "locked; racks palm -> his face -> the leaf",
+   "why": "the palm on the bark (2364), the leaf lets go (2388), his head follows it down (2404-2436)",
+   "cue": "2364 the horn on the palm; 2388 the celesta falls",
+   "shows": "hand, face (egg), leaf",
+   "frames": [
+    2352,
+    2447
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "shot": "D1",
+ "frames": [
+  4608,
+  4847
+ ],
+ "set": "sea",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "SUN": "an empty on the sun's disc (him + sun direction x 2 km; keyed if the sun moves)",
+  "HORIZON": "an empty on the horizon straight out to sea from him (~1.5 km)"
+ },
+ "notes": "Pre-dawn blue; the act fades up from black at 4608 with him already at the sea. He stands at the waterline the whole shot (breath, weight, the head lifting 4818-4834).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.28,
+   "freq": 0.4,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "D1-01",
+   "setup": "THE SHORE BEFORE DAWN",
+   "size": "WS",
+   "angle": "low behind him on the beach, dune grass soft in the foreground",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.58
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 160,
+    "el": 4,
+    "dist": 9.0,
+    "follow": "xy",
+    "smooth": 24,
+    "yaw": "object",
+    "keys": [
+     {
+      "f": 4703,
+      "el": 2,
+      "dist": 7.5,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 5.6
+   },
+   "move": "a slow push in, low; fades up from black (4608-4631)",
+   "why": "him at the waterline, the sea and the pale sky; waves roll in",
+   "cue": "4608 the sea cue: hushed anticipation",
+   "shows": "full (back)",
+   "frames": [
+    4608,
+    4703
+   ]
+  },
+  {
+   "id": "D1-02",
+   "setup": "PROFILE AT THE WATERLINE",
+   "size": "WS/MS (tele)",
+   "angle": "side-on from the sea side (his right), low over the wet sand, full figure; the dunes behind him",
+   "lens": 85,
+   "screen": [
+    0.55,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": -90,
+    "el": 2,
+    "dist": 10.0,
+    "follow": "xy",
+    "smooth": 12,
+    "yaw": "object",
+    "keys": [
+     {
+      "f": 4704,
+      "ty": 0.8
+     },
+     {
+      "f": 4799,
+      "ty": -0.8,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 2.8
+   },
+   "move": "a slow lateral dolly along him (parallax on the swash)",
+   "why": "standing at the edge of the sea",
+   "cue": "4704",
+   "shows": "full (profile)",
+   "frames": [
+    4704,
+    4799
+   ]
+  },
+  {
+   "id": "D1-03",
+   "setup": "THE HORIZON",
+   "size": "CU",
+   "angle": "close behind his left shoulder, low, looking over him to the sea: the back of his head against the pink sky",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 130,
+    "el": -3,
+    "dist": 1.6,
+    "ref": 4812,
+    "keys": [
+     {
+      "f": 4847,
+      "dist": 1.45,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0
+   },
+   "move": "locked, a breath of push",
+   "why": "his head lifts to the pale horizon (4818-4834)",
+   "cue": "4818 head lifts",
+   "shows": "head, shoulder, sky",
+   "frames": [
+    4800,
+    4847
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "shot": "B4",
+ "frames": [
+  2448,
+  2687
+ ],
+ "set": "ruins",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "BIRD": "the bird (rig or parent empty)",
+  "GIRDER": "the bird's landing point on the girder (2484)"
+ },
+ "notes": "The real bird: it lands (1 bar), the over-the-bird shot through his turn and their look (2 bars), the low wide behind him through the wing beat and the take-off, panning with the bird (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.2,
+   "freq": 0.45,
+   "loc": 0.003
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "B4-01",
+   "setup": "THE BIRD LANDS",
+   "size": "insert",
+   "angle": "from his side towards the girder",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "GIRDER",
+    "az": 90,
+    "el": 5,
+    "dist": 1.5,
+    "yaw": "object:MAN",
+    "ref": 2472
+   },
+   "focus": {
+    "target": "GIRDER",
+    "fstop": 2.8
+   },
+   "move": "locked on the perch: the bird flies into focus and lands",
+   "why": "a real two-winged bird flies in and lands on the girder (2484)",
+   "cue": "2484 the flute",
+   "shows": "bird",
+   "handheld": {
+    "amp": 0.18,
+    "freq": 0.5,
+    "loc": 0.001
+   },
+   "preview": 2490,
+   "frames": [
+    2448,
+    2495
+   ]
+  },
+  {
+   "id": "B4-02",
+   "setup": "OVER THE BIRD",
+   "size": "OTS",
+   "angle": "behind the bird, towards him",
+   "lens": 75,
+   "screen": [
+    0.6,
+    0.4
+   ],
+   "rig": {
+    "pivot": "BIRD",
+    "az": -90,
+    "el": 5,
+    "dist": 0.9,
+    "aim": "MAN:head@0.4",
+    "yaw": "object:MAN",
+    "ref": 2496
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "locked; the bird soft in the foreground",
+   "why": "he turns to face it; they look at each other; it tilts its head (2540); his arms begin to open (2566)",
+   "cue": "2498, 2540 chirps",
+   "shows": "face (egg), torso, bird",
+   "frames": [
+    2496,
+    2591
+   ]
+  },
+  {
+   "id": "B4-03",
+   "setup": "TAKE-OFF",
+   "size": "WS",
+   "angle": "low behind him, looking up; pans with the bird",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.4
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 160,
+    "el": -10,
+    "dist": 3.0,
+    "aim": "BIRD",
+    "smooth": 8,
+    "yaw": "subject",
+    "ref": 2600,
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 5.6
+   },
+   "move": "held, pans/tilts with the bird (smoothed)",
+   "why": "his arms like wings, one slow beat (2608-2632); the bird takes off and circles (2640); his arms lower",
+   "cue": "2640 uplift: the theme on the flute (inside the shot)",
+   "shows": "full (back), bird",
+   "frames": [
+    2592,
+    2687
+   ]
+  }
+ ]
+}

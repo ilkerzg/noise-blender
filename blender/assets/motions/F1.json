@@ -1,0 +1,24 @@
+{
+ "file": "F1.blend",
+ "actions": {
+  "F1": {
+   "beats": {
+    "slow mid-air tumble, limbs loose and trailing": "528-575"
+   },
+   "use": "body only: the set keys the root's fall and rotation",
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "o-land-s6"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    528,
+    575
+   ]
+  }
+ }
+}

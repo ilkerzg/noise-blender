@@ -1,0 +1,89 @@
+{
+ "file": "F1",
+ "actions": [
+  {
+   "name": "F1",
+   "frames": [
+    528,
+    575
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "o-land-s6",
+     "keys": [
+      [
+       528,
+       0.25
+      ],
+      [
+       575,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "airborne": true,
+   "inplace": true,
+   "tweaks": [
+    {
+     "joints": {
+      "L_Shoulder": 1.0
+     },
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "deg": [
+      [
+       528,
+       -10
+      ],
+      [
+       552,
+       -25
+      ],
+      [
+       575,
+       -15
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "R_Shoulder": 1.0
+     },
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "deg": [
+      [
+       528,
+       12
+      ],
+      [
+       552,
+       22
+      ],
+      [
+       575,
+       14
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "slow mid-air tumble, limbs loose and trailing": "528-575"
+    },
+    "use": "body only: the set keys the root's fall and rotation"
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "shot": "T1",
+ "frames": [
+  480,
+  527
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "The crush: one held high shot from the walkway: the leaves drop (480), slam (504); the line holds, the doors stay empty.",
+ "defaults": {
+  "focus": {
+   "fstop": 8.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "T1-01",
+   "setup": "THE TRAP",
+   "size": "WS (high)",
+   "angle": "high, from the walkway",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "TRAP",
+    "az": 90,
+    "el": 50,
+    "dist": 5.0,
+    "yaw": 0
+   },
+   "focus": {
+    "distance": 5.0,
+    "fstop": 8.0
+   },
+   "move": "locked",
+   "why": "the floor opens with a jolt (480), he is gone by 488; the leaves slam shut (504); the line holds",
+   "cue": "480 the crush (the film's hardest cut)",
+   "shows": "full, machine",
+   "frames": [
+    480,
+    527
+   ]
+  }
+ ]
+}

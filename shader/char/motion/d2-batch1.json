@@ -1,0 +1,66 @@
+[
+ {
+  "id": "d2-full-a-s3",
+  "shot": "D2",
+  "seed": 3,
+  "duration": 12,
+  "notes": "whole shot in one prompt",
+  "prompt": "A young man stands barefoot and relaxed at the edge of the sea, weight shifting gently from foot to foot, head tilted down looking at the water around his feet. Cold water washes over his feet: he flinches slightly, breathes in and glances down. Then he slowly lifts his head, squinting into the light on his right, turns his whole body to the right to face it, and gently opens his arms a little away from his sides with palms facing forward, taking a slow deep breath, calm and natural."
+ },
+ {
+  "id": "d2-full-a-s21",
+  "shot": "D2",
+  "seed": 21,
+  "duration": 12,
+  "notes": "whole shot in one prompt",
+  "prompt": "A young man stands barefoot and relaxed at the edge of the sea, weight shifting gently from foot to foot, head tilted down looking at the water around his feet. Cold water washes over his feet: he flinches slightly, breathes in and glances down. Then he slowly lifts his head, squinting into the light on his right, turns his whole body to the right to face it, and gently opens his arms a little away from his sides with palms facing forward, taking a slow deep breath, calm and natural."
+ },
+ {
+  "id": "d2-full-b-s5",
+  "shot": "D2",
+  "seed": 5,
+  "duration": 12,
+  "notes": "whole shot, shorter wording",
+  "prompt": "A man standing still looks down at his feet, startles slightly as if cold water touched them, then raises his head, turns his body to the right, and slowly spreads his arms slightly with palms forward while breathing deeply."
+ },
+ {
+  "id": "d2-full-b-s44",
+  "shot": "D2",
+  "seed": 44,
+  "duration": 12,
+  "notes": "whole shot, shorter wording",
+  "prompt": "A man standing still looks down at his feet, startles slightly as if cold water touched them, then raises his head, turns his body to the right, and slowly spreads his arms slightly with palms forward while breathing deeply."
+ },
+ {
+  "id": "d2-s1-s8",
+  "shot": "D2",
+  "seed": 8,
+  "duration": 5,
+  "notes": "segment 1: 4848-4935 stand, look down, cold-water start",
+  "prompt": "A man stands relaxed with his arms hanging at his sides, looking down at the ground in front of his feet, shifting his weight slightly, then gives a small startled flinch, lifting his arms a little and rocking back onto his heels, and settles again."
+ },
+ {
+  "id": "d2-s1-s31",
+  "shot": "D2",
+  "seed": 31,
+  "duration": 5,
+  "notes": "segment 1",
+  "prompt": "A man stands relaxed with his arms hanging at his sides, looking down at the ground in front of his feet, shifting his weight slightly, then gives a small startled flinch, lifting his arms a little and rocking back onto his heels, and settles again."
+ },
+ {
+  "id": "d2-s2-s8",
+  "shot": "D2",
+  "seed": 8,
+  "duration": 4,
+  "notes": "segment 2: 4932-5010 head up, turn right",
+  "prompt": "A man standing with his head lowered slowly raises his head and looks to his right, then turns his body to the right with a small step to face that direction, and stands still."
+ },
+ {
+  "id": "d2-s2-s31",
+  "shot": "D2",
+  "seed": 31,
+  "duration": 4,
+  "notes": "segment 2",
+  "prompt": "A man standing with his head lowered slowly raises his head and looks to his right, then turns his body to the right with a small step to face that direction, and stands still."
+ }
+]

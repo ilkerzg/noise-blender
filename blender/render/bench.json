@@ -1,0 +1,66 @@
+{
+ "GPU-RTXPRO6000": {
+  "rows": [
+   {
+    "res": "1080p",
+    "spp": 128,
+    "first_s": 11.46,
+    "steady_s": 10.39,
+    "frames_s": [
+     11.46,
+     10.51,
+     10.38,
+     10.29
+    ],
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.10, 97887 MiB",
+    "device": "OPTIX NVIDIA RTX PRO 6000 Blackwell Server Edition"
+   },
+   {
+    "res": "1080p",
+    "spp": 256,
+    "first_s": 16.31,
+    "steady_s": 13.99,
+    "frames_s": [
+     16.31,
+     15.21,
+     13.18,
+     13.57
+    ],
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.10, 97887 MiB",
+    "device": "OPTIX NVIDIA RTX PRO 6000 Blackwell Server Edition"
+   },
+   {
+    "res": "2160p",
+    "spp": 64,
+    "first_s": 28.64,
+    "steady_s": 26.84,
+    "frames_s": [
+     28.64,
+     28.12,
+     24.66,
+     27.75
+    ],
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.10, 97887 MiB",
+    "device": "OPTIX NVIDIA RTX PRO 6000 Blackwell Server Edition"
+   },
+   {
+    "res": "2160p",
+    "spp": 128,
+    "first_s": 32.02,
+    "steady_s": 31.55,
+    "frames_s": [
+     32.02,
+     30.71,
+     32.74,
+     31.21
+    ],
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.10, 97887 MiB",
+    "device": "OPTIX NVIDIA RTX PRO 6000 Blackwell Server Edition"
+   }
+  ],
+  "cold": {
+   "setup_s": 9.7
+  },
+  "rate": 4.0
+ }
+}

@@ -1,0 +1,185 @@
+[
+ {
+  "frame": 866,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "palm",
+  "target": "palm"
+ },
+ {
+  "frame": 866,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "palm",
+  "target": "palm"
+ },
+ {
+  "frame": 868,
+  "side": "hand",
+  "kind": "touch",
+  "end": 878,
+  "note": "rung",
+  "limb": "L_hand",
+  "target": "rung 4 grip_left"
+ },
+ {
+  "frame": 868,
+  "side": "hand",
+  "kind": "touch",
+  "end": 886,
+  "note": "rung",
+  "limb": "R_hand",
+  "target": "rung 5 grip_right"
+ },
+ {
+  "frame": 877,
+  "side": "R",
+  "kind": "strike",
+  "end": 883,
+  "note": "rung",
+  "target": "rung 1 grip_right"
+ },
+ {
+  "frame": 883,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "rung",
+  "target": "rung 1 grip_right"
+ },
+ {
+  "frame": 887,
+  "side": "hand",
+  "kind": "touch",
+  "end": 908,
+  "note": "rung",
+  "limb": "L_hand",
+  "target": "rung 6 grip_left"
+ },
+ {
+  "frame": 889,
+  "side": "L",
+  "kind": "strike",
+  "end": 899,
+  "note": "rung",
+  "target": "rung 2 grip_left"
+ },
+ {
+  "frame": 894,
+  "side": "hand",
+  "kind": "touch",
+  "end": 897,
+  "note": "rung",
+  "limb": "R_hand",
+  "target": "rung 7 grip_right"
+ },
+ {
+  "frame": 899,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "rung",
+  "target": "rung 2 grip_left"
+ },
+ {
+  "frame": 901,
+  "side": "R",
+  "kind": "strike",
+  "end": 912,
+  "note": "rung",
+  "target": "rung 3 grip_right"
+ },
+ {
+  "frame": 912,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "rung",
+  "target": "rung 3 grip_right"
+ },
+ {
+  "frame": 913,
+  "side": "L",
+  "kind": "strike",
+  "end": 923,
+  "note": "rung",
+  "target": "rung 4 grip_left"
+ },
+ {
+  "frame": 917,
+  "side": "hand",
+  "kind": "touch",
+  "end": 948,
+  "note": "rung",
+  "limb": "L_hand",
+  "target": "rung 8 grip_left"
+ },
+ {
+  "frame": 923,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "rung",
+  "target": "rung 4 grip_left"
+ },
+ {
+  "frame": 925,
+  "side": "R",
+  "kind": "strike",
+  "end": 933,
+  "note": "rung",
+  "target": "rung 5 grip_right"
+ },
+ {
+  "frame": 927,
+  "side": "hand",
+  "kind": "touch",
+  "end": 938,
+  "note": "rung",
+  "limb": "R_hand",
+  "target": "rung 8 grip_right"
+ },
+ {
+  "frame": 933,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "rung",
+  "target": "rung 5 grip_right"
+ },
+ {
+  "frame": 937,
+  "side": "L",
+  "kind": "strike",
+  "end": 942,
+  "note": "rung",
+  "target": "rung 6 grip_left"
+ },
+ {
+  "frame": 942,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "rung",
+  "target": "rung 6 grip_left"
+ },
+ {
+  "frame": 947,
+  "side": "L",
+  "kind": "strike",
+  "end": 960,
+  "note": "rung",
+  "target": "auto"
+ },
+ {
+  "frame": 948,
+  "side": "R",
+  "kind": "strike",
+  "end": 960,
+  "note": "rung",
+  "target": "auto"
+ },
+ {
+  "frame": 949,
+  "side": "hand",
+  "kind": "touch",
+  "end": 960,
+  "note": "bar",
+  "limb": "R_hand",
+  "target": "grate bar k -1, near its centre (he leans into the flue 936-948)"
+ }
+]

@@ -1,0 +1,165 @@
+{
+ "shot": "P1",
+ "frames": [
+  576,
+  767
+ ],
+ "set": "pit",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "LAND": "where he lands in the heap (600)",
+  "PALM": "the six-fingered hand's palm (C1o)",
+  "GRATE": "the grate's centre, -Y facing outside",
+  "LINE": "the amber line on the horizon (O1)",
+  "CAM_V2": "your v2-port camera (O1's first cut)"
+ },
+ "notes": "The pit in four: the drop and landing (1.5 bars, high), the sit-up as a silhouette (1 bar), the first colour (the one short shot: the speck lights, 1 s), the shapes leaning in (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "P1-01",
+   "setup": "THE DROP",
+   "size": "WS (high)",
+   "angle": "3 FH above, 30 deg down (v2)",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.58
+   ],
+   "rig": {
+    "pivot": "LAND",
+    "az": 0,
+    "el": 30,
+    "dist": 5.4,
+    "yaw": "object:MAN",
+    "ref": 600,
+    "keys": [
+     {
+      "f": 647,
+      "dist": 4.8,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "LAND",
+    "fstop": 5.6
+   },
+   "move": "a slow push (2 % a bar)",
+   "why": "he drops in through the shaft's light, lands (600), lies still",
+   "cue": "576 the pit; 600 the landing",
+   "shows": "full",
+   "frames": [
+    576,
+    647
+   ]
+  },
+  {
+   "id": "P1-02",
+   "setup": "HE SITS UP",
+   "size": "MS",
+   "angle": "behind-above him, against the shaft's light",
+   "lens": 50,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": -150,
+    "el": 20,
+    "dist": 3.5,
+    "yaw": "object:MAN",
+    "ref": 672
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 4.0
+   },
+   "move": "locked",
+   "why": "he sits up among the rejects",
+   "cue": "648 grief",
+   "shows": "full (back)",
+   "frames": [
+    648,
+    695
+   ]
+  },
+  {
+   "id": "P1-03",
+   "setup": "THE FIRST COLOUR",
+   "size": "ECU",
+   "angle": "3/4 above the chest",
+   "lens": 100,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:bead",
+    "az": 35,
+    "el": 30,
+    "dist": 1.3,
+    "yaw": "subject",
+    "ref": 696
+   },
+   "focus": {
+    "target": "MAN:bead",
+    "fstop": 2.0
+   },
+   "move": "locked",
+   "why": "the speck lights: amber, the film's first colour (696)",
+   "cue": "696 wonder: the theme's first statement",
+   "shows": "chest, speck",
+   "preview": 700,
+   "frames": [
+    696,
+    719
+   ]
+  },
+  {
+   "id": "P1-04",
+   "setup": "THEY LEAN IN",
+   "size": "WS",
+   "angle": "above front 3/4, the heap around him",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 30,
+    "el": 25,
+    "dist": 3.5,
+    "yaw": "subject",
+    "ref": 744,
+    "keys": [
+     {
+      "f": 767,
+      "dist": 3.0,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 5.6
+   },
+   "move": "a slow push",
+   "why": "his head bowed to the light; the failed shapes stir and lean in",
+   "cue": "720-744 theme notes",
+   "shows": "full, failed shapes",
+   "frames": [
+    720,
+    767
+   ]
+  }
+ ]
+}

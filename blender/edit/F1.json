@@ -1,0 +1,57 @@
+{
+ "shot": "F1",
+ "frames": [
+  528,
+  575
+ ],
+ "set": "pit",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "LAND": "where he lands in the heap (600)",
+  "PALM": "the six-fingered hand's palm (C1o)",
+  "GRATE": "the grate's centre, -Y facing outside",
+  "LINE": "the amber line on the horizon (O1)",
+  "CAM_V2": "your v2-port camera (O1's first cut)"
+ },
+ "notes": "The fall: straight up the shaft.",
+ "defaults": {
+  "focus": {
+   "fstop": 5.6
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "F1-01",
+   "setup": "UP THE SHAFT",
+   "size": "WS",
+   "angle": "below him, straight up, falling with him",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 0,
+    "el": -89,
+    "dist": 3.0,
+    "follow": "xyz",
+    "yaw": "object:MAN"
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 5.6
+   },
+   "move": "falls with him (v2)",
+   "why": "the square of light shrinks; he tumbles between us and it, the flicker in his chest",
+   "cue": "528 the fall",
+   "shows": "full (silhouette)",
+   "frames": [
+    528,
+    575
+   ]
+  }
+ ]
+}

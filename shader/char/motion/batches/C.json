@@ -1,0 +1,226 @@
+[
+ {
+  "id": "c1-walk-s6",
+  "shot": "C1",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A man walks slowly down a gentle slope through tall grass, letting his right hand brush over the tops of the grass beside him, then stops and looks up at the sky, careful but growing in ease: smoother, a gentle sway, the arms beginning to swing.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c1-walk-s29",
+  "shot": "C1",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A man walks slowly down a gentle slope through tall grass, letting his right hand brush over the tops of the grass beside him, then stops and looks up at the sky, careful but growing in ease: smoother, a gentle sway, the arms beginning to swing.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c1-sit-s6",
+  "shot": "C1",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A man standing in a meadow reaches back with both hands and sits down in the grass softly, knees up, careful but growing in ease: smoother, a gentle sway, the arms beginning to swing.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c1-sit-s29",
+  "shot": "C1",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A man standing in a meadow reaches back with both hands and sits down in the grass softly, knees up, careful but growing in ease: smoother, a gentle sway, the arms beginning to swing.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c2-chest-s6",
+  "shot": "C2",
+  "seed": 6,
+  "duration": 10,
+  "prompt": "A man sitting on the ground with his knees up looks down at his chest, slowly brings his right hand to his chest and rests it there, breathes slowly, then lets out a long breath, lowers the hand and lifts his head, natural, relaxed and fluid.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c2-chest-s29",
+  "shot": "C2",
+  "seed": 29,
+  "duration": 10,
+  "prompt": "A man sitting on the ground with his knees up looks down at his chest, slowly brings his right hand to his chest and rests it there, breathes slowly, then lets out a long breath, lowers the hand and lifts his head, natural, relaxed and fluid.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c3-rise-s6",
+  "shot": "C3",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A man sitting on the ground puts his hands on the ground and pushes himself up to standing, natural, relaxed and fluid.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c3-rise-s29",
+  "shot": "C3",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A man sitting on the ground puts his hands on the ground and pushes himself up to standing, natural, relaxed and fluid.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c3-tree-s6",
+  "shot": "C3",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A man standing in a clearing slowly raises both arms above his head and sways gently from side to side like a tree in the wind, then lowers his arms out to the sides like wings, natural, relaxed and fluid.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c3-tree-s29",
+  "shot": "C3",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A man standing in a clearing slowly raises both arms above his head and sways gently from side to side like a tree in the wind, then lowers his arms out to the sides like wings, natural, relaxed and fluid.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c3-dance-s6",
+  "shot": "C3",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A man turns around once on the spot with his arms open and takes a few light, free, dance-like steps of his own, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c3-dance-s29",
+  "shot": "C3",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A man turns around once on the spot with his arms open and takes a few light, free, dance-like steps of his own, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c4-run-s6",
+  "shot": "C4",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A man runs lightly through tall grass, then lifts his left arm out to the side like a wing while running, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c4-run-s29",
+  "shot": "C4",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A man runs lightly through tall grass, then lifts his left arm out to the side like a wing while running, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c4-stones-s6",
+  "shot": "C4",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A man crosses a shallow stream stepping from stone to stone, balancing with his arms out, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c4-stones-s29",
+  "shot": "C4",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A man crosses a shallow stream stepping from stone to stone, balancing with his arms out, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c4-walk-s6",
+  "shot": "C4",
+  "seed": 6,
+  "duration": 5,
+  "prompt": "A man slows from a light jog to a walk and walks on calmly, breathing deeply, looking around him, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c4-walk-s29",
+  "shot": "C4",
+  "seed": 29,
+  "duration": 5,
+  "prompt": "A man slows from a light jog to a walk and walks on calmly, breathing deeply, looking around him, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-walk-s6",
+  "shot": "C5",
+  "seed": 6,
+  "duration": 9,
+  "prompt": "A man walks slowly along a ridge in the evening, looking up at the sky now and then, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-walk-s29",
+  "shot": "C5",
+  "seed": 29,
+  "duration": 9,
+  "prompt": "A man walks slowly along a ridge in the evening, looking up at the sky now and then, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-lie-s6",
+  "shot": "C5",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A man standing on grass sits down, leans back onto his elbows, then lies down on his back, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-lie-s29",
+  "shot": "C5",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A man standing on grass sits down, leans back onto his elbows, then lies down on his back, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-hand-s6",
+  "shot": "C5",
+  "seed": 6,
+  "duration": 6,
+  "prompt": "A man lying on his back on the ground slowly lifts one hand up toward the sky, holds it, and lowers it again, calm and natural.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-hand-s29",
+  "shot": "C5",
+  "seed": 29,
+  "duration": 6,
+  "prompt": "A man lying on his back on the ground slowly lifts one hand up toward the sky, holds it, and lowers it again, calm and natural.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-turn-s6",
+  "shot": "C5",
+  "seed": 6,
+  "duration": 4,
+  "prompt": "A man lying on his back on the ground blinks and slowly turns his head to one side, calm and natural.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-turn-s29",
+  "shot": "C5",
+  "seed": 29,
+  "duration": 4,
+  "prompt": "A man lying on his back on the ground blinks and slowly turns his head to one side, calm and natural.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-rise-s6",
+  "shot": "C5",
+  "seed": 6,
+  "duration": 8,
+  "prompt": "A man lying on his back sits up, stands up and starts to walk forward slowly, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ },
+ {
+  "id": "c5-rise-s29",
+  "shot": "C5",
+  "seed": 29,
+  "duration": 8,
+  "prompt": "A man lying on his back sits up, stands up and starts to walk forward slowly, natural and free, light on his feet, with weight and breath in every movement.",
+  "notes": "v4 act C"
+ }
+]

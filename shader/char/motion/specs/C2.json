@@ -1,0 +1,155 @@
+{
+ "file": "C2",
+ "actions": [
+  {
+   "name": "C2",
+   "frames": [
+    3168,
+    3407
+   ],
+   "q": 1.0,
+   "h": 0.4,
+   "turn": 0,
+   "twos": false,
+   "segments": [
+    {
+     "clip": "mocap:cmu/82_05",
+     "keys": [
+      [
+       3168,
+       10.2
+      ],
+      [
+       3280,
+       12.7
+      ],
+      [
+       3292,
+       12.85
+      ],
+      [
+       3304,
+       12.7
+      ],
+      [
+       3407,
+       10.9
+      ]
+     ]
+    }
+   ],
+   "ground": 0,
+   "pin": true,
+   "seat": {
+    "w": [
+     [
+      3168,
+      1
+     ],
+     [
+      3407,
+      1
+     ]
+    ],
+    "sink": 0.01
+   },
+   "tweaks": [
+    {
+     "joints": {
+      "Neck": 0.45,
+      "Head": 0.55
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       3168,
+       26
+      ],
+      [
+       3214,
+       28
+      ],
+      [
+       3240,
+       34
+      ],
+      [
+       3300,
+       34
+      ],
+      [
+       3352,
+       30
+      ],
+      [
+       3372,
+       28
+      ],
+      [
+       3404,
+       -4
+      ],
+      [
+       3407,
+       -4
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "Spine1": 0.3,
+      "Spine2": 0.35,
+      "Spine3": 0.35
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       3168,
+       -19
+      ],
+      [
+       3240,
+       -17
+      ],
+      [
+       3360,
+       -17
+      ],
+      [
+       3372,
+       -16
+      ],
+      [
+       3404,
+       -27
+      ],
+      [
+       3407,
+       -27
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "seated, knees up, looking at the speck": "3168-3221",
+     "the arm lifts": 3222,
+     "the palm lands on the heart": 3237,
+     "the first slow breath under the palm": "3264-3300",
+     "the eyes open": 3360,
+     "the long breath out lifts the head": "3372-3404"
+    },
+    "sources": "CMU 82_05 (10.2-12.85 s, out and back)",
+    "staging": "seated in place facing -Y (rig-local: feet centre at the origin at 3168); flat turf"
+   }
+  }
+ ]
+}

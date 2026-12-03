@@ -1,0 +1,65 @@
+{
+ "shot": "C5b",
+ "frames": [
+  4224,
+  4319
+ ],
+ "set": "night",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R"
+ },
+ "notes": "He lies down, seen from a high wide that cranes up to the overhead (2 bars): the sit and the lie read as shape.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.3,
+   "freq": 0.55,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C5b-01",
+   "setup": "HE LIES DOWN",
+   "size": "WS -> high",
+   "angle": "high front 3/4, craning up to 70 deg above him",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 30,
+    "el": 35,
+    "dist": 5.0,
+    "yaw": "subject",
+    "ref": 4290,
+    "keys": [
+     {
+      "f": 4319,
+      "el": 70,
+      "dist": 2.6,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 2.8
+   },
+   "move": "crane up and over to the overhead",
+   "why": "he sits (4256), leans back (4276), lies back (4290); him lying in the grass looking up, the speck glowing",
+   "cue": "4224",
+   "shows": "full, face",
+   "preview": 4312,
+   "frames": [
+    4224,
+    4319
+   ]
+  }
+ ]
+}

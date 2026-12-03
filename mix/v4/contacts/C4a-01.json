@@ -1,0 +1,33 @@
+[
+ {
+  "frame": 3648,
+  "side": "R",
+  "kind": "strike",
+  "end": 3663,
+  "note": "planted when the cut opens; R down 3647-3663, min -32 mm"
+ },
+ {
+  "frame": 3664,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3672,
+  "side": "L",
+  "kind": "strike",
+  "end": 3687,
+  "note": "L down 3672-3687, min -30 mm"
+ },
+ {
+  "frame": 3688,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3694,
+  "side": "R",
+  "kind": "strike",
+  "end": 3700,
+  "note": "R down 3694-3700, min -28 mm"
+ }
+]

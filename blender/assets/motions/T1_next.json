@@ -1,0 +1,25 @@
+{
+ "file": "T1_next.blend",
+ "actions": {
+  "T1_next": {
+   "beats": {
+    "belt lurch": 516,
+    "steps onto the spot": "519-524",
+    "settles": "524-527"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "mocap:100style/TogetherStep_FW"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    516,
+    527
+   ]
+  }
+ }
+}

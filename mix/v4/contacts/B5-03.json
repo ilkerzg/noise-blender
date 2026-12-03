@@ -1,0 +1,18 @@
+[
+ {
+  "frame": 2880,
+  "side": "L",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2975,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 2880,
+  "side": "R",
+  "kind": "strike",
+  "target": "stone",
+  "end": 2975,
+  "note": "planted when the cut opens"
+ }
+]

@@ -1,0 +1,196 @@
+{
+ "shot": "D2",
+ "frames": [
+  4848,
+  5135
+ ],
+ "set": "sea",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "SUN": "an empty on the sun's disc (him + sun direction x 2 km; keyed if the sun moves)",
+  "HORIZON": "an empty on the horizon straight out to sea from him (~1.5 km)"
+ },
+ "notes": "The gate shot, four cuts: a 2-bar push from the waterline wide into his profile as the sun breaks behind him (the swash at 4881 and the disc at 4932 inside the move), the orbit round to his face, the silhouette on the exact sun line through the turn and the opening (2 bars), the crane up over the shore.",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": {
+   "amp": 0.28,
+   "freq": 0.4,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "D2-01",
+   "setup": "THE SUN BREAKS",
+   "size": "WS -> MCU",
+   "angle": "low at the waterline, his left, the sun behind him",
+   "lens": 50,
+   "screen": [
+    0.72,
+    0.42
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -15,
+    "el": -2,
+    "dist": 9.0,
+    "yaw": "dir:SUN>MAN:head",
+    "ref": 4932,
+    "keys": [
+     {
+      "f": 4940,
+      "dist": 2.2,
+      "el": -3,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 4.0
+   },
+   "move": "a slow push from the wide to his profile (9 -> 2.2 m), eased; focus held on his eyes at f/4 so the profile and the disc's edge both hold",
+   "why": "the amber line (4848), the swash over his feet (4881), the disc breaking behind his profile (4932), the light reaching him (4938)",
+   "cue": "4848 the swell; 4932 the sunrise climax (inside the move)",
+   "shows": "full -> face",
+   "preview": 4932,
+   "frames": [
+    4848,
+    4943
+   ]
+  },
+  {
+   "id": "D2-02",
+   "setup": "COMES ROUND TO HIS FACE",
+   "size": "CU",
+   "angle": "orbit from his left profile round his front to the sun side",
+   "lens": 50,
+   "screen": [
+    0.58,
+    0.4
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 80,
+    "el": -4,
+    "dist": 1.6,
+    "ref": 4848,
+    "keys": [
+     {
+      "f": 4991,
+      "az": -35,
+      "el": -2,
+      "dist": 1.35,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0
+   },
+   "move": "eased orbit 80 -> -35 deg (the v2 move)",
+   "why": "the first sun on his face: the squint, the speck's flare under the linen",
+   "cue": "4956, 4968 theme notes",
+   "shows": "face",
+   "frames": [
+    4944,
+    4991
+   ]
+  },
+  {
+   "id": "D2-03",
+   "setup": "SILHOUETTE IN THE SUN",
+   "size": "MS (tele)",
+   "angle": "on the sun line, the disc directly behind him",
+   "lens": 135,
+   "screen": [
+    0.5,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 0,
+    "el": 0,
+    "dist": 6.5,
+    "aim": "SUN",
+    "follow": "xy",
+    "smooth": 8,
+    "yaw": "dir:SUN>MAN:head",
+    "ref": 4992,
+    "keys": [
+     {
+      "f": 5030,
+      "dist": 6.5,
+      "sy": 0.45
+     },
+     {
+      "f": 5060,
+      "dist": 11.0,
+      "sy": 0.34,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 5.6
+   },
+   "move": "rides the sun line with him (follows his steps in xy, smoothed): head and shoulders on the disc through the steps, then easing back as he stands still so his opening arms fill the frame (5030-5060)",
+   "why": "he turns to face the sun (to 5024) and his arms open (5030-5060): a silhouette against the huge disc as it clears the sea (5052)",
+   "cue": "4992 the horns' answer; 5052 the disc clears",
+   "shows": "full (silhouette)",
+   "handheld": {
+    "amp": 0.06,
+    "freq": 0.3,
+    "loc": 0
+   },
+   "frames": [
+    4992,
+    5087
+   ]
+  },
+  {
+   "id": "D2-04",
+   "setup": "THE SHORE, ARMS OPEN",
+   "size": "WS",
+   "angle": "behind him, rising",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.62
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 150,
+    "el": 6,
+    "dist": 8.0,
+    "ref": 4848,
+    "keys": [
+     {
+      "f": 5135,
+      "el": 18,
+      "dist": 11.0,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:spine03",
+    "fstop": 5.6
+   },
+   "move": "crane up and back, eased",
+   "why": "him small on the shore under the full sky",
+   "cue": "5088",
+   "shows": "full (back)",
+   "frames": [
+    5088,
+    5135
+   ]
+  }
+ ]
+}

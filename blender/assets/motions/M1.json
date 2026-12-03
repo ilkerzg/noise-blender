@@ -1,0 +1,24 @@
+{
+ "file": "M1.blend",
+ "actions": {
+  "M1": {
+   "beats": {
+    "steps under the lens": "384-391",
+    "settles": "391-395"
+   },
+   "q": 0.0,
+   "h": 0.0,
+   "sources": [
+    "mocap:100style/TogetherStep_FW"
+   ],
+   "twos": false,
+   "inplace": true,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    384,
+    395
+   ]
+  }
+ }
+}

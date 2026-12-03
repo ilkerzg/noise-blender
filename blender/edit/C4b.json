@@ -1,0 +1,111 @@
+{
+ "shot": "C4b",
+ "frames": [
+  3792,
+  3935
+ ],
+ "set": "nature",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "BIRD": "the bird"
+ },
+ "notes": "The river: at water level tracking his leaps (2 bars; the splash 3864 inside; no stone contact framed), then the far bank (1 bar).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.55,
+   "freq": 0.9,
+   "loc": 0.008
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C4b-01",
+   "setup": "AT WATER LEVEL",
+   "size": "MCU (tele, tracking)",
+   "angle": "side-on, the lens low over the water",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.4
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": -90,
+    "el": -2,
+    "dist": 3.6,
+    "follow": "xy",
+    "smooth": 6,
+    "yaw": "object",
+    "keys": [
+     {
+      "f": 3852,
+      "tilt": 0
+     },
+     {
+      "f": 3862,
+      "tilt": -22,
+      "ease": "sine"
+     },
+     {
+      "f": 3874,
+      "tilt": -22
+     },
+     {
+      "f": 3887,
+      "tilt": -8,
+      "ease": "sine"
+     }
+    ],
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking; head to waist, then the operator tilts down to the water for the splash (3852-3862): his foot landing and the spray rising (a close insert), and eases back up towards him",
+   "why": "stone to stone, arms out; the splash (3864); the bird skims the water",
+   "cue": "3864 the splash",
+   "shows": "head, chest",
+   "frames": [
+    3792,
+    3887
+   ]
+  },
+  {
+   "id": "C4b-02",
+   "setup": "THE FAR BANK",
+   "size": "MCU (tracking)",
+   "angle": "front-left 3/4, from the far bank",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 25,
+    "el": -2,
+    "dist": 3.0,
+    "follow": "xyz",
+    "smooth": 8,
+    "yaw": "object"
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking backwards in front of him",
+   "why": "he comes across, breathing; the bird above",
+   "cue": "3888",
+   "shows": "head, chest",
+   "frames": [
+    3888,
+    3935
+   ]
+  }
+ ]
+}

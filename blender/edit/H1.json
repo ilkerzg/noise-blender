@@ -1,0 +1,123 @@
+{
+ "shot": "H1",
+ "frames": [
+  96,
+  191
+ ],
+ "set": "hall",
+ "anchors": {
+  "VP": "an empty at the hall's white-hot vanishing point on the centre axis, at camera height, -Y facing back up the hall",
+  "ROW": "the first figure of a belt queue near the camera, -Y = the way the queue faces",
+  "CAM_V2": "your v2-port camera (L1 and H1's first cut keep its composition)"
+ },
+ "notes": "The hall, alive: two held bars. The v2 push-in (the lenses light 108, the stamps 132 inside it), then the queue in one-point perspective with a rail-straight dolly back one place on every beat with the queue's step.",
+ "defaults": {
+  "focus": {
+   "fstop": 8.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "H1-01",
+   "setup": "THE HALL",
+   "size": "EWS",
+   "angle": "centre axis, 1.6 FH above the belt, symmetrical, tilted up 10 deg",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.48
+   ],
+   "rig": {
+    "use": "CAM_V2",
+    "tilt": 10.0
+   },
+   "focus": {
+    "distance": 20.0,
+    "fstop": 8.0
+   },
+   "move": "the v2 push-in (1.1 FH/s, eased in over a beat), tilted up so the frame's bottom cuts the lanes at head height: the queue reads only as rows of heads stepping on the beat under the machinery and the light",
+   "why": "hard cut to the hall wide: the mould in full",
+   "cue": "96 the hall; 108 the lenses light; 132 the stamps",
+   "shows": "the hall, rows of heads",
+   "frames": [
+    96,
+    143
+   ]
+  },
+  {
+   "id": "H1-02",
+   "setup": "THE QUEUE",
+   "size": "MCU (tele)",
+   "angle": "low, in front of the queue, one-point perspective: the faces stacked",
+   "lens": 135,
+   "screen": [
+    0.5,
+    0.42
+   ],
+   "rig": {
+    "pivot": "ROW:spine03",
+    "az": 0,
+    "el": 12,
+    "dist": 4.5,
+    "aim": {
+     "ref": "ROW:spine03",
+     "off": [
+      0,
+      0,
+      0.45
+     ]
+    },
+    "yaw": "object:ROW",
+    "ref": 144,
+    "keys": [
+     {
+      "f": 153,
+      "dist": 5.336,
+      "ease": "sine"
+     },
+     {
+      "f": 156,
+      "dist": 5.336
+     },
+     {
+      "f": 165,
+      "dist": 6.172,
+      "ease": "sine"
+     },
+     {
+      "f": 168,
+      "dist": 6.172
+     },
+     {
+      "f": 177,
+      "dist": 7.008,
+      "ease": "sine"
+     },
+     {
+      "f": 180,
+      "dist": 7.008
+     },
+     {
+      "f": 189,
+      "dist": 7.844,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "ROW:spine03",
+    "fstop": 8.0
+   },
+   "move": "rail-straight dolly back one place (0.836 m) on each beat with the queue's step: the rows stay locked, the hall slides",
+   "why": "identical figures in depth; the lenses light and every head lifts at once (156)",
+   "cue": "156 the lenses; 180 the stamps",
+   "shows": "crowd (faces)",
+   "frames": [
+    144,
+    191
+   ]
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "100style/Neutral_FW": {
+  "fps": 59.998800023999515,
+  "frames": [
+   0,
+   7896
+  ],
+  "licence": "CC BY 4.0 (credit required)",
+  "n": 7896,
+  "source": "100STYLE (I. Mason, S. Starke, T. Komura, 2022), https://zenodo.org/records/8127870, 100STYLE/Neutral/Neutral_FW.bvh"
+ },
+ "100style/TogetherStep_FW": {
+  "fps": 59.998800023999515,
+  "frames": [
+   0,
+   11991
+  ],
+  "licence": "CC BY 4.0 (credit required)",
+  "n": 11991,
+  "source": "100STYLE (I. Mason, S. Starke, T. Komura, 2022), https://zenodo.org/records/8127870, 100STYLE/TogetherStep/TogetherStep_FW.bvh"
+ },
+ "cmu/02_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   343
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 343,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 02 trial 02_01"
+ },
+ "cmu/05_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   598
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 598,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 05 trial 05_01"
+ },
+ "cmu/06_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   494
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 494,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 06 trial 06_01"
+ },
+ "cmu/07_04": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   449
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 449,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 07 trial 07_04 (slow walk)"
+ },
+ "cmu/07_05": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   517
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 517,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 07 trial 07_05 (slow walk)"
+ },
+ "cmu/08_04": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   484
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 484,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 08 trial 08_04 (slow walk)"
+ },
+ "cmu/08_11": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   375
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 375,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 08 trial 08_11 (slow walk/stride)"
+ },
+ "cmu/09_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   148
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 148,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 09 trial 09_01"
+ },
+ "cmu/09_05": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   143
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 143,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 09 trial 09_05"
+ },
+ "cmu/09_06": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   141
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 141,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 09 trial 09_06"
+ },
+ "cmu/09_07": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   138
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 138,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 09 trial 09_07"
+ },
+ "cmu/09_08": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   128
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 128,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 09 trial 09_08"
+ },
+ "cmu/09_11": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   165
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 165,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 09 trial 09_11"
+ },
+ "cmu/104_09": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   349
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 349,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 104 trial 104_09"
+ },
+ "cmu/104_14": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   709
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 709,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 104 trial 104_14"
+ },
+ "cmu/104_22": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1838
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1838,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 104 trial 104_22"
+ },
+ "cmu/104_35": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1074
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1074,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 104 trial 104_35 (SlowWalk)"
+ },
+ "cmu/104_36": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   2315
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 2315,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 104 trial 104_36 (SlowWalk8)"
+ },
+ "cmu/104_37": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   150
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 150,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 104 trial 104_37"
+ },
+ "cmu/10_04": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   549
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 549,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 10 trial 10_04"
+ },
+ "cmu/111_06": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1524
+  ],
+  "licence": "free for all uses (CMU)",
+  "n": 1524,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 111 trial 111_06 (Get up from floor)"
+ },
+ "cmu/111_27": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1452
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1452,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 111 trial 111_27"
+ },
+ "cmu/111_28": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1907
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1907,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 111 trial 111_28 (Standing still)"
+ },
+ "cmu/113_20": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1448
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1448,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 113 trial 113_20"
+ },
+ "cmu/113_21": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1367
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1367,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 113 trial 113_21 (Standing Still)"
+ },
+ "cmu/113_23": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1010
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1010,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 113 trial 113_23 (Stretch and yawn)"
+ },
+ "cmu/114_07": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1619
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1619,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 114 trial 114_07"
+ },
+ "cmu/114_08": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1608
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1608,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 114 trial 114_08"
+ },
+ "cmu/114_09": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   2277
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 2277,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 114 trial 114_09"
+ },
+ "cmu/114_16": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1729
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1729,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 114 trial 114_16 (Sit down and stretch)"
+ },
+ "cmu/120_19": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   12792
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 12792,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 120 trial 120_19 (Walk slow)"
+ },
+ "cmu/127_05": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   387
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 387,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 127 trial 127_05"
+ },
+ "cmu/127_06": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   173
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 173,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 127 trial 127_06"
+ },
+ "cmu/127_08": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   139
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 139,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 127 trial 127_08"
+ },
+ "cmu/14_33": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1387
+  ],
+  "licence": "free for all uses (CMU)",
+  "n": 1387,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 14 trial 14_33 (climb ladder)"
+ },
+ "cmu/15_07": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   5498
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 5498,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 15 trial 15_07 (lean forward, tiptoe, reach for)"
+ },
+ "cmu/16_08": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   239
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 239,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 16 trial 16_08"
+ },
+ "cmu/16_33": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   285
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 285,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 16 trial 16_33"
+ },
+ "cmu/16_34": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   347
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 347,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 16 trial 16_34"
+ },
+ "cmu/16_57": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   268
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 268,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 16 trial 16_57"
+ },
+ "cmu/23_03": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   812
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 812,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 23 trial 23_03 (A sits, holds face in hands; B kneels, comforts A (2 subjects - subject B))"
+ },
+ "cmu/32_02": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   434
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 434,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 32 trial 32_02"
+ },
+ "cmu/35_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   358
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 358,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 35 trial 35_01"
+ },
+ "cmu/35_02": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   406
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 406,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 35 trial 35_02"
+ },
+ "cmu/35_17": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   167
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 167,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 35 trial 35_17"
+ },
+ "cmu/36_05": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   4196
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 4196,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 36 trial 36_05"
+ },
+ "cmu/36_10": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   3832
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 3832,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 36 trial 36_10"
+ },
+ "cmu/37_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   511
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 511,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 37 trial 37_01 (slow walk)"
+ },
+ "cmu/38_02": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   420
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 420,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 38 trial 38_02"
+ },
+ "cmu/39_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   378
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 378,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 39 trial 39_01"
+ },
+ "cmu/39_02": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   400
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 400,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 39 trial 39_02"
+ },
+ "cmu/45_01": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   456
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 456,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 45 trial 45_01"
+ },
+ "cmu/49_04": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   251
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 251,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 49 trial 49_04"
+ },
+ "cmu/49_05": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   164
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 164,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 49 trial 49_05"
+ },
+ "cmu/54_04": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   4609
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 4609,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 54 trial 54_04 (pterosaur (human subject))"
+ },
+ "cmu/69_10": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   5745
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 5745,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_10"
+ },
+ "cmu/69_12": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   4821
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 4821,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_12"
+ },
+ "cmu/69_13": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   4750
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 4750,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_13"
+ },
+ "cmu/69_14": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   4918
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 4918,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_14"
+ },
+ "cmu/69_15": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   4504
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 4504,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_15"
+ },
+ "cmu/69_16": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1128
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1128,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_16"
+ },
+ "cmu/69_70": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1044
+  ],
+  "licence": "free for all uses (CMU)",
+  "n": 1044,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_70 (walk up to object, squat, pick up object, set down in another place.)"
+ },
+ "cmu/69_75": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1101
+  ],
+  "licence": "free for all uses (CMU)",
+  "n": 1101,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 69 trial 69_75 (walk up to object, squat, pick up object, set down in another place)"
+ },
+ "cmu/74_14": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   447
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 447,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 74 trial 74_14"
+ },
+ "cmu/74_15": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   439
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 439,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 74 trial 74_15"
+ },
+ "cmu/74_16": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   493
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 493,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 74 trial 74_16"
+ },
+ "cmu/74_17": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   521
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 521,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 74 trial 74_17"
+ },
+ "cmu/74_18": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   492
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 492,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 74 trial 74_18"
+ },
+ "cmu/74_19": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   488
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 488,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 74 trial 74_19"
+ },
+ "cmu/77_02": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   937
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 937,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 77 trial 77_02 (standing)"
+ },
+ "cmu/77_08": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1008
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1008,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 77 trial 77_08 (investigating thing on ground with two hands)"
+ },
+ "cmu/78_06": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   109
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 109,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 78 trial 78_06"
+ },
+ "cmu/82_05": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   2247
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 2247,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_05 (sitting on ground relaxing)"
+ },
+ "cmu/82_08": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1699
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1699,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_08 (stand still; casual walk forward)"
+ },
+ "cmu/82_09": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1292
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1292,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_09"
+ },
+ "cmu/82_10": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   564
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 564,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_10"
+ },
+ "cmu/82_11": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   695
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 695,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_11"
+ },
+ "cmu/82_12": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   402
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 402,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_12"
+ },
+ "cmu/82_13": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   413
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 413,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_13"
+ },
+ "cmu/82_14": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   907
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 907,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 82 trial 82_14"
+ },
+ "cmu/83_27": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   983
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 983,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 83 trial 83_27"
+ },
+ "cmu/83_28": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   931
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 931,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 83 trial 83_28"
+ },
+ "cmu/83_29": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   947
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 947,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 83 trial 83_29"
+ },
+ "cmu/83_30": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1009
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1009,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 83 trial 83_30"
+ },
+ "cmu/83_31": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   935
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 935,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 83 trial 83_31"
+ },
+ "cmu/83_32": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1041
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1041,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 83 trial 83_32"
+ },
+ "cmu/91_10": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   3175
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 3175,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 91 trial 91_10 (SlowWalk)"
+ },
+ "cmu/91_13": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   2960
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 2960,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 91 trial 91_13"
+ },
+ "cmu/91_18": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   3363
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 3363,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 91 trial 91_18"
+ },
+ "cmu/91_22": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   2106
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 2106,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 91 trial 91_22"
+ },
+ "cmu/91_27": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   2894
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 2894,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 91 trial 91_27 (SlowWalk)"
+ },
+ "cmu/91_57": {
+  "fps": 120.0,
+  "frames": [
+   0,
+   1177
+  ],
+  "licence": "CMU: free to use, including commercial products; please credit mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)",
+  "n": 1177,
+  "source": "CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu, subject 91 trial 91_57"
+ }
+}

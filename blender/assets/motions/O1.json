@@ -1,0 +1,30 @@
+{
+ "file": "O1.blend",
+ "actions": {
+  "O1": {
+   "beats": {
+    "stands in the wind, breathing": "1008-1100",
+    "anticipation": "1100-1103",
+    "head turns to his right (to the line, screen left) and lifts": "1104-1112, chest 2 f late, settles 1126"
+   },
+   "q": 0.28,
+   "h": 0.0,
+   "sources": [
+    "o-o1-s6"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    1008,
+    1151
+   ],
+   "polish": {
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

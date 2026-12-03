@@ -1,0 +1,129 @@
+{
+ "shot": "C5a",
+ "frames": [
+  4008,
+  4223
+ ],
+ "set": "night",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "STAR": "the evening star"
+ },
+ "notes": "Dusk on the ridge: his lit profile tracking against the dusk (1.5 bars), the walk close as he looks up to the first star (2 bars), over his shoulder under the darkening sky (1 bar).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.3,
+   "freq": 0.55,
+   "loc": 0.004
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C5a-01",
+   "setup": "THE RIDGE",
+   "size": "MCU (tele, tracking)",
+   "angle": "profile, below the ridge line, against the dusk",
+   "lens": 135,
+   "screen": [
+    0.4,
+    0.55
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 90,
+    "el": -3,
+    "dist": 5.5,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2,
+    "follow_z": 0.6
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking, riding his height: head and shoulders in lit profile against the dusk sky, the arm swing below the frame, the ridge grass soft across the lower edge",
+   "why": "him on the ridge against the dusk",
+   "cue": "4008 dusk",
+   "shows": "head, shoulders (silhouette)",
+   "frames": [
+    4008,
+    4079
+   ]
+  },
+  {
+   "id": "C5a-02",
+   "setup": "THE FIRST STAR",
+   "size": "MCU (tracking)",
+   "angle": "his front-left 3/4, low",
+   "lens": 85,
+   "screen": [
+    0.62,
+    0.38
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 40,
+    "el": -8,
+    "dist": 3.0,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2,
+    "follow_z": 0.6
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.0
+   },
+   "move": "tracking; focus held on him (the star stays in his eyeline, off frame)",
+   "why": "he looks up to the evening star (4070-4130); the speck under the linen",
+   "cue": "4080 the first star",
+   "shows": "face, sky",
+   "preview": 4168,
+   "frames": [
+    4080,
+    4175
+   ]
+  },
+  {
+   "id": "C5a-03",
+   "setup": "SMALL UNDER THE SKY",
+   "size": "OTS (high, tracking)",
+   "angle": "close behind and above him, the sky ahead",
+   "lens": 50,
+   "screen": [
+    0.45,
+    0.72
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 165,
+    "el": 12,
+    "dist": 1.8,
+    "follow": "xyz",
+    "smooth": 6,
+    "yaw": "object",
+    "smooth_z": 2,
+    "follow_z": 0.75
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "following; his head low in frame, the darkening sky and the first stars above",
+   "why": "him under the first stars",
+   "cue": "4176",
+   "shows": "head, shoulders, sky",
+   "frames": [
+    4176,
+    4223
+   ]
+  }
+ ]
+}

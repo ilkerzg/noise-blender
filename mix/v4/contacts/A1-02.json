@@ -1,0 +1,34 @@
+[
+ {
+  "frame": 1262,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "dust"
+ },
+ {
+  "frame": 1272,
+  "side": "L",
+  "kind": "strike",
+  "end": 1293,
+  "note": "dust"
+ },
+ {
+  "frame": 1275,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "dust"
+ },
+ {
+  "frame": 1291,
+  "side": "R",
+  "kind": "strike",
+  "end": 1316,
+  "note": "dust"
+ },
+ {
+  "frame": 1293,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "dust"
+ }
+]

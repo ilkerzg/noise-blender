@@ -1,0 +1,223 @@
+{
+ "file": "C3.blend",
+ "actions": {
+  "C3": {
+   "beats": {
+    "kneeling, palms pressed into the soil": "3408-3426",
+    "presses again": 3422,
+    "hands off the soil, onto the right knee": "3424-3430",
+    "he rises": "3430-3444",
+    "a foot plants": 3446,
+    "standing": 3450,
+    "the flare: the arms rise": "3457-3472",
+    "the tree": "3472-3500",
+    "out like wings": "3504-3520",
+    "the wings held": "3520-3548",
+    "the arms fall": "3548-3566",
+    "one turn to his left": "3558-3608",
+    "a few steps forward": "3609-3647"
+   },
+   "sources": [
+    "cmu/69_10",
+    "cmu/69_12",
+    "cmu/69_13",
+    "cmu/69_14",
+    "mocap:cmu/111_06",
+    "mocap:cmu/113_23",
+    "mocap:cmu/23_03"
+   ],
+   "staging": "rig-local: feet centre at the origin at 3408, facing -Y; in place until the turn, then ~1.4 m along his 3408 front (-Y); flat turf",
+   "q": 1.0,
+   "h": 0.85,
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      3556,
+      3647
+     ],
+     "h": 0.95,
+     "runs": [
+      [
+       3564,
+       3573,
+       "cmu/69_12:m"
+      ],
+      [
+       3573,
+       3582,
+       "cmu/69_13"
+      ],
+      [
+       3582,
+       3591,
+       "cmu/69_14:m"
+      ],
+      [
+       3591,
+       3600,
+       "cmu/69_12"
+      ],
+      [
+       3600,
+       3609,
+       "cmu/69_10:m"
+      ],
+      [
+       3609,
+       3620,
+       "cmu/69_10"
+      ],
+      [
+       3620,
+       3631,
+       "cmu/69_13"
+      ],
+      [
+       3631,
+       3653,
+       "cmu/69_10"
+      ],
+      [
+       3653,
+       3675,
+       "cmu/69_13"
+      ]
+     ],
+     "sources": [
+      "cmu/69_10",
+      "cmu/69_12",
+      "cmu/69_13",
+      "cmu/69_14"
+     ]
+    }
+   ],
+   "frames": [
+    3408,
+    3647
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "L",
+      "point": "palm",
+      "frames": [
+       3404,
+       3408,
+       3418,
+       3428
+      ],
+      "target": [
+       0.523,
+       -0.2449,
+       -0.008
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     },
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       3404,
+       3408,
+       3418,
+       3428
+      ],
+      "target": [
+       -0.1567,
+       -0.6221,
+       -0.008
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     }
+    ],
+    "blinks": [
+     3435,
+     3449,
+     3498,
+     3519,
+     3557,
+     [
+      "half",
+      3608
+     ]
+    ],
+    "saccades": [
+     [
+      3422,
+      20.6
+     ],
+     [
+      3436,
+      82.8
+     ],
+     [
+      3450,
+      27.6
+     ],
+     [
+      3458,
+      18.0
+     ],
+     [
+      3474,
+      10.8
+     ],
+     [
+      3490,
+      8.9
+     ],
+     [
+      3506,
+      35.4
+     ],
+     [
+      3520,
+      42.0
+     ],
+     [
+      3536,
+      20.1
+     ],
+     [
+      3558,
+      28.6
+     ],
+     [
+      3574,
+      2.8
+     ],
+     [
+      3590,
+      2.0
+     ],
+     [
+      3604,
+      16.1
+     ],
+     [
+      3614,
+      12.0
+     ],
+     [
+      3630,
+      4.5
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "jaw",
+     "smile"
+    ]
+   }
+  }
+ }
+}

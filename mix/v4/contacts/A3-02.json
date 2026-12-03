@@ -1,0 +1,55 @@
+[
+ {
+  "frame": 1536,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1543,
+  "side": "R",
+  "kind": "strike",
+  "end": 1546,
+  "note": "mud"
+ },
+ {
+  "frame": 1546,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1550,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "mud"
+ },
+ {
+  "frame": 1554,
+  "side": "R",
+  "kind": "strike",
+  "end": 1655,
+  "note": "mud"
+ },
+ {
+  "frame": 1556,
+  "side": "L",
+  "kind": "strike",
+  "end": 1638,
+  "note": "mud"
+ },
+ {
+  "frame": 1580,
+  "side": "knee",
+  "kind": "strike",
+  "end": 1635,
+  "note": "mud"
+ },
+ {
+  "frame": 1596,
+  "side": "hand",
+  "kind": "touch",
+  "end": 1627,
+  "note": "mud"
+ }
+]

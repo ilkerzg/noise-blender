@@ -1,0 +1,63 @@
+{
+ "file": "B1.blend",
+ "actions": {
+  "B1": {
+   "beats": {
+    "steps": "R 1920, then every 12 f to 2016; a last small step 2040, stands",
+    "looks left": "1996-2012",
+    "looks right": "2016-2030",
+    "looks up": "2036-2048, held"
+   },
+   "reference": "B1-01, B1-02",
+   "q": 0.28,
+   "h": 0.0,
+   "sources": [
+    "cmu/82_14",
+    "cmu/91_22"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      1920,
+      2063
+     ],
+     "h": 0.7,
+     "runs": [
+      [
+       1896,
+       1980,
+       "cmu/91_22"
+      ],
+      [
+       1980,
+       2016,
+       "cmu/91_22"
+      ],
+      [
+       2016,
+       2040,
+       "cmu/82_14:m"
+      ]
+     ],
+     "sources": [
+      "cmu/82_14",
+      "cmu/91_22"
+     ]
+    }
+   ],
+   "frames": [
+    1920,
+    2063
+   ],
+   "polish": {
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

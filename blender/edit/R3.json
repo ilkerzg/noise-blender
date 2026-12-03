@@ -1,0 +1,62 @@
+{
+ "shot": "R3",
+ "frames": [
+  288,
+  335
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "The first shallow frame of the film: a telephoto down the queue, racking from its head to the one figure with the grey flicker.",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "R3-01",
+   "setup": "THE FLICKER",
+   "size": "MS (tele)",
+   "angle": "down the queue from its head, off the line",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.45
+   ],
+   "rig": {
+    "pivot": "MAN:spine03",
+    "az": 20,
+    "el": 2,
+    "dist": 9.0,
+    "yaw": 0,
+    "ref": 312
+   },
+   "focus": {
+    "target": "QFRONT:spine03",
+    "fstop": 2.8,
+    "rack": [
+     {
+      "f": 304,
+      "to": "MAN:bead",
+      "dur": 20
+     }
+    ]
+   },
+   "move": "locked; a slow rack from the head of the queue to our figure",
+   "why": "one figure in the queue has a grey flicker in its chest: isolated by focus",
+   "cue": "288; 300 lens",
+   "shows": "crowd, our figure (chest)",
+   "frames": [
+    288,
+    335
+   ]
+  }
+ ]
+}

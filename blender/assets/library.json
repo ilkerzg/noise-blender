@@ -1,0 +1,868 @@
+{
+ "assets": [
+  {
+   "id": "bird_raw_hunyuan31",
+   "kind": "prop/compare",
+   "file": "assets/bird/compare/bird_raw_hunyuan31.blend",
+   "source": "fal",
+   "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+   "request_id": null,
+   "prompt": "",
+   "licence": "fal output (commercial use ok)",
+   "notes": "bird source candidate",
+   "collection": "bird_raw_hunyuan31",
+   "objects": [
+    "bird_raw_hunyuan31"
+   ],
+   "dims_m": [
+    0.34,
+    0.2333,
+    0.0522
+   ],
+   "tris": 100000,
+   "raw": "assets/bird/compare/_raw/bird_raw_hunyuan31/model.glb",
+   "created": "2026-12-01T19:26:36"
+  },
+  {
+   "id": "halfface_b",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/halfface_b.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a broken porcelain face mask, a faint classical face, only one eye, half a nose and half a mouth remain, the other half sheared off clean down the middle; hollow behind like a mask, a thick rim. Front three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Half face b, 0.3 m.",
+   "collection": "halfface_b",
+   "objects": [
+    "halfface_b"
+   ],
+   "dims_m": [
+    0.1185,
+    0.1024,
+    0.2999
+   ],
+   "tris": 99998,
+   "raw": "assets/fal3d/shared/failed/_raw/halfface_b/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro/edit",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/halfface_b/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/halfface_b.glb",
+   "created": "2026-12-01T19:49:24"
+  },
+  {
+   "id": "porcelain_tree",
+   "kind": "prop/porcelain",
+   "file": "assets/fal3d/shared/porcelain_tree.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a stylised tree: a straight smooth cylindrical trunk, two short smooth boughs, and a round cloud-like crown of five smooth rounded lobes; elegant museum ceramic; the crown is wide and fairly flat in depth; it stands on a small round base. Front view, slightly from above.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Ritual shape R1/R3: tree 1.95 m tall, crown 1.3 m wide, 0.5 m deep. Watertight.",
+   "collection": "porcelain_tree",
+   "objects": [
+    "porcelain_tree"
+   ],
+   "dims_m": [
+    1.2999,
+    0.5,
+    1.9499
+   ],
+   "tris": 200000,
+   "raw": "assets/fal3d/shared/_raw/porcelain_tree/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/_raw/porcelain_tree/concept.png"
+   },
+   "created": "2026-12-01T19:49:39"
+  },
+  {
+   "id": "porcelain_house",
+   "kind": "prop/porcelain",
+   "file": "assets/fal3d/shared/porcelain_house.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a little gabled house: plain rectangular walls, a steep pitched roof, one chimney, a recessed door in the middle of the front wall and two recessed square windows; simple, toy-like but elegant, slightly narrow and deep; stands on a thin plinth. Front view, slightly from the side and above.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Ritual shape R2/R4: gabled house 2.4 m tall (walls ~1.1x0.5x1.5, roof apex 2.4), chimney, door, two windows. Watertight.",
+   "collection": "porcelain_house",
+   "objects": [
+    "porcelain_house"
+   ],
+   "dims_m": [
+    1.2,
+    0.62,
+    2.3998
+   ],
+   "tris": 200000,
+   "raw": "assets/fal3d/shared/_raw/porcelain_house/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/_raw/porcelain_house/concept.png"
+   },
+   "created": "2026-12-01T19:50:04"
+  },
+  {
+   "id": "halfface_a",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/halfface_a.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a broken porcelain face mask, calm classical features, the left half present, the right half broken away down the middle with a sharp jagged break; hollow behind like a mask, a thick rim. Front three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Half face a, 0.3 m.",
+   "collection": "halfface_a",
+   "objects": [
+    "halfface_a"
+   ],
+   "dims_m": [
+    0.2173,
+    0.2558,
+    0.2999
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/halfface_a/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/halfface_a/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/halfface_a.glb",
+   "created": "2026-12-01T19:50:41"
+  },
+  {
+   "id": "bird3w_a",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/bird3w_a.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a dove figurine with THREE wings: the two normal wings raised, and a third wing growing out of the middle of its back, pointing up; it stands on its feet. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Three-winged dove, wings raised, span ~0.45 m.",
+   "collection": "bird3w_a",
+   "objects": [
+    "bird3w_a"
+   ],
+   "dims_m": [
+    0.2996,
+    0.3665,
+    0.4499
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/bird3w_a/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro/edit",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/bird3w_a/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/bird3w_a.glb",
+   "created": "2026-12-01T19:56:34"
+  },
+  {
+   "id": "bird3w_b",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/bird3w_b.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a dove figurine with THREE wings, all three half open and uneven, the third wing out of its back to one side, the head turned; it sits low. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Three-winged dove, sitting, ~0.4 m.",
+   "collection": "bird3w_b",
+   "objects": [
+    "bird3w_b"
+   ],
+   "dims_m": [
+    0.2529,
+    0.3999,
+    0.2756
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/bird3w_b/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro/edit",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/bird3w_b/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/bird3w_b.glb",
+   "created": "2026-12-01T19:56:48"
+  },
+  {
+   "id": "birdcrook_a",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/birdcrook_a.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a bird figurine gone wrong: the neck twisted backwards into a kink, the beak bent sideways, one wing too small; it stands on its feet. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Crooked bird a (wrong neck), 0.4 m.",
+   "collection": "birdcrook_a",
+   "objects": [
+    "birdcrook_a"
+   ],
+   "dims_m": [
+    0.3115,
+    0.2173,
+    0.4
+   ],
+   "tris": 90000,
+   "raw": "assets/fal3d/shared/failed/_raw/birdcrook_a/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/birdcrook_a/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/birdcrook_a.glb",
+   "created": "2026-12-01T19:57:02"
+  },
+  {
+   "id": "birdcrook_b",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/birdcrook_b.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a bird figurine gone wrong: a long crooked neck that droops to the ground, a beak split in two, the body hunched. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Crooked bird b (drooping neck, split beak), 0.4 m.",
+   "collection": "birdcrook_b",
+   "objects": [
+    "birdcrook_b"
+   ],
+   "dims_m": [
+    0.1703,
+    0.3999,
+    0.2518
+   ],
+   "tris": 90000,
+   "raw": "assets/fal3d/shared/failed/_raw/birdcrook_b/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/birdcrook_b/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/birdcrook_b.glb",
+   "created": "2026-12-01T19:58:15"
+  },
+  {
+   "id": "halfface_c",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/halfface_c.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a broken porcelain face mask, a smooth almost faceless mask, the brow and one cheek, broken in half down the middle, the break chipped; hollow behind like a mask, a thick rim. Front three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Half face c, 0.3 m.",
+   "collection": "halfface_c",
+   "objects": [
+    "halfface_c"
+   ],
+   "dims_m": [
+    0.2227,
+    0.2804,
+    0.3
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/halfface_c/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/halfface_c/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/halfface_c.glb",
+   "created": "2026-12-01T19:58:52"
+  },
+  {
+   "id": "house_lean_a",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/house_lean_a.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a small house figurine, leaning steeply to the right as if melting, the roof slipping; one door and two windows, pitched roof. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Leaning house a, 0.5 m.",
+   "collection": "house_lean_a",
+   "objects": [
+    "house_lean_a"
+   ],
+   "dims_m": [
+    0.7311,
+    0.6703,
+    0.4999
+   ],
+   "tris": 80000,
+   "raw": "assets/fal3d/shared/failed/_raw/house_lean_a/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/house_lean_a/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/house_lean_a.glb",
+   "created": "2026-12-01T19:59:10"
+  },
+  {
+   "id": "house_lean_c",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/house_lean_c.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a small house figurine, tall and narrow, bent in the middle and leaning forward, a crooked chimney; one door and two windows, pitched roof. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Leaning house c, 0.45 m.",
+   "collection": "house_lean_c",
+   "objects": [
+    "house_lean_c"
+   ],
+   "dims_m": [
+    0.2037,
+    0.1577,
+    0.45
+   ],
+   "tris": 80000,
+   "raw": "assets/fal3d/shared/failed/_raw/house_lean_c/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/house_lean_c/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/house_lean_c.glb",
+   "created": "2026-12-01T19:59:19"
+  },
+  {
+   "id": "tree_bad_b",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/tree_bad_b.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a tree figurine gone wrong: two trunks twisted around each other, branches bending the wrong way, no crown, roots in the air. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Malformed tree b, 0.5 m.",
+   "collection": "tree_bad_b",
+   "objects": [
+    "tree_bad_b"
+   ],
+   "dims_m": [
+    0.4282,
+    0.3377,
+    0.4999
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/tree_bad_b/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/tree_bad_b/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/tree_bad_b.glb",
+   "created": "2026-12-01T20:01:18"
+  },
+  {
+   "id": "house_lean_b",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/house_lean_b.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a small house figurine, skewed into a parallelogram, the walls slanted, the door crooked; one door and two windows, pitched roof. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Leaning house b, 0.35 m.",
+   "collection": "house_lean_b",
+   "objects": [
+    "house_lean_b"
+   ],
+   "dims_m": [
+    0.3624,
+    0.3845,
+    0.35
+   ],
+   "tris": 80000,
+   "raw": "assets/fal3d/shared/failed/_raw/house_lean_b/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/house_lean_b/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/house_lean_b.glb",
+   "created": "2026-12-01T20:02:18"
+  },
+  {
+   "id": "hand6_flat",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/hand6_flat.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a life-size human hand with SIX fingers - one thumb and five long fingers side by side, count them: six digits in total - lying open and flat, palm up, fingers slightly spread, a short stub of wrist. View from above.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Six-fingered hand, flat palm up, 0.25 m.",
+   "collection": "hand6_flat",
+   "objects": [
+    "hand6_flat"
+   ],
+   "dims_m": [
+    0.1896,
+    0.25,
+    0.0675
+   ],
+   "tris": 120000,
+   "raw": "assets/fal3d/shared/failed/_raw/hand6_flat/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/hand6_flat/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/hand6_flat.glb",
+   "created": "2026-12-01T20:02:33"
+  },
+  {
+   "id": "tree_bad_a",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/tree_bad_a.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a tree figurine gone wrong: a kinked trunk with a burl, one branch growing back down into the ground, twigs like a claw, a lopsided small crown. Three-quarter view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Malformed tree a, 0.5 m.",
+   "collection": "tree_bad_a",
+   "objects": [
+    "tree_bad_a"
+   ],
+   "dims_m": [
+    0.3316,
+    0.1854,
+    0.5
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/tree_bad_a/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/tree_bad_a/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/tree_bad_a.glb",
+   "created": "2026-12-01T20:04:54"
+  },
+  {
+   "id": "lens_drum",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/lens_drum.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "The machine's lens: brass drum Ø2.44 m, bezel with 24 bolts, back cans, plano-convex glass dome, 9 iris blades (driver: lens_drum.housing['aperture'] 0 closed .. 1 open = r .58 m), yoke, jointed arm with hydraulic barrel and hoses. Origin at the drum centre, front -Y; the arm reaches z 7.25 (the girder).",
+   "collection": "lens_drum",
+   "objects": [
+    "lens_drum.housing",
+    "lens_drum.dome",
+    "lens_drum.iris_00",
+    "lens_drum.iris_01",
+    "lens_drum.iris_02",
+    "lens_drum.iris_03",
+    "lens_drum.iris_04",
+    "lens_drum.iris_05",
+    "lens_drum.iris_06",
+    "lens_drum.iris_07",
+    "lens_drum.iris_08",
+    "lens_drum.yoke",
+    "lens_drum.arm"
+   ],
+   "tris": 213368,
+   "parts": {
+    "housing": "brass drum, bezel, bolts, cans",
+    "dome": "glass",
+    "iris_00..08": "blades, origin at hinge, rotation_mode ZXY, local Z = lens axis",
+    "yoke": "pivots+arms+crossbar",
+    "arm": "knuckle, links, barrel, hoses"
+   },
+   "aperture": {
+    "closed_rad": -0.05235987755982989,
+    "open_rad": 0.9250245035569904
+   },
+   "created": "2026-12-01T20:04:55"
+  },
+  {
+   "id": "stamp_press",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/stamp_press.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "The hall's overhead stamp press (2.84 m wide, 7.3 m tall, straddles a 1.9 m belt). stamp_press.rod (origin at its top, z 4.82) carries stamp_press.ram (child): animate rod location z (rest 0 offset; the v2 ramDrop moves the head ~.6 m down).",
+   "collection": "stamp_press",
+   "objects": [
+    "stamp_press.frame",
+    "stamp_press.rod",
+    "stamp_press.ram"
+   ],
+   "tris": 67768,
+   "created": "2026-12-01T20:04:55"
+  },
+  {
+   "id": "stamp_arm",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/stamp_arm.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "The station's side stamp arm: post 3 m, arm (origin at the pivot, z 3.0) swings about its local Y: rotation_euler.y 0 = straight up, the v2 swing goes 0 -> +123.5 deg (mix(90,-33.5) about z in v2) to land the slab on the shape; the piston barrel/rod track each other (Damped Track).",
+   "collection": "stamp_arm",
+   "objects": [
+    "stamp_arm.post",
+    "stamp_arm.arm",
+    "stamp_arm.piston_barrel",
+    "stamp_arm.piston_rod",
+    "stamp_arm.lug_post",
+    "stamp_arm.lug_arm"
+   ],
+   "tris": 15036,
+   "created": "2026-12-01T20:04:55"
+  },
+  {
+   "id": "stamp_head",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/stamp_head.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "The ruins' toppled stamp head: block 1.4x1.1x0.9 m on a 1.64x1.32 m striking plate, collar and a snapped piston rod (stamp_head.rod, hide or swap it). Origin at the plate's base centre.",
+   "collection": "stamp_head",
+   "objects": [
+    "stamp_head.block",
+    "stamp_head.rod"
+   ],
+   "tris": 22238,
+   "created": "2026-12-01T20:04:55"
+  },
+  {
+   "id": "drive_wheel",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/drive_wheel.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "Drive sprocket Ø1.4 m (18 teeth, 6 spokes, keyed hub) and its 10-tooth pinion, both rotate about their local X (axle along X, origin on the axle). Pinion sits meshed at (0, -.29, .9); turn it -1.8x the wheel's angle.",
+   "collection": "drive_wheel",
+   "objects": [
+    "drive_wheel.wheel",
+    "drive_wheel.pinion"
+   ],
+   "tris": 35788,
+   "created": "2026-12-01T20:04:55"
+  },
+  {
+   "id": "valve_gauge",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/valve_gauge.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "Valve hand-wheel Ø0.6 m (6 spokes, stem to +Y; rotate about local Y) and a blank round gauge Ø0.4 m with one needle (no numbers: the factory has no words). Both face -Y; place on the tank side.",
+   "collection": "valve_gauge",
+   "objects": [
+    "valve_gauge.handwheel",
+    "valve_gauge.gauge"
+   ],
+   "tris": 14020,
+   "created": "2026-12-01T20:04:55"
+  },
+  {
+   "id": "boiler",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/boiler.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "Riveted boiler/tank Ø1.6 m x 5.84 m: domed top, 6 banded rivet rings, 4 riveted vertical seams, bolted manway (front -Y, z 1.4), a pipe loop on the +X side. Origin at base centre.",
+   "collection": "boiler",
+   "objects": [
+    "boiler"
+   ],
+   "tris": 112996,
+   "created": "2026-12-01T20:04:56"
+  },
+  {
+   "id": "chain_hook",
+   "kind": "prop/machine",
+   "file": "assets/fal3d/shared/chain_hook.blend",
+   "source": "script-modelled (build_machines.py)",
+   "endpoint": null,
+   "request_id": null,
+   "prompt": null,
+   "licence": "own work; CC0 textures",
+   "notes": "A hanging chain (22 links, 2.9 m, from z 0 down) with a hook. Origin at the hanging point. Rotate about Z freely; for sway, rotate the whole collection instance about X/Y.",
+   "collection": "chain_hook",
+   "objects": [
+    "chain_hook.chain",
+    "chain_hook.hook"
+   ],
+   "tris": 24824,
+   "created": "2026-12-01T20:04:56"
+  },
+  {
+   "id": "hand6_curl",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/hand6_curl.blend",
+   "source": "fal (via hand6_flat) + rig",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "posed from hand6_flat",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Six-fingered hand, curled into a claw, palm up, 0.22 m.",
+   "collection": "hand6_curl",
+   "objects": [
+    "hand6_curl"
+   ],
+   "tris": 88736,
+   "dims_m": [
+    0.186,
+    0.22,
+    0.0905
+   ],
+   "glb": "assets/fal3d/shared/failed/hand6_curl.glb",
+   "created": "2026-12-01T20:07:52"
+  },
+  {
+   "id": "hand6_half",
+   "kind": "prop/failed",
+   "file": "assets/fal3d/shared/failed/hand6_half.blend",
+   "source": "fal (via hand6_flat) + rig",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "posed from hand6_flat",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Six-fingered hand, half closed (letting go), palm up, 0.23 m.",
+   "collection": "hand6_half",
+   "objects": [
+    "hand6_half"
+   ],
+   "tris": 86296,
+   "dims_m": [
+    0.1799,
+    0.23,
+    0.0898
+   ],
+   "glb": "assets/fal3d/shared/failed/hand6_half.glb",
+   "created": "2026-12-01T20:07:54"
+  },
+  {
+   "id": "hand6_giant",
+   "kind": "rig/failed",
+   "file": "assets/fal3d/shared/failed/hand6_giant.blend",
+   "source": "fal (via hand6_flat) + rig",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "posed from hand6_flat",
+   "licence": "fal output (commercial use ok)",
+   "notes": "The climb's six-fingered hand + forearm, 1.0 m (scale ~1.3x), palm up (+Z), fingers -Y, forearm +Y; armature hand6_giant_rig: forearm, hand, thumb_01-03, f1_01-03..f5_01-03 (local +Y along the digit, positive local-X rotation curls towards the palm); rest = flat. Origin at the wrist joint.",
+   "collection": "hand6_giant",
+   "objects": [
+    "hand6_giant_rig",
+    "hand6_giant"
+   ],
+   "tris": 141828,
+   "dims_m": [
+    0.3014,
+    1.0,
+    0.1289
+   ],
+   "glb": "assets/fal3d/shared/failed/hand6_giant.glb",
+   "rig": "hand6_giant_rig",
+   "created": "2026-12-01T20:07:57"
+  },
+  {
+   "id": "porcelain_bird",
+   "kind": "prop/porcelain",
+   "file": "assets/fal3d/shared/porcelain_bird.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a gull rising, its body held upright and vertical like a standing figure, the head up with a clear long beak, the neck long, the two wings spread wide and level to both sides, the tail and the folded feet pointing down; heraldic and symmetrical. Front view.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Ritual shape M2: gull, wingspan 2.8 m, torso upright (place the origin/tail at z 0.75 so the body centre sits ~1.6 m up). Watertight union 'porcelain_bird' plus split parts porcelain_bird.body, .wing_L, .wing_R (each watertight). Parts cut at |x| = 0.448 m (+X = the bird's left wing).",
+   "collection": "porcelain_bird",
+   "objects": [
+    "porcelain_bird",
+    "porcelain_bird.body",
+    "porcelain_bird.wing_L",
+    "porcelain_bird.wing_R"
+   ],
+   "dims_m": [
+    2.7998,
+    0.8816,
+    2.4815
+   ],
+   "tris": 200000,
+   "raw": "assets/fal3d/shared/_raw/porcelain_bird/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro/edit",
+    "request_id": null,
+    "image": "assets/fal3d/shared/_raw/porcelain_bird/concept.png"
+   },
+   "created": "2026-12-01T19:49:48"
+  },
+  {
+   "id": "bird3w_rung",
+   "kind": "rig/failed",
+   "file": "assets/fal3d/shared/failed/bird3w_rung.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "unglazed bone-white bisque porcelain sculpture, matte chalky surface, perfectly smooth, no glaze, no colour, no painted details, no cracks; a dove figurine with THREE wings all spread out flat and horizontal like a three-pointed star seen from above, two to the sides and the third straight back over the tail, the body level, the head forward. View from above at an angle.",
+   "licence": "fal output (commercial use ok)",
+   "notes": "Three-winged dove, three wings spread horizontally (the climb's rungs), span 0.6 m. Rigged: bird3w_rung_rig (body, neck, head, wing_L/R/B_01-03, bone heat); rest = the three wings spread flat (the rung); custom prop rig['fold'] 0..1 folds all three (drivers on the wing bones; delete them to key bones directly).",
+   "collection": "bird3w_rung",
+   "objects": [
+    "bird3w_rung",
+    "bird3w_rung_rig"
+   ],
+   "dims_m": [
+    0.5999,
+    0.4084,
+    0.1627
+   ],
+   "tris": 100000,
+   "raw": "assets/fal3d/shared/failed/_raw/bird3w_rung/model.glb",
+   "concept": {
+    "endpoint": "fal-ai/nano-banana-pro/edit",
+    "request_id": null,
+    "image": "assets/fal3d/shared/failed/_raw/bird3w_rung/concept.png"
+   },
+   "glb": "assets/fal3d/shared/failed/bird3w_rung.glb",
+   "created": "2026-12-01T19:56:11",
+   "rig": "bird3w_rung_rig"
+  },
+  {
+   "id": "ruins_statue_head",
+   "kind": "prop",
+   "file": "assets/fal3d/ruins/ruins_statue_head.blend",
+   "source": "fal",
+   "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+   "request_id": null,
+   "prompt": "a colossal weathered sandstone statue head of a serene androgynous face, broken at the neck, fallen on its side, cracked, chipped nose, lichen and moss in the cracks, studio product photo on plain white background, full object visible, 3/4 view",
+   "licence": "fal output (owned)",
+   "notes": "ruins hero; concept fal-ai/nano-banana-pro 01a232f3-a847-7b31-8968-3ea403b17bf3; cleaned textured (no remesh); ~$0.45"
+  },
+  {
+   "id": "ruins_idol",
+   "kind": "prop",
+   "file": "assets/fal3d/ruins/ruins_idol.blend",
+   "source": "fal",
+   "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+   "request_id": null,
+   "prompt": "a broken cast-iron machine idol: a tall riveted industrial totem with a round lens eye in its head, gear wheels and pipes on its chest, rusted, one arm snapped off, toppled and tilted, studio product photo on plain white background, full object visible",
+   "licence": "fal output (owned)",
+   "notes": "ruins hero; concept fal-ai/nano-banana-pro 01a232f3-a84a-7210-9137-6bdce5e4e4fe; cleaned textured (no remesh); ~$0.45"
+  },
+  {
+   "id": "ruins_porcelain_torso",
+   "kind": "prop",
+   "file": "assets/fal3d/ruins/ruins_porcelain_torso.blend",
+   "source": "fal",
+   "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+   "request_id": null,
+   "prompt": "a broken white porcelain mannequin figure torso lying on the ground, smooth bisque porcelain, featureless, cracked, an arm and legs broken off at the joints with jagged porcelain edges, studio product photo on plain white background, full object visible",
+   "licence": "fal output (owned)",
+   "notes": "ruins hero; concept fal-ai/nano-banana-pro 01a232f3-a847-7a70-8ea4-9dc25290710b; cleaned textured (no remesh); ~$0.45"
+  },
+  {
+   "id": "ruins_capital",
+   "kind": "prop",
+   "file": "assets/fal3d/ruins/ruins_capital.blend",
+   "source": "fal",
+   "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+   "request_id": null,
+   "prompt": "a fallen broken sandstone column capital with carved acanthus leaves and a riveted iron collar, weathered, chipped, studio product photo on plain white background, full object visible",
+   "licence": "fal output (owned)",
+   "notes": "ruins hero; concept fal-ai/nano-banana-pro 01a232f3-a847-79e2-8447-abb1d2d085c7; cleaned textured (no remesh); ~$0.45"
+  },
+  {
+   "id": "bird_hero_h36",
+   "kind": "prop/compare",
+   "file": "assets/bird/hero/bird_hero_h36.blend",
+   "source": "fal",
+   "endpoint": "hunyuan-3d/v3.6/image-to-3d",
+   "request_id": null,
+   "prompt": "",
+   "licence": "fal output (commercial use ok)",
+   "notes": "perched hero bird candidate",
+   "collection": "bird_hero_h36",
+   "objects": [
+    "bird_hero_h36"
+   ],
+   "dims_m": [
+    0.19,
+    0.0593,
+    0.0907
+   ],
+   "tris": 295254,
+   "raw": "assets/bird/hero/_raw/bird_hero_h36/model.glb",
+   "created": "2026-12-01T23:56:53"
+  },
+  {
+   "id": "bird",
+   "kind": "rig/bird",
+   "file": "assets/bird/bird.blend",
+   "source": "fal (concept + image-to-3D) + hand rig",
+   "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+   "request_id": null,
+   "prompt": null,
+   "licence": "fal output (commercial use ok)",
+   "collection": "bird",
+   "objects": [
+    "bird_rig",
+    "bird_body",
+    "bird_body_hero"
+   ],
+   "actions": [
+    "bird_flap",
+    "bird_glide",
+    "bird_land",
+    "bird_perch",
+    "bird_takeoff",
+    "bird_fold"
+   ],
+   "props": {
+    "flap": 0.27,
+    "glide": 0.0,
+    "fold": 1.0,
+    "spread": 1.0,
+    "head_yaw": 0.0,
+    "head_pitch": 0.0,
+    "head_tilt": 0.0,
+    "tail": 0.0,
+    "legs": 1.0
+   },
+   "tris": 100000,
+   "notes": "Barn swallow, scale 1 = body .19 m / span .34 m, origin at the body centre, facing -Y. noise_assets.add_bird(name, parent=empty, scale=..) appends a fresh copy, parents it, and drives the controls from the parent's custom props. See build_bird.py's docstring for the controls.",
+   "created": "2026-12-02T04:06:59"
+  }
+ ]
+}

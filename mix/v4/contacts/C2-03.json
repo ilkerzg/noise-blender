@@ -1,0 +1,23 @@
+[
+ {
+  "frame": 3312,
+  "side": "L",
+  "kind": "strike",
+  "end": 3413,
+  "note": "planted when the cut opens; L down 3162-3413, min -29 mm"
+ },
+ {
+  "frame": 3312,
+  "side": "R",
+  "kind": "strike",
+  "end": 3413,
+  "note": "planted when the cut opens; R down 3162-3413, min -23 mm"
+ },
+ {
+  "frame": 3312,
+  "side": "hips",
+  "kind": "strike",
+  "end": 3413,
+  "note": "planted when the cut opens; hips down 3162-3413, min -7 mm"
+ }
+]

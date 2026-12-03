@@ -1,0 +1,126 @@
+{
+ "file": "D2.blend",
+ "actions": {
+  "D2": {
+   "beats": {
+    "flinch": "4881-4915",
+    "head_up_to_sun": "4938-4956",
+    "body_turn_right": "4984-5030 (56 deg)",
+    "arms_open": "5035-5060"
+   },
+   "travel": "in place (feet within 25 cm); turns 56 deg to his right",
+   "staging": "standing in place facing -Y (rig-local feet at the origin), flat sand; the sun ~54 deg to his right on the horizon",
+   "q": 1.0,
+   "h": 1.0,
+   "sources": [
+    "mocap:cmu/113_21",
+    "mocap:cmu/69_16:m"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    4848,
+    5135
+   ],
+   "polish": {
+    "blinks": [
+     4866,
+     4893,
+     4920,
+     4934,
+     4979,
+     5004,
+     [
+      "half",
+      5026
+     ],
+     5061,
+     5108
+    ],
+    "saccades": [
+     [
+      4861,
+      16.8
+     ],
+     [
+      4874,
+      28.9
+     ],
+     [
+      4883,
+      12.0
+     ],
+     [
+      4899,
+      9.0
+     ],
+     [
+      4911,
+      16.2
+     ],
+     [
+      4921,
+      40.0
+     ],
+     [
+      4931,
+      26.3
+     ],
+     [
+      4936,
+      43.6
+     ],
+     [
+      4962,
+      3.0
+     ],
+     [
+      4972,
+      3.0
+     ],
+     [
+      4994,
+      6.0
+     ],
+     [
+      5002,
+      6.0
+     ],
+     [
+      5044,
+      2.5
+     ],
+     [
+      5052,
+      2.5
+     ],
+     [
+      5074,
+      4.9
+     ],
+     [
+      5084,
+      4.9
+     ],
+     [
+      5112,
+      1.9
+     ],
+     [
+      5122,
+      2.0
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "jaw",
+     "smile",
+     "squint"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "file": "C2.blend",
+ "actions": {
+  "C2": {
+   "beats": {
+    "seated, knees up, looking at the speck": "3168-3221",
+    "the arm lifts": 3222,
+    "the palm lands on the heart": 3237,
+    "the first slow breath under the palm": "3264-3300",
+    "the eyes open": 3360,
+    "the long breath out lifts the head": "3372-3404"
+   },
+   "sources": [
+    "mocap:cmu/82_05"
+   ],
+   "staging": "seated in place facing -Y (rig-local: feet centre at the origin at 3168); flat turf",
+   "q": 1.0,
+   "h": 0.4,
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    3168,
+    3407
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       3221,
+       3237,
+       3374,
+       3396
+      ],
+      "target": [
+       -0.0703,
+       0.468,
+       0.3266
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     }
+    ],
+    "blinks": [
+     3195,
+     3213,
+     3225,
+     3239,
+     3311,
+     3390
+    ],
+    "saccades": [
+     [
+      3196,
+      34.0
+     ],
+     [
+      3214,
+      33.1
+     ],
+     [
+      3226,
+      65.9
+     ],
+     [
+      3240,
+      38.5
+     ],
+     [
+      3290,
+      16.4
+     ],
+     [
+      3312,
+      55.7
+     ],
+     [
+      3362,
+      6.3
+     ],
+     [
+      3378,
+      9.4
+     ],
+     [
+      3394,
+      10.0
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "heart",
+     "smile"
+    ]
+   }
+  }
+ }
+}

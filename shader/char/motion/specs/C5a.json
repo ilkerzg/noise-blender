@@ -1,0 +1,161 @@
+{
+ "file": "C5a",
+ "actions": [
+  {
+   "name": "C5a",
+   "frames": [
+    4008,
+    4223
+   ],
+   "q": 0.87,
+   "h": 0.74,
+   "twos": false,
+   "segments": [
+    {
+     "loco": {
+      "frames": [
+       4008,
+       4223
+      ],
+      "strikes": [
+       [
+        4008,
+        "R"
+       ],
+       [
+        4020,
+        "L"
+       ],
+       [
+        4032,
+        "R"
+       ],
+       [
+        4044,
+        "L"
+       ],
+       [
+        4056,
+        "R"
+       ],
+       [
+        4068,
+        "L"
+       ],
+       [
+        4080,
+        "R"
+       ],
+       [
+        4092,
+        "L"
+       ],
+       [
+        4104,
+        "R"
+       ],
+       [
+        4116,
+        "L"
+       ],
+       [
+        4128,
+        "R"
+       ],
+       [
+        4140,
+        "L"
+       ],
+       [
+        4152,
+        "R"
+       ],
+       [
+        4164,
+        "L"
+       ],
+       [
+        4176,
+        "R"
+       ],
+       [
+        4188,
+        "L"
+       ],
+       [
+        4200,
+        "R"
+       ],
+       [
+        4212,
+        "L"
+       ],
+       [
+        4224,
+        "R"
+       ],
+       [
+        4236,
+        "L"
+       ],
+       [
+        4248,
+        "R"
+       ]
+      ],
+      "start": false,
+      "stop": false,
+      "style": "walk"
+     }
+    }
+   ],
+   "straighten": 48,
+   "staging": {
+    "file": "~/Movies/fal-studio/scene/noise/opening/blender/sets/night/staging.json",
+    "shot": "C5a"
+   },
+   "face_path": true,
+   "head_look": {
+    "keys": [
+     [
+      4064,
+      15.5,
+      -42.6,
+      22.7
+     ],
+     [
+      4204,
+      15.5,
+      -42.6,
+      22.7
+     ]
+    ],
+    "spine": 0.3,
+    "w": [
+     [
+      4064,
+      0
+     ],
+     [
+      4088,
+      1
+     ],
+     [
+      4178,
+      1
+     ],
+     [
+      4204,
+      0
+     ]
+    ]
+   },
+   "meta": {
+    "beats": {
+     "steps": "R heel 4008, a step every 12 f",
+     "look up to the evening star (up 25, left 20)": "4068-4088, holds through C5a-02, back 4180-4204"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "file": "LOOPS_hall",
+ "actions": [
+  {
+   "name": "loop_step",
+   "frames": [
+    0,
+    11
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "mocap:100style/TogetherStep_FW",
+     "keys": [
+      [
+       0,
+       43.83421301759368
+      ],
+      [
+       5,
+       43.98421301759368
+      ],
+      [
+       9,
+       44.434222017773685
+      ],
+      [
+       12,
+       44.49422201777369
+      ]
+     ]
+    }
+   ],
+   "loop": 1,
+   "stiff": {
+    "k": 0.6
+   },
+   "step_cycle": {
+    "travel": 0.836,
+    "feet": {
+     "R": [
+      0,
+      5
+     ],
+     "L": [
+      5,
+      9
+     ]
+    }
+   },
+   "tweaks": [
+    {
+     "joints": {
+      "Spine1": 0.5,
+      "Spine2": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       8,
+       0
+      ],
+      [
+       10,
+       2.5
+      ],
+      [
+       12,
+       0
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "beat (lift)": 0,
+     "right foot down": 5,
+     "left joins, settled": 9,
+     "anticipation dip": "9-11"
+    },
+    "use": "NLA strip per figure, repeat; travel per cycle in loop_travel_m"
+   }
+  },
+  {
+   "name": "loop_step_inplace",
+   "frames": [
+    0,
+    11
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "mocap:100style/TogetherStep_FW",
+     "keys": [
+      [
+       0,
+       43.83421301759368
+      ],
+      [
+       5,
+       43.98421301759368
+      ],
+      [
+       9,
+       44.434222017773685
+      ],
+      [
+       12,
+       44.49422201777369
+      ]
+     ]
+    }
+   ],
+   "loop": 4,
+   "stiff": {
+    "k": 0.6
+   },
+   "step_cycle": null,
+   "tweaks": [
+    {
+     "joints": {
+      "Spine1": 0.5,
+      "Spine2": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       8,
+       0
+      ],
+      [
+       10,
+       2.5
+      ],
+      [
+       12,
+       0
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "beat (lift)": 0,
+     "right foot down": 5,
+     "left joins, settled": 9,
+     "anticipation dip": "9-11"
+    },
+    "use": "NLA strip per figure, repeat; travel per cycle in loop_travel_m"
+   },
+   "inplace": true
+  },
+  {
+   "name": "look_up",
+   "frames": [
+    0,
+    23
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "o-idle-s6",
+     "keys": [
+      [
+       0,
+       0.5
+      ],
+      [
+       23,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "tweaks": [
+    {
+     "joints": {
+      "Spine3": 0.15,
+      "Neck": 0.4,
+      "Head": 0.45
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       -28
+      ],
+      [
+       23,
+       -28
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "head lifts to the lens": "0-6",
+     "holds": "6-23"
+    },
+    "use": "on the lens beats (108, 156), then back to loop_step"
+   }
+  }
+ ]
+}

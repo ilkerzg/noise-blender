@@ -1,0 +1,67 @@
+[
+ {
+  "frame": 1399,
+  "side": "R",
+  "kind": "strike",
+  "end": 1421,
+  "note": "dust"
+ },
+ {
+  "frame": 1402,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "dust"
+ },
+ {
+  "frame": 1416,
+  "side": "L",
+  "kind": "strike",
+  "end": 1439,
+  "note": "dust"
+ },
+ {
+  "frame": 1421,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "dust"
+ },
+ {
+  "frame": 1434,
+  "side": "R",
+  "kind": "strike",
+  "end": 1457,
+  "note": "dust"
+ },
+ {
+  "frame": 1439,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "dust"
+ },
+ {
+  "frame": 1453,
+  "side": "L",
+  "kind": "strike",
+  "end": 1475,
+  "note": "dust"
+ },
+ {
+  "frame": 1457,
+  "side": "R",
+  "kind": "toe-off",
+  "note": "dust"
+ },
+ {
+  "frame": 1471,
+  "side": "R",
+  "kind": "strike",
+  "end": 1494,
+  "note": "mud"
+ },
+ {
+  "frame": 1475,
+  "side": "L",
+  "kind": "toe-off",
+  "note": "dust"
+ }
+]

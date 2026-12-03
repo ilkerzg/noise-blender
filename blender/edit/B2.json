@@ -1,0 +1,107 @@
+{
+ "shot": "B2",
+ "frames": [
+  2064,
+  2255
+ ],
+ "set": "ruins",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "POOL": "the water surface where his fingertip touches",
+  "REFLECT": "the mirror image of his head under the pool's surface"
+ },
+ "notes": "The pool in two held shots: across the water as he comes to the lip and kneels, him and his reflection in one frame (2 bars); then, locked over the water, looking down across the curved lip at his one reflection: his head, shoulders and hands at the top edge, the fingertip touches and the rings break the image (2 bars).",
+ "defaults": {
+  "focus": {
+   "fstop": 2.8
+  },
+  "handheld": {
+   "amp": 0.2,
+   "freq": 0.45,
+   "loc": 0.003
+  }
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "B2-01",
+   "setup": "ACROSS THE WATER",
+   "size": "MCU -> MS",
+   "angle": "across the pool, low over the water, frontal on his kneel",
+   "lens": 85,
+   "screen": [
+    0.5,
+    0.32
+   ],
+   "rig": {
+    "pivot": "MAN:head@0.4",
+    "az": 0,
+    "el": 3,
+    "dist": 3.8,
+    "follow": "xyz",
+    "smooth": 8,
+    "yaw": "subject",
+    "ref": 2136,
+    "keys": [
+     {
+      "f": 2112,
+      "dist": 3.8
+     },
+     {
+      "f": 2140,
+      "dist": 6.4,
+      "ease": "sine"
+     }
+    ]
+   },
+   "focus": {
+    "target": "MAN:head@0.4",
+    "fstop": 2.8
+   },
+   "move": "tracking his head chest-up through the walk-in (to 2118), then easing back as he kneels so the kneel, the lip and the water sit in frame",
+   "why": "he walks to the basin, steps onto the lip, kneels, rests his palm: him and his reflection in one frame",
+   "cue": "2064 the harp",
+   "shows": "full -> face (egg), reflection",
+   "frames": [
+    2064,
+    2159
+   ]
+  },
+  {
+   "id": "B2-02",
+   "setup": "THE REFLECTION",
+   "size": "MS (high, into the water)",
+   "angle": "over the pool facing him, looking down across the lip into the water: his head and shoulders at the top, the fingertip below them, his reflection big below the lip",
+   "lens": 32,
+   "screen": [
+    0.5,
+    0.2
+   ],
+   "rig": {
+    "pivot": "POOL",
+    "az": 0,
+    "el": 28,
+    "dist": 2.4,
+    "aim": "MAN:head@0.4",
+    "smooth": 8,
+    "yaw": 180,
+    "ref": 2221,
+    "aim_follow": "xyz"
+   },
+   "focus": {
+    "target": "REFLECT",
+    "fstop": 5.6
+   },
+   "move": "fixed position ~1 m over the water near the basin's centre (no handheld); the tilt follows his head down as he bows, so his reflection rises into the frame",
+   "why": "he bows over the lip and sees himself; the fingertip touches (2221): the rings spread across the reflection",
+   "cue": "2221 the touch: celesta, harp glint, bowl",
+   "shows": "reflection, hand (fingertip), water",
+   "handheld": null,
+   "preview": 2221,
+   "frames": [
+    2160,
+    2255
+   ]
+  }
+ ]
+}

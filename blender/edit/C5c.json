@@ -1,0 +1,53 @@
+{
+ "shot": "C5c",
+ "frames": [
+  4320,
+  4415
+ ],
+ "set": "night",
+ "anchors": {
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R",
+  "ZENITH": "a point high in the sky above him"
+ },
+ "notes": "The night passes: the star wheel over him, his hand rising into it.",
+ "defaults": {
+  "focus": {
+   "fstop": 4.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "C5c-01",
+   "setup": "THE STAR WHEEL",
+   "size": "MS (up)",
+   "angle": "low beside him, looking up past his hand",
+   "lens": 24,
+   "screen": [
+    0.5,
+    0.8
+   ],
+   "rig": {
+    "pivot": "MAN:wrist.R",
+    "az": 150,
+    "el": -15,
+    "dist": 1.6,
+    "yaw": "subject",
+    "ref": 4392
+   },
+   "focus": {
+    "target": "MAN:wrist.R",
+    "fstop": 4.0
+   },
+   "move": "locked (a time-lapse)",
+   "why": "night passes, the stars wheel; he lifts a hand to them (4380)",
+   "cue": "4320 cosmic wonder",
+   "shows": "sky, hand",
+   "frames": [
+    4320,
+    4415
+   ]
+  }
+ ]
+}

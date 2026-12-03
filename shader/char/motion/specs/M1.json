@@ -1,0 +1,49 @@
+{
+ "file": "M1",
+ "actions": [
+  {
+   "name": "M1",
+   "frames": [
+    384,
+    395
+   ],
+   "q": 0.0,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "mocap:100style/TogetherStep_FW",
+     "keys": [
+      [
+       384,
+       28.7172450115669
+      ],
+      [
+       387,
+       28.917245011566898
+      ],
+      [
+       393,
+       29.333920011733568
+      ],
+      [
+       395,
+       29.43392001173357
+      ]
+     ]
+    }
+   ],
+   "inplace": true,
+   "stiff": {
+    "k": 0.6
+   },
+   "meta": {
+    "beats": {
+     "steps under the lens": "384-391",
+     "settles": "391-395"
+    }
+   }
+  }
+ ]
+}

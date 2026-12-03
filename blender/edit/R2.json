@@ -1,0 +1,62 @@
+{
+ "shot": "R2",
+ "frames": [
+  240,
+  287
+ ],
+ "set": "station",
+ "anchors": {
+  "STATION": "an empty at our station's spot (the figure's soles under the lens)",
+  "MAN": "the man's armature (noise_char rig); bones: root, head (@.4 = eyes), bead, wrist.L/R, finger2-3.L/R, foot.L/R, toe1-1.L/R (our figure, from R3)",
+  "QFRONT": "the figure at the head of our queue (R3)",
+  "TRAP": "the trapdoor's centre"
+ },
+ "notes": "R1's camera continues (no cut).",
+ "defaults": {
+  "focus": {
+   "fstop": 8.0
+  },
+  "handheld": null
+ },
+ "shutter": 0.5,
+ "cuts": [
+  {
+   "id": "R2-01",
+   "setup": "THE STATION (cont.)",
+   "size": "WS",
+   "angle": "side view from the walkway, chest height",
+   "lens": 35,
+   "screen": [
+    0.5,
+    0.5
+   ],
+   "rig": {
+    "pivot": {
+     "ref": "STATION",
+     "off": [
+      0,
+      0,
+      1.25
+     ]
+    },
+    "az": 90,
+    "el": 3,
+    "dist": 5.5,
+    "yaw": 0,
+    "ref": 250
+   },
+   "focus": {
+    "distance": 5.5,
+    "fstop": 8.0
+   },
+   "move": "locked (R1's camera)",
+   "why": "the next figure: the house, the stamp (276): a pass",
+   "cue": "276 the stamp",
+   "shows": "full",
+   "frames": [
+    240,
+    287
+   ]
+  }
+ ]
+}

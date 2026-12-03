@@ -1,0 +1,80 @@
+{
+ "file": "C5e",
+ "actions": [
+  {
+   "name": "C5e",
+   "frames": [
+    4416,
+    4463
+   ],
+   "q": 0.95,
+   "h": 0.9,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "c5-hand-s29",
+     "keys": [
+      [
+       4416,
+       4.5
+      ],
+      [
+       4440,
+       5.95
+      ]
+     ]
+    }
+   ],
+   "tweaks": [
+    {
+     "joints": {
+      "Neck": 0.4,
+      "Head": 0.6
+     },
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "deg": [
+      [
+       4436,
+       0
+      ],
+      [
+       4452,
+       -10
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "Neck": 0.5,
+      "Head": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       4436,
+       0
+      ],
+      [
+       4452,
+       4
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "right arm comes down to rest": "4416-4434",
+     "head turns ~10 to his right, chin down (eyes lead: gaze)": "4436-4452"
+    }
+   }
+  }
+ ]
+}

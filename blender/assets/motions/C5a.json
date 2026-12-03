@@ -1,0 +1,110 @@
+{
+ "file": "C5a.blend",
+ "actions": {
+  "C5a": {
+   "beats": {
+    "steps": "R heel 4008, a step every 12 f",
+    "look up to the evening star (up 25, left 20)": "4068-4088, holds through C5a-02, back 4180-4204"
+   },
+   "q": 0.87,
+   "h": 0.74,
+   "sources": [
+    "cmu/35_01",
+    "cmu/35_02",
+    "cmu/91_22"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      4008,
+      4223
+     ],
+     "h": 0.74,
+     "runs": [
+      [
+       3984,
+       4068,
+       "cmu/91_22"
+      ],
+      [
+       4068,
+       4128,
+       "cmu/91_22"
+      ],
+      [
+       4128,
+       4188,
+       "cmu/35_02:m"
+      ],
+      [
+       4188,
+       4248,
+       "cmu/35_01"
+      ]
+     ],
+     "sources": [
+      "cmu/35_01",
+      "cmu/35_02",
+      "cmu/91_22"
+     ]
+    }
+   ],
+   "frames": [
+    4008,
+    4223
+   ],
+   "polish": {
+    "blinks": [
+     4058,
+     4130,
+     4149,
+     4175
+    ],
+    "saccades": [
+     [
+      4030,
+      11.4
+     ],
+     [
+      4046,
+      18.4
+     ],
+     [
+      4060,
+      58.1
+     ],
+     [
+      4118,
+      0.4
+     ],
+     [
+      4142,
+      0.4
+     ],
+     [
+      4176,
+      54.7
+     ],
+     [
+      4198,
+      10.1
+     ],
+     [
+      4212,
+      6.8
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "jaw",
+     "smile"
+    ]
+   }
+  }
+ }
+}

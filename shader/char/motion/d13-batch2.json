@@ -1,0 +1,58 @@
+[
+ {
+  "id": "d3-sit-s36",
+  "shot": "D3",
+  "seed": 36,
+  "duration": 6,
+  "prompt": "A man standing with his arms slightly open looks down at the sand behind him, then bends his knees and lowers himself to sit on the ground, putting both hands back on the ground behind him to support himself, lands softly, settles, and then wraps his arms loosely around his knees, natural and calm.",
+  "notes": "D3 5136-5240: look down, sit (hands back), hug the knees"
+ },
+ {
+  "id": "d3-sit-s70",
+  "shot": "D3",
+  "seed": 70,
+  "duration": 6,
+  "prompt": "A man standing with his arms slightly open looks down at the sand behind him, then bends his knees and lowers himself to sit on the ground, putting both hands back on the ground behind him to support himself, lands softly, settles, and then wraps his arms loosely around his knees, natural and calm.",
+  "notes": "D3 5136-5240: look down, sit (hands back), hug the knees"
+ },
+ {
+  "id": "d3-bird-s7",
+  "shot": "D3",
+  "seed": 7,
+  "duration": 8,
+  "prompt": "A man sitting on the ground with his arms wrapped loosely around his knees slowly turns his head to look down at something on the ground beside him on his right, holds the look calmly, tilts his head a little, then turns his head back to look straight ahead, breathing calmly.",
+  "notes": "D3 5270-5380: head to the bird on his right, hold, back to the sun"
+ },
+ {
+  "id": "d3-bird-s22",
+  "shot": "D3",
+  "seed": 22,
+  "duration": 8,
+  "prompt": "A man sitting on the ground with his arms wrapped loosely around his knees slowly turns his head to look down at something on the ground beside him on his right, holds the look calmly, tilts his head a little, then turns his head back to look straight ahead, breathing calmly.",
+  "notes": "D3 5270-5380: head to the bird on his right, hold, back to the sun"
+ },
+ {
+  "id": "d3-bird-s48",
+  "shot": "D3",
+  "seed": 48,
+  "duration": 8,
+  "prompt": "A man sitting on the ground with his arms wrapped loosely around his knees slowly turns his head to look down at something on the ground beside him on his right, holds the look calmly, tilts his head a little, then turns his head back to look straight ahead, breathing calmly.",
+  "notes": "D3 5270-5380: head to the bird on his right, hold, back to the sun"
+ },
+ {
+  "id": "d3-hold-s11",
+  "shot": "D3",
+  "seed": 11,
+  "duration": 8,
+  "prompt": "A man sits still on the ground with his arms wrapped loosely around his knees, looking far ahead, breathing slowly and calmly.",
+  "notes": "D3 holds: seated, breathing"
+ },
+ {
+  "id": "d3-hold-s63",
+  "shot": "D3",
+  "seed": 63,
+  "duration": 8,
+  "prompt": "A man sits still on the ground with his arms wrapped loosely around his knees, looking far ahead, breathing slowly and calmly.",
+  "notes": "D3 holds: seated, breathing"
+ }
+]

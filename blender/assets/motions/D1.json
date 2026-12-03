@@ -1,0 +1,102 @@
+{
+ "file": "D1.blend",
+ "actions": {
+  "D1": {
+   "beats": {
+    "standing at the waterline, eyes on the swash": "4608-4686",
+    "upright and still, head bowed, eyes at the water by his feet": "4700-4750",
+    "a slight weight shift onto his left leg": "4716-4750",
+    "head comes up, eyes along the shore": "4752-4778",
+    "head lifts to the horizon, turning to the sea (his right)": "4818-4834"
+   },
+   "staging": "standing in place facing -Y (rig-local feet at the origin); at the waterline like D2's start (along the shore, the sea on his right)",
+   "q": 0.98,
+   "h": 0.96,
+   "sources": [
+    "mocap:cmu/77_02"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    4608,
+    4847
+   ],
+   "polish": {
+    "blinks": [
+     4612,
+     4639,
+     4675,
+     4703,
+     4752,
+     4787,
+     4826
+    ],
+    "saccades": [
+     [
+      4632,
+      12.8
+     ],
+     [
+      4652,
+      19.0
+     ],
+     [
+      4676,
+      24.7
+     ],
+     [
+      4700,
+      14.8
+     ],
+     [
+      4712,
+      37.6
+     ],
+     [
+      4730,
+      5.1
+     ],
+     [
+      4746,
+      4.1
+     ],
+     [
+      4756,
+      41.3
+     ],
+     [
+      4774,
+      12.9
+     ],
+     [
+      4796,
+      2.0
+     ],
+     [
+      4806,
+      2.2
+     ],
+     [
+      4815,
+      21.6
+     ],
+     [
+      4836,
+      3.0
+     ],
+     [
+      4843,
+      3.0
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "jaw"
+    ]
+   }
+  }
+ }
+}

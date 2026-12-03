@@ -1,0 +1,88 @@
+[
+ {
+  "frame": 2064,
+  "side": "L",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2068,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 2064,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2082,
+  "note": "planted when the cut opens"
+ },
+ {
+  "frame": 2068,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 2075,
+  "side": "L",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2093
+ },
+ {
+  "frame": 2082,
+  "side": "R",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 2087,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2159
+ },
+ {
+  "frame": 2093,
+  "side": "L",
+  "kind": "toe-off",
+  "target": "sand"
+ },
+ {
+  "frame": 2098,
+  "side": "L",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2159
+ },
+ {
+  "frame": 2118,
+  "side": "R",
+  "kind": "strike",
+  "target": "sand",
+  "end": 2159
+ },
+ {
+  "frame": 2124,
+  "side": "knee",
+  "kind": "touch",
+  "target": "sand",
+  "end": 2159,
+  "note": "L knee"
+ },
+ {
+  "frame": 2126,
+  "side": "hand",
+  "kind": "touch",
+  "target": "body",
+  "end": 2159,
+  "note": "R palm"
+ },
+ {
+  "frame": 2133,
+  "side": "hand",
+  "kind": "touch",
+  "target": "stone",
+  "end": 2159,
+  "note": "L palm"
+ }
+]

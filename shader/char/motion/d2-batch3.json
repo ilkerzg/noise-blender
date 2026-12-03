@@ -1,0 +1,66 @@
+[
+ {
+  "id": "d2-fl-s2",
+  "shot": "D2",
+  "seed": 2,
+  "duration": 4,
+  "notes": "flinch layer for 4881 (cold water)",
+  "prompt": "A man stands still, relaxed, looking down at his feet. Suddenly he flinches slightly as if cold water touched his feet: his shoulders jerk up a little, his arms lift slightly away from his sides and he rocks back onto his heels for a moment, then he relaxes and keeps looking down."
+ },
+ {
+  "id": "d2-fl-s19",
+  "shot": "D2",
+  "seed": 19,
+  "duration": 4,
+  "notes": "flinch layer for 4881 (cold water)",
+  "prompt": "A man stands still, relaxed, looking down at his feet. Suddenly he flinches slightly as if cold water touched his feet: his shoulders jerk up a little, his arms lift slightly away from his sides and he rocks back onto his heels for a moment, then he relaxes and keeps looking down."
+ },
+ {
+  "id": "d2-fl-s57",
+  "shot": "D2",
+  "seed": 57,
+  "duration": 4,
+  "notes": "flinch layer for 4881 (cold water)",
+  "prompt": "A man stands still, relaxed, looking down at his feet. Suddenly he flinches slightly as if cold water touched his feet: his shoulders jerk up a little, his arms lift slightly away from his sides and he rocks back onto his heels for a moment, then he relaxes and keeps looking down."
+ },
+ {
+  "id": "d2-b-s6",
+  "shot": "D2",
+  "seed": 6,
+  "duration": 6,
+  "notes": "segment B: 4938-5020 head up first, then the body turn right",
+  "prompt": "A man stands with his head bowed. He slowly raises his head and squints at something bright on his right, pauses, then turns his body to the right with one small step to face it, and stands still, looking slightly upward."
+ },
+ {
+  "id": "d2-b-s23",
+  "shot": "D2",
+  "seed": 23,
+  "duration": 6,
+  "notes": "segment B",
+  "prompt": "A man stands with his head bowed. He slowly raises his head and squints at something bright on his right, pauses, then turns his body to the right with one small step to face it, and stands still, looking slightly upward."
+ },
+ {
+  "id": "d2-b-s90",
+  "shot": "D2",
+  "seed": 90,
+  "duration": 6,
+  "notes": "segment B",
+  "prompt": "A man stands with his head bowed. He slowly raises his head and squints at something bright on his right, pauses, then turns his body to the right with one small step to face it, and stands still, looking slightly upward."
+ },
+ {
+  "id": "d2-c-s4",
+  "shot": "D2",
+  "seed": 4,
+  "duration": 6,
+  "notes": "segment C: 5030-5135 arms open a little, palms forward, deep breath, hold",
+  "prompt": "A man stands still facing forward, chin slightly raised. He slowly turns his palms forward and lets his arms open a little away from his sides, his chest rises with a deep breath, then he stays still, breathing calmly."
+ },
+ {
+  "id": "d2-c-s15",
+  "shot": "D2",
+  "seed": 15,
+  "duration": 6,
+  "notes": "segment C",
+  "prompt": "A man stands still facing forward, chin slightly raised. He slowly turns his palms forward and lets his arms open a little away from his sides, his chest rises with a deep breath, then he stays still, breathing calmly."
+ }
+]

@@ -1,0 +1,235 @@
+{
+ "file": "B2.blend",
+ "actions": {
+  "B2": {
+   "beats": {
+    "steps": "R 2064 + 12 f, the right foot plants 2112",
+    "left knee down (right foot planted, knee up, right hand on it)": 2126,
+    "kneels on the path before the parapet (top z .30), left palm on its top": 2136,
+    "fairly upright, head bowed to his reflection, breathing": "2136-2160",
+    "B2-02: the right knee comes down, the chest down over the lip": "2162-2190",
+    "left hand to the inner edge": "2170-2186",
+    "still": "2221-2255",
+    "right hand reaches down past the lip": "2204-2221",
+    "index tip on the water (rings from 2222)": 2221
+   },
+   "reference": "B2-01, B2-02",
+   "contacts": [
+    {
+     "limb": "R_foot",
+     "f0": 2112,
+     "f1": 2255,
+     "target": "lip/sand (planted, knee up)"
+    },
+    {
+     "limb": "L_knee",
+     "f0": 2126,
+     "f1": 2255,
+     "target": "lip"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 2126,
+     "f1": 2168,
+     "target": "his right knee"
+    },
+    {
+     "limb": "L_hand",
+     "f0": 2136,
+     "f1": 2168,
+     "target": "lip (palm, by the knee)"
+    },
+    {
+     "limb": "R_knee",
+     "f0": 2184,
+     "f1": 2255,
+     "target": "lip"
+    },
+    {
+     "limb": "L_hand",
+     "f0": 2184,
+     "f1": 2255,
+     "target": "lip inner edge (fingers curled over), world y -2.48"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 2186,
+     "f1": 2202,
+     "target": "lip (palm)"
+    },
+    {
+     "limb": "R_hand",
+     "f0": 2221,
+     "f1": 2255,
+     "target": "water: index tip (.03, -2.39, -.10) world"
+    }
+   ],
+   "q": 0.31,
+   "h": 0.05,
+   "sources": [
+    "cmu/16_34",
+    "cmu/91_22",
+    "cmu/91_57",
+    "mocap:cmu/111_06",
+    "mocap:cmu/111_28",
+    "mocap:cmu/23_03:m"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "loco": [
+    {
+     "frames": [
+      2064,
+      2116
+     ],
+     "h": 0.7,
+     "runs": [
+      [
+       2040,
+       2064,
+       "cmu/91_22"
+      ],
+      [
+       2064,
+       2088,
+       "cmu/91_22"
+      ],
+      [
+       2088,
+       2100,
+       "cmu/91_22:m"
+      ],
+      [
+       2100,
+       2112,
+       "cmu/91_57:m"
+      ],
+      [
+       2112,
+       2124,
+       "cmu/16_34:m"
+      ],
+      [
+       2124,
+       2136,
+       "cmu/91_22"
+      ],
+      [
+       2136,
+       2148,
+       "cmu/91_57"
+      ]
+     ],
+     "sources": [
+      "cmu/16_34",
+      "cmu/91_22",
+      "cmu/91_57"
+     ]
+    }
+   ],
+   "frames": [
+    2064,
+    2255
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       2120,
+       2130,
+       2172,
+       2178
+      ],
+      "target": [
+       -0.3137,
+       -1.7508,
+       0.407
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     },
+     {
+      "side": "L",
+      "point": "palm",
+      "frames": [
+       2128,
+       2136,
+       2176,
+       2186
+      ],
+      "target": [
+       0.2,
+       -1.7,
+       0.31
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     },
+     {
+      "side": "L",
+      "point": "palm",
+      "frames": [
+       2176,
+       2186,
+       2256,
+       2257
+      ],
+      "target": [
+       0.22,
+       -1.935,
+       0.315
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": -47.5
+     },
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       2172,
+       2179,
+       2198,
+       2204
+      ],
+      "target": [
+       -0.17,
+       -1.76,
+       0.45
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     },
+     {
+      "side": "R",
+      "point": "index",
+      "frames": [
+       2198,
+       2204,
+       2256,
+       2257
+      ],
+      "target": [
+       -0.1375,
+       -1.9487,
+       0.3625
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": -0.5
+     }
+    ],
+    "props": [
+     "breath"
+    ]
+   }
+  }
+ }
+}

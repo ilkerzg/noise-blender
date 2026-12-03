@@ -1,0 +1,97 @@
+{
+ "file": "C5b.blend",
+ "actions": {
+  "C5b": {
+   "beats": {
+    "sits": "4256",
+    "leans back on his elbows": "4276",
+    "lies back": "4290"
+   },
+   "q": 0.91,
+   "h": 0.8,
+   "sources": [
+    "c5-lie-s6"
+   ],
+   "twos": false,
+   "inplace": false,
+   "loop": null,
+   "convention": "rig-local: feet at (0,0,0) facing -Y on the first frame, Z up, film frames",
+   "frames": [
+    4224,
+    4319
+   ],
+   "polish": {
+    "hands": [
+     {
+      "side": "R",
+      "point": "palm",
+      "frames": [
+       4248,
+       4256,
+       4266,
+       4274
+      ],
+      "target": [
+       -0.21,
+       0.97,
+       0.0075
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     },
+     {
+      "side": "L",
+      "point": "palm",
+      "frames": [
+       4249,
+       4257,
+       4266,
+       4274
+      ],
+      "target": [
+       0.44,
+       0.93,
+       -0.0162
+      ],
+      "err_hold_mm_max": 0.0,
+      "err_hold_mm_mean": 0.0,
+      "tips_mm_min": 4.0
+     }
+    ],
+    "blinks": [
+     4239,
+     4258,
+     4285
+    ],
+    "saccades": [
+     [
+      4240,
+      31.0
+     ],
+     [
+      4262,
+      45.1
+     ],
+     [
+      4276,
+      12.0
+     ],
+     [
+      4290,
+      8.9
+     ],
+     [
+      4304,
+      10.2
+     ]
+    ],
+    "props": [
+     "blink",
+     "breath",
+     "smile"
+    ]
+   }
+  }
+ }
+}

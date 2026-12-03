@@ -1,0 +1,85 @@
+[
+ {
+  "frame": 3408,
+  "side": "L",
+  "kind": "strike",
+  "end": 3415,
+  "note": "planted when the cut opens; L down 3402-3415, min -43 mm"
+ },
+ {
+  "frame": 3408,
+  "side": "R",
+  "kind": "strike",
+  "end": 3413,
+  "note": "planted when the cut opens; R down 3402-3413, min -8 mm"
+ },
+ {
+  "frame": 3408,
+  "side": "hand",
+  "kind": "touch",
+  "end": 3418,
+  "note": "planted when the cut opens; L palm (contact)"
+ },
+ {
+  "frame": 3408,
+  "side": "hand",
+  "kind": "touch",
+  "end": 3418,
+  "note": "planted when the cut opens; R palm (contact)"
+ },
+ {
+  "frame": 3414,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3415,
+  "side": "knee",
+  "kind": "strike",
+  "end": 3427,
+  "note": "knee.R down 3415-3427, min 30 mm"
+ },
+ {
+  "frame": 3416,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3421,
+  "side": "L",
+  "kind": "strike",
+  "end": 3422,
+  "note": "L down 3421-3422, min -25 mm"
+ },
+ {
+  "frame": 3423,
+  "side": "L",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3424,
+  "side": "R",
+  "kind": "strike",
+  "end": 3437,
+  "note": "R down 3424-3437, min -33 mm"
+ },
+ {
+  "frame": 3427,
+  "side": "L",
+  "kind": "strike",
+  "end": 3461,
+  "note": "L down 3427-3461, min -32 mm"
+ },
+ {
+  "frame": 3438,
+  "side": "R",
+  "kind": "toe-off"
+ },
+ {
+  "frame": 3450,
+  "side": "R",
+  "kind": "strike",
+  "end": 3461,
+  "note": "R down 3450-3461, min -29 mm"
+ }
+]

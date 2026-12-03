@@ -1,0 +1,16 @@
+{
+ "_doc": "Which finals keep slim EXRs in the farm store (farmlib.exr_keep, read by submit.py). mp4_only: never kept. reserve: frames held back for these shots' coming finals, in priority order; any other shot keeps only while the store plus the outstanding reservations stays under the cap.",
+ "mp4_only": [
+  "B5",
+  "C4a",
+  "C4b",
+  "H1"
+ ],
+ "reserve": {
+  "C1": 192,
+  "C5a": 216,
+  "C4c": 72
+ },
+ "reserve_since": "2026-12-03T00:00",
+ "mb_per_frame": 21
+}

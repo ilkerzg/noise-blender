@@ -1,0 +1,132 @@
+{
+ "file": "O1",
+ "actions": [
+  {
+   "name": "O1",
+   "frames": [
+    1008,
+    1151
+   ],
+   "q": 0.28,
+   "h": 0.0,
+   "twos": false,
+   "turn": 0,
+   "segments": [
+    {
+     "clip": "o-o1-s6",
+     "keys": [
+      [
+       1008,
+       0.0
+      ],
+      [
+       1151,
+       5.95
+      ]
+     ]
+    }
+   ],
+   "mirror": true,
+   "tweaks": [
+    {
+     "joints": {
+      "Neck": 0.4,
+      "Head": 0.6
+     },
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "deg": [
+      [
+       1100,
+       0
+      ],
+      [
+       1103,
+       -3
+      ],
+      [
+       1112,
+       42
+      ],
+      [
+       1120,
+       39
+      ],
+      [
+       1126,
+       38
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "Spine3": 0.6,
+      "Spine2": 0.4
+     },
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "deg": [
+      [
+       1102,
+       0
+      ],
+      [
+       1114,
+       10
+      ],
+      [
+       1124,
+       9
+      ],
+      [
+       1128,
+       9
+      ]
+     ]
+    },
+    {
+     "joints": {
+      "Neck": 0.5,
+      "Head": 0.5
+     },
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "deg": [
+      [
+       1100,
+       0
+      ],
+      [
+       1103,
+       2
+      ],
+      [
+       1112,
+       -10
+      ],
+      [
+       1126,
+       -8
+      ]
+     ]
+    }
+   ],
+   "meta": {
+    "beats": {
+     "stands in the wind, breathing": "1008-1100",
+     "anticipation": "1100-1103",
+     "head turns to his right (to the line, screen left) and lifts": "1104-1112, chest 2 f late, settles 1126"
+    }
+   }
+  }
+ ]
+}
